@@ -5,6 +5,16 @@
 ### Welcome to the Kingdom
 Kingdom of Crobus is a community Minecraft survival server for Java and Bedrock. It plays like vanilla, with extras on top: a player-run economy, jobs, shops, land claims, factions and clans, optional PvP, and plenty of quality-of-life features. There's no single goal. Build, trade, fight or explore: play your way.
 
+### The Story So Far
+
+The old kingdom fell in the war of the [Broken Crown](wiki.html?w=legacy#broken-crown). In the aftermath, the kingdom stood divided.
+
+Some clans, weary of endless war, turned inward. They believed survival lay not in domination, but in cooperation. These factions began rebuilding: raising new towns atop old ruins, restoring trade routes, and trying forms of rule that relied on consensus rather than conquest. To them, the Broken Crown was a warning: power held too tightly will always rot.
+
+These clans value craftsmanship, diplomacy and long-term stability. Their cities are built for infrastructure, learning and defense: not to wage war, but to make sure it never returns.
+
+*Yet peace was not universally desired.*
+
 ### Joining
 - **Java:** add `crobus.minecraft.best` under **Multiplayer → Add Server**.
 - **Bedrock on phone, PC or tablet:** add the server under **Play → Servers** with the same address and port 19132.
