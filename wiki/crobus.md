@@ -69,6 +69,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Welcoming Crew Member** | Greets new players: "Hi! I hope you like reading!" |
 | **Notch** | Has retired to The Oasis. His advice: save up for PvP protection so you can claim land. |
 | **Warps** | Opens the [Warp Menu](#warps-and-spawn). |
+| **Traveler** | Next to Warps. Opens the travel menu (`/servers`). Bedrock players can go to the [Legacy Worlds](#legacy-worlds-bedrock-only). |
 | **XP Trader** | Opens the [XP Trader](#xp-trader): sell XP levels for money. |
 | **Barkeep** and **Waiter** | Open the Beverage Stand menu. See [Drinks](#drinks). |
 | **Azure**, **Verdant**, **Crimson** | The faction leaders. Click one to see that faction and its members, or to join it. See [Factions](#factions). |
