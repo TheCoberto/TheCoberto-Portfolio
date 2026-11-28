@@ -170,6 +170,15 @@
         }
         .to-top.show { opacity: 1; pointer-events: auto; }
 
+        /* Kingdom / Legacy Worlds switcher */
+        .wiki-switch { display: flex; gap: 6px; justify-content: center; margin: 0 0 14px; }
+        .wiki-switch a {
+            font-family: 'Press Start 2P', monospace; font-size: .55rem; text-decoration: none; color: var(--gray);
+            padding: 8px 10px; background: #111; border: 3px solid #000; box-shadow: inset 0 0 0 2px #3a342a;
+        }
+        .wiki-switch a:hover { color: var(--yellow); }
+        .wiki-switch a[aria-current="page"] { color: var(--gold); box-shadow: inset 0 0 0 2px var(--gold-lo); }
+
         @media (max-width: 600px) {
             .container { padding: 24px 16px; }
             .wiki section { padding: 2px 14px 12px; }
@@ -210,6 +219,11 @@
         </div>
     </header>
 
+    <nav class="wiki-switch" aria-label="Wikis">
+        <a href="wiki.html" data-wiki="kingdom">👑 Kingdom</a>
+        <a href="wiki.html?w=legacy" data-wiki="legacy">📜 Legacy Worlds</a>
+    </nav>
+
     <div class="search">
         <input id="q" type="search" placeholder="🔎 Search the wiki (herobrine, homes, slots...)" autocomplete="off" aria-label="Search the wiki">
         <div class="results" id="results"></div>
@@ -217,19 +231,61 @@
     <nav class="toc" id="toc" aria-label="Chapters"></nav>
     <article class="wiki" id="wiki"><p>Loading the wiki…</p></article>
     <a class="to-top" id="toTop" href="#top">▲ TOP</a>
-    <p class="wiki-foot">Long live the <span>Kingdom of Crobus</span>. Java &amp; Bedrock · One world.</p>
+    <p class="wiki-foot" id="foot">Long live the <span>Kingdom of Crobus</span>. Java &amp; Bedrock · One world.</p>
 </main>
 
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 <script>
-    // The wiki text lives in wiki/crobus.md, copied from the server repo by publish-wiki.ps1.
+    // Two wikis share this page. The Kingdom's text is wiki/crobus.md (paper-server's
+    // publish-wiki.ps1); wiki.html?w=legacy shows wiki/legacy.md (bds-server's publish-wiki.ps1).
     // Each ## heading becomes its own panel; combat sections get the red PvP look.
-    const ICONS = {
-        'getting-started': '👑', 'places-and-travel': '🧭', 'land-and-protection': '🛡', 'money-and-items': '💰',
-        'games-and-fun': '🎰', 'combat': '⚔', 'dangers-of-the-wild': '👁', 'community-and-extras': '💬',
-        'handy-commands': '⌨', 'faq': '❓', 'coming-soon': '⏳'
+    const WIKIS = {
+        kingdom: {
+            file: 'wiki/crobus.md',
+            icons: {
+                'getting-started': '👑', 'places-and-travel': '🧭', 'land-and-protection': '🛡', 'money-and-items': '💰',
+                'games-and-fun': '🎰', 'combat': '⚔', 'dangers-of-the-wild': '👁', 'community-and-extras': '💬',
+                'handy-commands': '⌨', 'faq': '❓', 'coming-soon': '⏳'
+            },
+            pvp: ['combat', 'dangers-of-the-wild'],
+            factions: true
+        },
+        legacy: {
+            file: 'wiki/legacy.md',
+            title: 'Legacy Worlds Wiki',
+            description: "A player's guide to the Legacy Worlds, our classic modded Bedrock worlds",
+            h1: 'LEGACY WORLDS',
+            sub: '📜 The Classic Modded Bedrock Worlds 📜',
+            motto: 'One world at a time. Bedrock only.',
+            address: 'crobus.minecraft.best', port: '25567',
+            placeholder: '🔎 Search the Legacy Worlds (classes, bounty, burrito...)',
+            foot: 'The <span>Legacy Worlds</span>. Bedrock only · One world at a time. Back to the Kingdom: <code>/kingdom</code>',
+            icons: {
+                'getting-there': '🧭', 'the-worlds': '🌍', 'rules': '📜', 'events': '🎉',
+                'broken-crown': '👑', 'jeans-bean-burrito': '🌯', 'the-blockiest-smp': '🧱',
+                'outbreak-ground-zero': '🧟', 'deadlight-district': '🎪', 'vanilla-smp': '🌱',
+                'jeans-jungle-jumble': '🌴', 'flatline-frontiers': '🟫', 'oneblock-skyblock': '⬛'
+            },
+            pvp: ['broken-crown', 'outbreak-ground-zero'],
+            factions: false
+        }
     };
-    const PVP = ['combat', 'dangers-of-the-wild'];
+    const which = new URLSearchParams(location.search).get('w') === 'legacy' ? 'legacy' : 'kingdom';
+    const W = WIKIS[which];
+    const ICONS = W.icons, PVP = W.pvp;
+    document.querySelector(`.wiki-switch a[data-wiki="${which}"]`).setAttribute('aria-current', 'page');
+    if (W.h1) {
+        document.title = W.title;
+        document.querySelector('meta[name="description"]').content = W.description;
+        document.querySelector('.hero h1').textContent = W.h1;
+        document.querySelector('.hero .sub').textContent = W.sub;
+        document.querySelector('.hero .motto').textContent = W.motto;
+        document.querySelector('.banners').remove();
+        document.querySelector('#ip b').nextSibling.textContent = ` ${W.address} port ${W.port} `;  // the text after ▶
+        document.getElementById('q').placeholder = W.placeholder;
+        document.getElementById('foot').innerHTML = W.foot;
+    }
+    const copyText = W.address || 'crobus.minecraft.best';
     const pick = (id, map) => Object.keys(map).find(k => id.startsWith(k));
     // Same rule as the links in wiki.md: lowercase, apostrophes dropped, other punctuation to dashes.
     const slug = t => t.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -237,12 +293,12 @@
 
     document.getElementById('ip').addEventListener('click', () => {
         const note = document.getElementById('ipnote');
-        navigator.clipboard?.writeText('crobus.minecraft.best')
+        navigator.clipboard?.writeText(copyText)
             .then(() => { note.textContent = 'copied!'; setTimeout(() => note.textContent = 'click to copy', 1500); })
             .catch(() => {});
     });
 
-    fetch('wiki/crobus.md', { cache: 'no-cache' })
+    fetch(W.file, { cache: 'no-cache' })
         .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
         .then(md => {
             const wiki = document.getElementById('wiki');
@@ -255,10 +311,10 @@
                 wrap.appendChild(t);
             });
 
-            // Faction names in their Minecraft colors.
+            // Faction names in their Minecraft colors (the Kingdom's factions only).
             const walker = document.createTreeWalker(wiki, NodeFilter.SHOW_TEXT);
             const hits = [];
-            while (walker.nextNode()) if (/Azure Order|Verdant Syndicate|Crimson Dominion|\bFighters?\b|\bPeaceful\b/.test(walker.currentNode.nodeValue)) hits.push(walker.currentNode);
+            while (W.factions && walker.nextNode()) if (/Azure Order|Verdant Syndicate|Crimson Dominion|\bFighters?\b|\bPeaceful\b/.test(walker.currentNode.nodeValue)) hits.push(walker.currentNode);
             hits.forEach(n => {
                 if (n.parentElement.closest('code')) return;
                 const span = document.createElement('span');

@@ -126,6 +126,8 @@ Home of the server's top player.
 - **What they are**: our classic modded Bedrock worlds, on a separate Bedrock server. One is open at a time.
 - **Getting there**: type `/servers` and click **Legacy Worlds**, or type `/legacy`. You're sent straight over.
 - **Java players** can't join them, since it's a Bedrock-only server.
+- **Getting back**: type `/kingdom` on the Legacy Worlds.
+- **Their own wiki**: every world, its rules, shops and story are in the [Legacy Worlds wiki](wiki.html?w=legacy).
 
 #### The World
 - **World Border**: the Overworld and the Nether have a border, scaled 1:8 like Nether travel, so Nether highways still work but can't take you past the edge.
