@@ -15,6 +15,14 @@ These clans value craftsmanship, diplomacy and long-term stability. Their cities
 
 *Yet peace was not universally desired.*
 
+From the ruins, three powers rose:
+
+- 🔵 **The Azure Order** took to the coasts and the high places. Sworn to law and order, they keep watch over the new kingdom so that no single ruler can ever break it again.
+- 🟢 **The Verdant Syndicate** planted where the battlefields had burned. Farmers, traders and builders, they believe the kingdom is rebuilt one harvest and one bargain at a time.
+- 🔴 **The Crimson Dominion** never laid down their swords. Hardened in the fires of the Nether, they hold that only the strong deserve to rule, and that the crown belongs to whoever can take it.
+
+The kingdom is whole again, but it is far from at peace. Which side will you stand with? See [Factions](#factions).
+
 ### Joining
 - **Java:** add `crobus.minecraft.best` under **Multiplayer → Add Server**.
 - **Bedrock on phone, PC or tablet:** add the server under **Play → Servers** with the same address and port 19132.
