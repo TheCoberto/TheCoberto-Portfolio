@@ -121,6 +121,11 @@ Home of the server's top player.
 - **To a friend**: `/tpa <player>` asks to teleport to them. They answer with `/tpaccept` or `/tpdeny`.
 - **Random Teleport**: `/tpr` drops you somewhere random (and safe) inside the world border. Great for finding a fresh spot for a base.
 
+#### Legacy Worlds (Bedrock only)
+- **What they are**: our classic modded Bedrock worlds, on a separate Bedrock server. One is open at a time.
+- **Getting there**: type `/servers` and click **Legacy Worlds**, or type `/legacy`. You're sent straight over.
+- **Java players** can't join them, since it's a Bedrock-only server.
+
 #### The World
 - **World Border**: the Overworld and the Nether have a border, scaled 1:8 like Nether travel, so Nether highways still work but can't take you past the edge.
 - **Area Titles**: a title pops up when you walk into a named area.
@@ -542,6 +547,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/sellxp` | Sell XP levels to the [XP Trader](#xp-trader) |
 | `/class` | Pick a [class](#classes) (you can change again after 5 minutes) |
 | `/pvpmenu` | [Peaceful or Fighter](#pvp-peaceful-or-fighter) |
+| `/servers` | Travel to our other servers. Bedrock players can go to the **Legacy Worlds**, our classic modded Bedrock worlds (`/legacy`); Java can't join them |
 | `/newbie disable` | Ends your [Newbie Protection](#newbie-protection) early (can't be undone) |
 | `/msg <player> <message>` | Private message (`/r` replies) |
 | `/sit`, `/lay`, `/crawl` | Sit, lie down or crawl anywhere |
