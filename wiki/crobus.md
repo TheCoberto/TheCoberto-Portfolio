@@ -327,7 +327,7 @@ A minigame in its own world, for Java and Bedrock. Talk to the **Traveler** at T
 
 - `/spleef join` puts you in the queue. A round starts 15 seconds after **2 players** are waiting.
 - Everyone gets a shovel and drops onto the snow. Dig the snow out from under the others: fall through and you're out.
-- The **last one standing wins $100**. The first **5 minigame wins a day** pay (Spleef and Thimble together); after that you play for glory.
+- The **last one standing wins $100**. The first **5 minigame wins a day** pay (Spleef, TNT Run and Thimble together); after that you play for glory.
 - `/spleef leave` takes you back where you came from.
 
 > **Your inventory is safe.** The minigames world has its own inventory, so you arrive empty-handed and get your survival gear, XP and health back when you leave. Your money is the same everywhere. No damage, hunger or building there.
@@ -343,6 +343,16 @@ Next to Spleef in the minigames world. Talk to the **Traveler** at The Oasis and
 - **With friends**: the last one left wins **$100**. If the pool fills up, the most points wins.
 - Prize money counts toward the same **5 paid minigame wins a day** as Spleef.
 - `/thimble leave` takes you back where you came from. Your inventory is safe, like in Spleef.
+
+### TNT Run
+Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **TNT Run**, or type `/tntrun` (`/tnt` works too).
+
+- `/tntrun join` puts you in the queue. The round starts 15 seconds later; anyone who joins before then plays too.
+- There are **three floors**, one above the other. Every block you stand on **vanishes half a second later**, so keep running.
+- Fall through a floor and you land on the next one. Fall through the **bottom floor** and you're out.
+- **Playing alone?** Run as long as you can and try to beat your best time.
+- **With friends**: the **last one left wins $100**, counting toward the same **5 paid minigame wins a day**.
+- `/tntrun leave` takes you back where you came from. Your inventory is safe, like in Spleef.
 
 ### Drinks
 
@@ -637,6 +647,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/pa leave` | Leave a [parkour](#parkour) course |
 | `/spleef`, `/spleef join`, `/spleef leave` | Go to [Spleef](#spleef), queue for a round, go back |
 | `/thimble`, `/thimble join`, `/thimble leave` | Go to [Thimble](#thimble), get in line, go back |
+| `/tntrun`, `/tntrun join`, `/tntrun leave` | Go to [TNT Run](#tnt-run), queue for a round, go back |
 
 ### Inventory and Tools Commands
 | Command | What it does |
