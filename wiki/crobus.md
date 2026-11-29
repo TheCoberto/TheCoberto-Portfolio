@@ -87,6 +87,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Welcoming Crew Member** | Greets new players: "Hi! I hope you like reading!" |
 | **Notch** | Has retired to The Oasis. His advice: save up for PvP protection so you can claim land. |
 | **Warps** | Opens the [Warp Menu](#warps-and-spawn). |
+| **Minigames** | On the sand island next to Warps. Opens the [Minigames](#minigames) menu (`/minigames`). |
 | **Traveler** | Next to Warps. Opens the travel menu (`/servers`). Bedrock players can go to the [Legacy Worlds](#legacy-worlds-bedrock-only). |
 | **XP Trader** | Opens the [XP Trader](#xp-trader): sell XP levels for money. |
 | **Barkeep** and **Waiter** | Open the Beverage Stand menu. See [Drinks](#drinks). |
@@ -130,7 +131,7 @@ Home of the server's top player.
 ### Getting Around
 
 #### Warps and Spawn
-- `/warp <name>`: the [Locations](#locations) above. The Warps NPC at The Oasis (or `/warpmenu`) opens the **Warp Menu**: Oasis, Nether, The End, Practice Area, Shroomlands, Ice Bridge and Treehouse Clan Base.
+- `/warp <name>`: the [Locations](#locations) above. The Warps NPC at The Oasis (or `/warpmenu`) opens the **Warp Menu**: Oasis, Nether, The End, Practice Area, Shroomlands, Ice Bridge, Treehouse Clan Base, Market District, **Faction HQ** (your own faction's) and **VIP Lounge** (VIPs only).
 - `/spawn`: back to The Oasis.
 
 #### Homes
@@ -216,6 +217,17 @@ Put a sign on a chest to run your own shop (ChestShop):
 
 Keep your shop stocked and labeled clearly, and don't block public shop areas.
 
+#### Market District
+`/warp market` · Warp Menu
+
+Player shop docks on the Oasis lake, at The Oasis. There are **10 stalls**, free, one per player:
+- `/stall claim`: get the first free stall. Only you can build in it, so put down a chest and a shop sign (above) to start selling.
+- `/stall`: see who has which stall.
+- `/stall tp`: go to your stall.
+- `/stall leave`: give it up (take your chests out first).
+
+Keep your stall stocked. A stall that sits empty for 2 weeks may be given to someone else.
+
 ### XP Trader
 Talk to the XP Trader at [The Oasis](#the-oasis-spawn) (or type `/xptrader`) to sell XP levels for **$10 a level**, up to **50 levels a day**. The menu sells 1, 5 or 10 levels; `/sellxp <levels>` sells any amount from anywhere, and `/sellxp` on its own shows how many you can still sell today. The limit resets at midnight (server time).
 
@@ -280,6 +292,12 @@ VIPs get more out of the same game: no pay-to-win weapons or armor.
 | Server Shop prices | Normal | **5% off** everything |
 | Selling to the Server Shop | Normal | **5% more** for everything |
 | Graves last | 3 hours | **12 hours** |
+| VIP Lounge | No | **Yes**: `/viplounge` (or the compass menu) |
+
+#### VIP Lounge
+`/viplounge` · `/lounge`
+
+A private lounge in its own world, only for VIPs (and staff). It has a full enchanting setup, a workshop (anvil, smithing table, grindstone, crafting table, brewing stand, stonecutter, cartography table), ender chests, a fountain and a jukebox. Your inventory comes with you, and nothing there can hurt you. `/viplounge leave` takes you back to where you were.
 
 ## Games and Fun
 
@@ -542,6 +560,13 @@ The three big powers of the kingdom, made and run by the server: 🔵 Azure Orde
 
 To see who's in a faction, right-click its banner in the faction menu, or type `/factionmembers <azure|verdant|crimson>` (`/fmembers`). Online members show first.
 
+#### Faction HQs
+Each faction has its own headquarters: type `/hq` (or pick **Faction HQ** in the Warp Menu or compass menu) to go to yours.
+- 🔵 **Azure Order** on the ocean coast, 🟢 **Verdant Syndicate** in a dark forest, 🔴 **Crimson Dominion** in the badlands.
+- **Members only**: other factions are turned away at the border, and ender pearls and chorus fruit won't get them in.
+- **Shared barrels**: stash supplies for your whole faction. Only your faction can open them.
+- **Safe zone**: no PvP, explosions, fire or block changes.
+
 #### Faction Traits
 Each faction has small perks and one drawback. They follow your faction, so switching factions switches traits.
 
@@ -707,7 +732,7 @@ Look up stats for yourself, anyone else, or the whole server, from blocks mined 
 Press **Tab** while typing to see every statistic. Good PvP ones: `player_kills`, `deaths`, `damage_dealt`, `damage_taken`. The **Leaderboard** channel on [Discord](#discord) shows the server's top players too.
 
 ## Handy Commands
-Right-click a **compass** to open a menu of the most-used commands (Java and Bedrock; operators sneak + right-click). Holding a compass shows a reminder above your hotbar.
+Right-click a **compass** to open a menu of the most-used commands (Java and Bedrock; operators sneak + right-click). Holding a compass shows a reminder above your hotbar. No compass? Type `/servermenu` (`/smenu`). It has buttons for What's New, Spawn, Home, Balance, Random Teleport, Server Shop, Auction House, Jobs, Richest Players, Black Market, Clans, **Minigames**, **Arcade Mode**, **Faction HQ**, **Market District**, **VIP Lounge** (VIPs only), Peaceful or Fighter, Factions, Pick a Class, Unload, Dump, Chest Sorting, Lumberjack, Hotbar Refill, Best Tools, Vein Miner and Slots Leaderboard.
 
 ### General Commands
 | Command | What it does |
@@ -725,7 +750,10 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | Command | What it does |
 |---|---|
 | `/spawn` | Back to The Oasis |
-| `/warp <name>` | Go to a warp: `oasis`, `practice`, `nether`, `end`, `shroom`, `ice`, `tree` |
+| `/warp <name>` | Go to a warp: `oasis`, `practice`, `nether`, `end`, `shroom`, `ice`, `tree`, `market` |
+| `/hq` | Go to your [faction's HQ](#faction-hqs) |
+| `/viplounge` | The [VIP Lounge](#vip-lounge) (VIPs only; `/viplounge leave` to go back) |
+| `/stall` | Your [Market District](#market-district) stall: `claim`, `tp`, `leave` |
 | `/warpmenu` | Open the Warp Menu |
 | `/sethome <name>`, `/home <name>` | Save a home, then go back to it |
 | `/homes`, `/delhome <name>` | List or delete your homes |
