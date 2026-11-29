@@ -48,7 +48,7 @@ That's the whole kit. You start with **$0** and no armor or food, so earn your f
 5. **Join a job** with `/jobs browse` and start earning. See [Jobs](#jobs).
 6. **Claim your [Daily Rewards](#daily-rewards)** every day.
 
-Right-click a **compass** any time for a menu of the most-used commands, or see [Handy Commands](#handy-commands).
+Right-click a **compass** any time for a menu of the most-used commands, or see [Handy Commands](#handy-commands). It has buttons for Spawn, **Warps**, Home, **My Claims**, **Daily Rewards**, the shops, Jobs, **Minigames**, **Parkour**, your **Faction** and **Faction HQ**, **My Stats**, **Report a Player** and more.
 
 ### Rules
 1. Be respectful to other players.
@@ -766,6 +766,9 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/newbie disable` | Ends your [Newbie Protection](#newbie-protection) early (can't be undone) |
 | `/msg <player> <message>` | Private message (`/r` replies) |
 | `/sit`, `/lay`, `/crawl` | Sit, lie down or crawl anywhere |
+| `/reportmenu` | Pick an online player to report to staff (or `/report <player>`) |
+| `/rewards` | Your [Daily Rewards](#daily-rewards) |
+| `/stat` | [Stats](#stats) for you, other players or the server |
 
 ### Travel Commands
 | Command | What it does |
@@ -808,7 +811,9 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/buyclaimblocks <amount>` | Buy claim blocks at $25 each (see [Expanding Your Claim](#expanding-your-claim)) |
 | `/clan` | [Clan](#clans) menu: make, join and manage clans |
 | `/clanrestore` | Bring back a deleted [clan](#clans) you were in. You become its leader |
+| `/pa joinall` | Pick a [parkour](#parkour) course from a menu |
 | `/pa leave` | Leave a [parkour](#parkour) course |
+| `/factionmembers` | Who's in your [faction](#factions), online members first |
 | `/minigames` | The [Minigames](#minigames) menu: pick a game |
 | `/arcade`, `/arcade vote`, `/arcade leave` | [Arcade Mode](#arcade-mode): vote on random games and play them back to back |
 | `/spleef`, `/spleef join`, `/spleef leave` | Go to [Spleef](#spleef), queue for a round, go back |
@@ -859,7 +864,7 @@ They're Peaceful, still under [Newbie Protection](#newbie-protection), or you're
 No. Every player gets **their own loot** from dungeon and structure chests, so you can still loot a structure someone else already raided.
 
 ### How do I report a cheater?
-Tell staff on [Discord](#discord), with a screenshot or clip if you can. The server also runs anti-cheat, and **X-ray doesn't work here**: hidden ores show up as stone until you're right next to them.
+In game, pick **Report a Player** in the compass menu (or type `/reportmenu`) and click their head. You can also tell staff on [Discord](#discord), with a screenshot or clip if you can. The server also runs anti-cheat, and **X-ray doesn't work here**: hidden ores show up as stone until you're right next to them.
 
 ## Coming Soon
 - **Activity Rewards**: earn money for time spent playing (not while AFK).
