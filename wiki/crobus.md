@@ -322,6 +322,16 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 - `/pa leave` quits the course you're on.
 - Finishing a course is announced to everyone, with your time.
 
+### Spleef
+A minigame in its own world, for Java and Bedrock. Talk to the **Traveler** at The Oasis and pick **Spleef**, or type `/spleef`. You land in a glass lobby above a round snow arena.
+
+- `/spleef join` puts you in the queue. A round starts 15 seconds after **2 players** are waiting.
+- Everyone gets a shovel and drops onto the snow. Dig the snow out from under the others: fall through and you're out.
+- The **last one standing wins $100**. The first **5 wins a day** pay; after that you play for glory.
+- `/spleef leave` takes you back where you came from.
+
+> **Your inventory is safe.** The minigames world has its own inventory, so you arrive empty-handed and get your survival gear, XP and health back when you leave. Your money is the same everywhere. No damage, hunger or building there.
+
 ### Drinks
 
 #### Brewed Drinks
@@ -611,6 +621,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/clan` | [Clan](#clans) menu: make, join and manage clans |
 | `/clanrestore` | Bring back a deleted [clan](#clans) you were in. You become its leader |
 | `/pa leave` | Leave a [parkour](#parkour) course |
+| `/spleef`, `/spleef join`, `/spleef leave` | Go to [Spleef](#spleef), queue for a round, go back |
 
 ### Inventory and Tools Commands
 | Command | What it does |
