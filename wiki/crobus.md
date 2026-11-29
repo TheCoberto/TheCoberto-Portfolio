@@ -325,6 +325,14 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 ### Minigames
 All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (next to the Traveler), or type `/minigames`, and pick a game. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
 
+### Arcade Mode
+Can't decide? Type `/arcade` (or pick **Arcade Mode** in the Minigames menu).
+
+- Everyone in the arcade **votes** on 3 random games. Your vote menu pops up; `/arcade vote` reopens it.
+- The games on offer **fit how many players are there**: alone, you only get games that work solo.
+- After the vote, everyone goes into the winning game together. When it's over, you're back in the arcade for the next vote.
+- `/arcade leave` takes you back where you came from.
+
 ### Spleef
 A minigame in its own world, for Java and Bedrock. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Spleef**, or type `/spleef`. You land in a glass lobby above a round snow arena.
 
@@ -392,6 +400,7 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 
 - `/pvparena join` gets you in line. When there are **2 fighters**, the first two in line duel.
 - **Same kit for both**, every round: iron armor, an iron sword, a bow with 16 arrows and a shield. Your own gear stays safe at home.
+- **A new arena every duel**: Classic, Nether, Desert, Snow or Jungle, each with its own cover to fight around.
 - **Best of 3**. Nobody really dies: the blow that would kill you ends the round and both fighters are healed.
 - The winner gets **$100**, counting toward the same **5 paid minigame wins a day**.
 - Leaving the arena mid-duel forfeits. Watch from the glass deck above. Peaceful players can duel too.
@@ -751,6 +760,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/clanrestore` | Bring back a deleted [clan](#clans) you were in. You become its leader |
 | `/pa leave` | Leave a [parkour](#parkour) course |
 | `/minigames` | The [Minigames](#minigames) menu: pick a game |
+| `/arcade`, `/arcade vote`, `/arcade leave` | [Arcade Mode](#arcade-mode): vote on random games and play them back to back |
 | `/spleef`, `/spleef join`, `/spleef leave` | Go to [Spleef](#spleef), queue for a round, go back |
 | `/thimble`, `/thimble join`, `/thimble leave` | Go to [Thimble](#thimble), get in line, go back |
 | `/tntrun`, `/tntrun join`, `/tntrun leave` | Go to [TNT Run](#tnt-run), queue for a round, go back |
