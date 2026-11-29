@@ -374,6 +374,16 @@ Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Bl
 - **With friends**: the **last one standing wins $100**, counting toward the same **5 paid minigame wins a day**.
 - `/blockparty leave` takes you back where you came from. Your inventory is safe.
 
+### Boxing
+Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Boxing**, or type `/boxing` (`/box` works too).
+
+- `/boxing join` gets you in line. When there are **2 boxers**, the first two in line step into the ring.
+- **Bare fists only**: holding anything blocks your punch. No armor, no weapons.
+- **Best of 3**: knock your opponent out to win a round. Nobody really dies: the knockout punch ends the round and both boxers are healed.
+- The winner gets **$100**, counting toward the same **5 paid minigame wins a day**.
+- Leaving the ring mid-fight forfeits. `/boxing leave` takes you back where you came from. Your inventory is safe.
+- **Peaceful players can box too**: the Peaceful/Fighter setting doesn't apply in the minigames world.
+
 ### Drinks
 
 #### Brewed Drinks
@@ -670,6 +680,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/tntrun`, `/tntrun join`, `/tntrun leave` | Go to [TNT Run](#tnt-run), queue for a round, go back |
 | `/koth`, `/koth join`, `/koth leave` | Go to [King of the Hill](#king-of-the-hill), queue for a round, go back |
 | `/blockparty`, `/blockparty join`, `/blockparty leave` | Go to [Block Party](#block-party), join the party, go back |
+| `/boxing`, `/boxing join`, `/boxing leave` | Go ringside at [Boxing](#boxing), get in line to fight, go back |
 
 ### Inventory and Tools Commands
 | Command | What it does |
