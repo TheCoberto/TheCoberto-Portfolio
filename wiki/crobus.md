@@ -327,7 +327,7 @@ A minigame in its own world, for Java and Bedrock. Talk to the **Traveler** at T
 
 - `/spleef join` puts you in the queue. A round starts 15 seconds after **2 players** are waiting.
 - Everyone gets a shovel and drops onto the snow. Dig the snow out from under the others: fall through and you're out.
-- The **last one standing wins $100**. The first **5 minigame wins a day** pay (Spleef, TNT Run and Thimble together); after that you play for glory.
+- The **last one standing wins $100**. The first **5 minigame wins a day** pay (all minigames together); after that you play for glory.
 - `/spleef leave` takes you back where you came from.
 
 > **Your inventory is safe.** The minigames world has its own inventory, so you arrive empty-handed and get your survival gear, XP and health back when you leave. Your money is the same everywhere. No damage, hunger or building there.
@@ -353,6 +353,15 @@ Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **TN
 - **Playing alone?** Run as long as you can and try to beat your best time.
 - **With friends**: the **last one left wins $100**, counting toward the same **5 paid minigame wins a day**.
 - `/tntrun leave` takes you back where you came from. Your inventory is safe, like in Spleef.
+
+### King of the Hill
+Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **King of the Hill**, or type `/koth`.
+
+- `/koth join` puts you in the queue. A round starts 15 seconds after **2 players** are waiting.
+- Climb the hill to the **gold blocks** on top. Every second you're up there **alone**, you score a point. Two or more on top: nobody scores.
+- Hits don't hurt, they **shove**. Everyone gets a **Shove Stick** that pushes harder.
+- **First to 60 points wins $100**, or whoever has the most after 3 minutes. Counts toward the same **5 paid minigame wins a day**.
+- `/koth leave` takes you back where you came from. Your inventory is safe.
 
 ### Drinks
 
@@ -648,6 +657,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/spleef`, `/spleef join`, `/spleef leave` | Go to [Spleef](#spleef), queue for a round, go back |
 | `/thimble`, `/thimble join`, `/thimble leave` | Go to [Thimble](#thimble), get in line, go back |
 | `/tntrun`, `/tntrun join`, `/tntrun leave` | Go to [TNT Run](#tnt-run), queue for a round, go back |
+| `/koth`, `/koth join`, `/koth leave` | Go to [King of the Hill](#king-of-the-hill), queue for a round, go back |
 
 ### Inventory and Tools Commands
 | Command | What it does |
