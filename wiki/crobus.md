@@ -322,8 +322,11 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 - `/pa leave` quits the course you're on.
 - Finishing a course is announced to everyone, with your time.
 
+### Minigames
+All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (next to the Traveler), or type `/minigames`, and pick a game. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
+
 ### Spleef
-A minigame in its own world, for Java and Bedrock. Talk to the **Traveler** at The Oasis and pick **Spleef**, or type `/spleef`. You land in a glass lobby above a round snow arena.
+A minigame in its own world, for Java and Bedrock. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Spleef**, or type `/spleef`. You land in a glass lobby above a round snow arena.
 
 - `/spleef join` puts you in the queue. A round starts 15 seconds after **2 players** are waiting.
 - Everyone gets a shovel and drops onto the snow. Dig the snow out from under the others: fall through and you're out.
@@ -333,7 +336,7 @@ A minigame in its own world, for Java and Bedrock. Talk to the **Traveler** at T
 > **Your inventory is safe.** The minigames world has its own inventory, so you arrive empty-handed and get your survival gear, XP and health back when you leave. Your money is the same everywhere. No damage, hunger or building there.
 
 ### Thimble
-Next to Spleef in the minigames world. Talk to the **Traveler** at The Oasis and pick **Thimble**, or type `/thimble`.
+Next to Spleef in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Thimble**, or type `/thimble`.
 
 - `/thimble join` puts you in line. The round starts 10 seconds later; anyone who joins before then plays too.
 - Take turns jumping off the diving board at the top of the tower into the pool below.
@@ -345,7 +348,7 @@ Next to Spleef in the minigames world. Talk to the **Traveler** at The Oasis and
 - `/thimble leave` takes you back where you came from. Your inventory is safe, like in Spleef.
 
 ### TNT Run
-Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **TNT Run**, or type `/tntrun` (`/tnt` works too).
+Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **TNT Run**, or type `/tntrun` (`/tnt` works too).
 
 - `/tntrun join` puts you in the queue. The round starts 15 seconds later; anyone who joins before then plays too.
 - There are **three floors**, one above the other. Every block you stand on **vanishes half a second later**, so keep running.
@@ -355,7 +358,7 @@ Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **TN
 - `/tntrun leave` takes you back where you came from. Your inventory is safe, like in Spleef.
 
 ### King of the Hill
-Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **King of the Hill**, or type `/koth`.
+Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **King of the Hill**, or type `/koth`.
 
 - `/koth join` puts you in the queue. A round starts 15 seconds after **2 players** are waiting.
 - Climb the hill to the **gold blocks** on top. Every second you're up there **alone**, you score a point. Two or more on top: nobody scores.
@@ -364,7 +367,7 @@ Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Ki
 - `/koth leave` takes you back where you came from. Your inventory is safe.
 
 ### Block Party
-Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Block Party**, or type `/blockparty` (`/bp` works too).
+Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Block Party**, or type `/blockparty` (`/bp` works too).
 
 - `/blockparty join` puts you in the party. It starts 15 seconds later; anyone who joins before then plays too.
 - The floor is a patchwork of colors. **Dance** while the music plays, then a **color is called**: it shows on screen and fills your hotbar.
@@ -375,7 +378,7 @@ Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Bl
 - `/blockparty leave` takes you back where you came from. Your inventory is safe.
 
 ### Boxing
-Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Boxing**, or type `/boxing` (`/box` works too).
+Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Boxing**, or type `/boxing` (`/box` works too).
 
 - `/boxing join` gets you in line. When there are **2 boxers**, the first two in line step into the ring.
 - **Bare fists only**: holding anything blocks your punch. No armor, no weapons.
@@ -385,7 +388,7 @@ Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Bo
 - **Peaceful players can box too**: the Peaceful/Fighter setting doesn't apply in the minigames world.
 
 ### PvP Arena
-Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **PvP Arena**, or type `/pvparena` (`/duel` works too).
+Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **PvP Arena**, or type `/pvparena` (`/duel` works too).
 
 - `/pvparena join` gets you in line. When there are **2 fighters**, the first two in line duel.
 - **Same kit for both**, every round: iron armor, an iron sword, a bow with 16 arrows and a shield. Your own gear stays safe at home.
@@ -394,7 +397,7 @@ Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Pv
 - Leaving the arena mid-duel forfeits. Watch from the glass deck above. Peaceful players can duel too.
 
 ### Mob Arena
-A dungeon in the minigames world. Talk to the **Traveler** at The Oasis and pick **Mob Arena**, or type `/mobarena` (`/dungeon` works too).
+A dungeon in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Mob Arena**, or type `/mobarena` (`/dungeon` works too).
 
 - `/mobarena join` gets you in. The gates open 15 seconds later; anyone who joins before then fights too. **Solo works**, but it's better with friends.
 - **Survive the waves.** Mobs pour out of the four corner gates, more each wave: zombies, then spiders, skeletons, husks and witches. Every **5th wave** a **Dungeon Brute** joins in.
@@ -694,6 +697,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/clan` | [Clan](#clans) menu: make, join and manage clans |
 | `/clanrestore` | Bring back a deleted [clan](#clans) you were in. You become its leader |
 | `/pa leave` | Leave a [parkour](#parkour) course |
+| `/minigames` | The [Minigames](#minigames) menu: pick a game |
 | `/spleef`, `/spleef join`, `/spleef leave` | Go to [Spleef](#spleef), queue for a round, go back |
 | `/thimble`, `/thimble join`, `/thimble leave` | Go to [Thimble](#thimble), get in line, go back |
 | `/tntrun`, `/tntrun join`, `/tntrun leave` | Go to [TNT Run](#tnt-run), queue for a round, go back |
