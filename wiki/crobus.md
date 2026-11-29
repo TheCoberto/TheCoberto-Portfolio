@@ -341,7 +341,7 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 - Finishing a course is announced to everyone, with your time.
 
 ### Minigames
-All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (next to the Traveler), or type `/minigames`, and pick a game. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
+All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (on the sand island next to Warps), or type `/minigames`, and pick a game. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
 
 ### Arcade Mode
 Can't decide? Type `/arcade` (or pick **Arcade Mode** in the Minigames menu).
