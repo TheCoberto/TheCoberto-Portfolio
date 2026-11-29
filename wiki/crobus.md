@@ -417,6 +417,17 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 - **With friends**: the **last snake left wins $100**, counting toward the same **5 paid minigame wins a day**.
 - `/snake leave` takes you back where you came from. Your inventory is safe.
 
+### Archery Range
+Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Archery Range**, or type `/archery`.
+
+- `/archery join` gets you in. The round starts 15 seconds later; anyone who joins before then shoots too.
+- You get a bow that never runs out of arrows. **Targets float** around the field: hit one and it pops, and a new one appears somewhere else.
+- **Farther targets score more**: 10 points near the stand, 20 in the middle, 30 at the back.
+- Rounds last **60 seconds**. Everyone shoots at the same targets, so be quick!
+- **Playing alone?** Beat your best score.
+- **With friends**: the **top score wins $100**, counting toward the same **5 paid minigame wins a day**.
+- `/archery leave` takes you back where you came from. Your inventory is safe.
+
 ### Drinks
 
 #### Brewed Drinks
@@ -718,6 +729,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/pvparena`, `/pvparena join`, `/pvparena leave` | Go to the [PvP Arena](#pvp-arena), get in line to duel, go back |
 | `/mobarena`, `/mobarena join`, `/mobarena leave` | Go to the [Mob Arena](#mob-arena) dungeon, join the next game, go back |
 | `/snake`, `/snake join`, `/snake leave` | Go to [Snake](#snake), queue for a round, go back |
+| `/archery`, `/archery join`, `/archery leave` | Go to the [Archery Range](#archery-range), join the next round, go back |
 
 ### Inventory and Tools Commands
 | Command | What it does |
