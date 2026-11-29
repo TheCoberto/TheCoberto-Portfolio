@@ -428,6 +428,16 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 - **With friends**: the **top score wins $100**, counting toward the same **5 paid minigame wins a day**.
 - `/archery leave` takes you back where you came from. Your inventory is safe.
 
+### Elytra Rings
+Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Elytra Rings**, or type `/elytra`.
+
+- `/elytra fly` starts your run. There's no waiting: everyone flies their own run, any time.
+- You get an **elytra** and **3 firework rockets** on top of the launch tower. After the countdown, jump off and glide.
+- Fly through all **10 rings** in order. The last one is gold. **Missing a ring adds 5 seconds** to your time.
+- Fall out of the course and the run is over. Try again with `/elytra fly`.
+- Your **best time** is saved, and there's a **server record**. Beat the record and you get **$100**, counting toward the same **5 paid minigame wins a day**.
+- `/elytra leave` takes you back where you came from. Your inventory is safe.
+
 ### Drinks
 
 #### Brewed Drinks
@@ -730,6 +740,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/mobarena`, `/mobarena join`, `/mobarena leave` | Go to the [Mob Arena](#mob-arena) dungeon, join the next game, go back |
 | `/snake`, `/snake join`, `/snake leave` | Go to [Snake](#snake), queue for a round, go back |
 | `/archery`, `/archery join`, `/archery leave` | Go to the [Archery Range](#archery-range), join the next round, go back |
+| `/elytra`, `/elytra fly`, `/elytra leave` | Go to [Elytra Rings](#elytra-rings), start a run, go back |
 
 ### Inventory and Tools Commands
 | Command | What it does |
