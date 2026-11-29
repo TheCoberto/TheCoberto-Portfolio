@@ -162,6 +162,23 @@ Claims protect your builds: inside one, nobody else can break or place blocks, o
 #### Making a Claim
 Hold a **golden shovel**, right-click one corner, then the opposite corner. `/claimslist` shows your claims and how many claim blocks you have left, and `/abandonclaim` deletes the claim you're standing in.
 
+#### Expanding Your Claim
+Claims cost **claim blocks**: one per block of ground, so a 10×10 claim uses 100. A claim has to be at least 5 blocks wide and 100 blocks in area.
+
+**Getting more claim blocks**
+- **Play:** you start with 100 and earn **100 more every hour** you're online, up to 80,000.
+- **Buy them:** `/buyclaimblocks <amount>` costs **$25 a block**. `/buyclaimblocks` on its own shows your balance and the price.
+- **Sell spares:** `/sellclaimblocks <amount>` gives you **$6 a block** back for ones you aren't using.
+
+**Making the claim bigger**
+1. Hold a **golden shovel** and stand by your claim so its border lights up.
+2. **Right-click a corner** of the claim (the glowstone block).
+3. **Right-click where you want that corner to be.** The claim stretches to the new spot and uses claim blocks for the added area.
+
+You can drag a corner inward the same way to shrink a claim, and you get those blocks back. To protect a second spot, just make a new claim there. Deleting a claim with `/abandonclaim` refunds all of its blocks.
+
+**Tip:** right-click the ground with a **stick** to see the borders of any claim near you, and whose it is.
+
 #### Trusting Players
 | Command | What they can do |
 |---|---|
@@ -784,6 +801,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/trustlist` | Who's trusted in the claim you're standing in |
 | `/claimslist` | Your claims and how many claim blocks you have left |
 | `/abandonclaim` | Delete the claim you're standing in |
+| `/buyclaimblocks`, `/sellclaimblocks <amount>` | Buy claim blocks at $25 each, sell spares back at $6 (see [Expanding Your Claim](#expanding-your-claim)) |
 | `/clan` | [Clan](#clans) menu: make, join and manage clans |
 | `/clanrestore` | Bring back a deleted [clan](#clans) you were in. You become its leader |
 | `/pa leave` | Leave a [parkour](#parkour) course |
