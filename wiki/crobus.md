@@ -138,7 +138,7 @@ Home of the server's top player.
 - `/spawn`: back to The Oasis.
 
 #### Homes
-`/sethome <name>` saves a spot, `/home <name>` takes you back, `/homes` lists them and `/delhome <name>` deletes one. The compass menu's **Home** button (or `/homemenu`) opens a list of your homes: click one to go there. You get 5 homes ([VIPs](#vip-perks) get 20).
+`/sethome <name>` saves a spot, `/home <name>` takes you back, `/homes` lists them and `/delhome <name>` deletes one. The compass menu's **Home** button (or `/homemenu`) opens a list of your homes: click one to go there, or click **Set Home Here** to save where you're standing and type a name for it (a text box on Bedrock, chat on Java). You get 5 homes ([VIPs](#vip-perks) get 20).
 
 #### Teleporting
 - **To a friend**: `/tpa <player>` asks to teleport to them. They answer with `/tpaccept` or `/tpdeny`.
@@ -199,6 +199,8 @@ Not sure? Start with the lower trust level. Giving `/trust` to the wrong player 
 - **Books on lecterns** can be read by anyone but taken by nobody but you.
 - **Every block is logged.** If something in your claim gets broken anyway, tell staff: they can see who did it and roll it back.
 
+**Building in someone else's claim:** you can't place blocks in a claim you're not trusted in. You keep the block, and a message above your hotbar says whose land it is. Ask the owner to `/trust` you.
+
 **Claims are safe from PvP:** a player standing in a land claim can't be hurt by other players, and can't hurt them either, unless they were in a fight in the last 15 seconds (no running into a claim to escape). See [Who Can Hurt Who](#who-can-hurt-who).
 
 ## Money and Items
@@ -245,6 +247,8 @@ Player shop docks on the Oasis lake, at The Oasis. There are **10 stalls**, free
 - `/stall`: see who has which stall.
 - `/stall tp`: go to your stall.
 - `/stall leave`: give it up (take your chests out first).
+
+**Your chests are safe:** only the stall's owner can open chests in a stall. Customers buy and sell through your shop sign, so they never need to open the chest.
 
 Keep your stall stocked. A stall that sits empty for 2 weeks may be given to someone else.
 
@@ -814,6 +818,8 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/warpmenu` | Open the Warp Menu |
 | `/sethome <name>`, `/home <name>` | Save a home, then go back to it |
 | `/homes`, `/delhome <name>` | List or delete your homes |
+| `/playermenu` (or `/tpamenu`) | Pick an online player, then teleport to them, bring them to you, or pay them (also Accept / Deny teleport requests). In the compass menu as **Players** |
+| `/graves` | Your graves and where they are. In the compass menu as **My Graves** |
 | `/tpa <player>` | Ask to teleport to someone |
 | `/tpaccept`, `/tpdeny` | Accept or refuse a teleport request |
 | `/tpr` | Random safe teleport inside the world border |
