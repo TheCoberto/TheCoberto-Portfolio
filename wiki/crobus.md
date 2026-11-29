@@ -363,6 +363,17 @@ Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Ki
 - **First to 60 points wins $100**, or whoever has the most after 3 minutes. Counts toward the same **5 paid minigame wins a day**.
 - `/koth leave` takes you back where you came from. Your inventory is safe.
 
+### Block Party
+Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Block Party**, or type `/blockparty` (`/bp` works too).
+
+- `/blockparty join` puts you in the party. It starts 15 seconds later; anyone who joins before then plays too.
+- The floor is a patchwork of colors. **Dance** while the music plays, then a **color is called**: it shows on screen and fills your hotbar.
+- Get onto that color fast. **Every other color vanishes**, and if you fall, you're out.
+- Each round is faster than the last.
+- **Playing alone?** See how many rounds you can survive and beat your best.
+- **With friends**: the **last one standing wins $100**, counting toward the same **5 paid minigame wins a day**.
+- `/blockparty leave` takes you back where you came from. Your inventory is safe.
+
 ### Drinks
 
 #### Brewed Drinks
@@ -658,6 +669,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/thimble`, `/thimble join`, `/thimble leave` | Go to [Thimble](#thimble), get in line, go back |
 | `/tntrun`, `/tntrun join`, `/tntrun leave` | Go to [TNT Run](#tnt-run), queue for a round, go back |
 | `/koth`, `/koth join`, `/koth leave` | Go to [King of the Hill](#king-of-the-hill), queue for a round, go back |
+| `/blockparty`, `/blockparty join`, `/blockparty leave` | Go to [Block Party](#block-party), join the party, go back |
 
 ### Inventory and Tools Commands
 | Command | What it does |
