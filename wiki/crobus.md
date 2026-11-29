@@ -438,6 +438,27 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 - Your **best time** is saved, and there's a **server record**. Beat the record and you get **$100**, counting toward the same **5 paid minigame wins a day**.
 - `/elytra leave` takes you back where you came from. Your inventory is safe.
 
+### Sumo
+Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Sumo**, or type `/sumo`.
+
+- `/sumo join` gets you in line. The first two in line wrestle on a **small round ring over the void**.
+- Hits don't hurt, they **shove**. Push your opponent off the ring to win the round. **Best of 3**.
+- The winner gets **$100**, counting toward the same **5 paid minigame wins a day**.
+
+### Parkour Race
+Pick **Parkour Race** in the Minigames menu, or type `/parkourrace` (`/race` works too).
+
+- `/parkourrace join` gets you in. The race starts 15 seconds later; anyone who joins before then races too.
+- Jump along the course. **Emerald pads** are checkpoints: fall and you're back on the last one.
+- First to the **gold pad** wins **$100**. **Playing alone?** Race the clock and beat your best time.
+
+### Ice Boat Racing
+Pick **Ice Boat Racing** in the Minigames menu, or type `/boatrace` (`/boats` works too).
+
+- `/boatrace join` gets you in. Everyone starts in a **boat** on the ice track.
+- Race **3 laps** counter-clockwise. You can't get out of your boat until the race is over, and cutting across doesn't count.
+- First across the line after 3 laps wins **$100**. **Playing alone?** Race the clock and beat your best time.
+
 ### Drinks
 
 #### Brewed Drinks
@@ -741,6 +762,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/snake`, `/snake join`, `/snake leave` | Go to [Snake](#snake), queue for a round, go back |
 | `/archery`, `/archery join`, `/archery leave` | Go to the [Archery Range](#archery-range), join the next round, go back |
 | `/elytra`, `/elytra fly`, `/elytra leave` | Go to [Elytra Rings](#elytra-rings), start a run, go back |
+| `/sumo`, `/parkourrace`, `/boatrace` (each with `join` and `leave`) | [Sumo](#sumo), the [Parkour Race](#parkour-race) and [Ice Boat Racing](#ice-boat-racing) |
 
 ### Inventory and Tools Commands
 | Command | What it does |
