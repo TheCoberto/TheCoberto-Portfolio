@@ -155,7 +155,7 @@ Home of the server's top player.
 - **World Border**: the Overworld and the Nether have a border, scaled 1:8 like Nether travel, so Nether highways still work but can't take you past the edge.
 - **Area Titles**: a title pops up when you walk into a named area.
 - **One Player Sleep**: only one player needs to sleep to skip the night and clear the weather.
-- **Live Map**: the server has a live web map of the world, builds and online players. The link is in the [Discord](#discord). Other players can see you on it too. Tilt the camera toward the horizon and look at the sky: someone is watching over the world.
+- **Live Map**: the server has a live web map of the world, builds and online players. Type `/map` for the link (it's also in the [Discord](#discord)). Other players can see you on it too. Tilt the camera toward the horizon and look at the sky: someone is watching over the world.
 
 ## Land and Protection
 
@@ -199,7 +199,7 @@ Not sure? Start with the lower trust level. Giving `/trust` to the wrong player 
 - **Books on lecterns** can be read by anyone but taken by nobody but you.
 - **Every block is logged.** If something in your claim gets broken anyway, tell staff: they can see who did it and roll it back.
 
-Claims don't turn PvP off. That depends on whether you're [Peaceful or a Fighter](#pvp-peaceful-or-fighter).
+**Claims are safe from PvP:** a player standing in a land claim can't be hurt by other players, and can't hurt them either, unless they were in a fight in the last 15 seconds (no running into a claim to escape). See [Who Can Hurt Who](#who-can-hurt-who).
 
 ## Money and Items
 
@@ -363,6 +363,8 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 
 ### Minigames
 All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (on the sand island next to Warps), or type `/minigames`, and pick a game. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
+
+**The Game Menu compass:** in the minigames world, the last slot of your hotbar always has a **Game Menu** compass. Right-click it (tap and hold on Bedrock) to **play** the game you're at, **leave** it, pick **another game**, **leave the minigames** world, or vote in the Arcade. It can't be dropped or lost, and comes back by itself after a game clears your inventory.
 
 ### Arcade Mode
 Can't decide? Type `/arcade` (or pick **Arcade Mode** in the Minigames menu).
@@ -545,6 +547,32 @@ New players can't be hurt by other players for their first hour (a boss bar show
 #### Safe Zones
 The Oasis (spawn), the Ice Bridge and Nether spawn. No PvP there. The [Practice Area](#practice-area) (`/warp practice`) has PvP with no item or XP loss.
 
+#### Who Can Hurt Who
+For one player to hurt another, **all** of these have to allow it. The first one that says no wins.
+
+1. **Safe zones**: in The Oasis, the Ice Bridge, Nether spawn or any Faction HQ, nobody can hurt anybody.
+2. **Land claims**: a player standing in a land claim can't be hurt by other players, and can't hurt them either. The exception: if you were fighting in the last 15 seconds, the claim doesn't save you, so you can't run into one to escape.
+3. **Peaceful or Fighter**: both players have to be **Fighters**. A Peaceful player can't hurt anyone or be hurt, and neither can a player with [Newbie Protection](#newbie-protection).
+4. **Same clan or allied clans**: clanmates and allies can't hurt each other unless friendly fire is on (see below).
+5. **Same faction**: faction-mates can't hurt each other, **unless their clans are rivals** or both turned on `/factionspar`.
+
+| The two players are... | Can they hurt each other? (both Fighters, out in the wild) |
+|---|---|
+| In the same clan | No, unless friendly fire is on |
+| In allied clans | No, unless friendly fire is on |
+| In the same faction, different clans (or no clan) | No, unless their clans are rivals or both turned on `/factionspar` |
+| In different factions, same clan | No: the clan protects them, unless friendly fire is on |
+| In different factions and different clans | **Yes** |
+| In rival clans | **Yes**, even in the same faction |
+| In no clan, different factions | **Yes** |
+| One of them is Peaceful or a newbie | No |
+
+**Clan friendly fire** is off unless you turn it on. `/clan ff allow` lets your clanmates and allies hurt you, and `/clan ff auto` goes back to the clan's setting. A clan leader can turn it on for the whole clan with `/clan clanff allow` (`/clan clanff block` to turn it off). Handy for sparring.
+
+**Faction sparring:** `/factionspar` (`/fspar`) turns sparring on or off for you. Two faction-mates who both have it on can fight. You can't switch factions in the middle of a fight.
+
+The [PvP Arena](#pvp-arena) and the [Practice Area](#practice-area) are different: anyone who's in them can fight.
+
 #### Staying Alive
 The wilderness is dangerous: travel with gear you can afford to lose, bring food, and go in groups. Every death costs the [Death Tax](#death-tax), and your items wait in a [grave](#graves).
 
@@ -578,6 +606,8 @@ You can be in a faction **and** a clan: the faction is the big picture, the clan
 
 #### Factions
 The three big powers of the kingdom, made and run by the server: 🔵 Azure Order, 🟢 Verdant Syndicate and 🔴 Crimson Dominion. Pick one in the faction menu (compass menu → **Factions**, or `/faction_select`) or by talking to a faction leader, and each has its own [traits](#faction-traits). Your first pick is free; after that, switching costs **$1000** and you wait **5 minutes** between changes. Faction changes may be locked during faction events. Faction wars, tournaments and events are run by the server.
+
+Faction-mates can't hurt each other (see [Who Can Hurt Who](#who-can-hurt-who)); `/factionspar` lets two of you spar.
 
 To see who's in a faction, right-click its banner in the faction menu, or type `/factionmembers <azure|verdant|crimson>` (`/fmembers`). Online members show first.
 
@@ -714,7 +744,7 @@ It can also show up out of nowhere. If chat says you're being **watched from abo
 ## Community and Extras
 
 ### Discord
-In-game chat and the Discord chat channel are linked, so you can talk to players from your phone. Discord also has the Kingdom Board (factions and clans), the Market (shop news and trades), the Leaderboard, and the live map link. The same rules apply in both places.
+In-game chat and the Discord chat channel are linked, so you can talk to players from your phone. Discord also has the Kingdom Board (factions and clans), the Market (a live market board, a **Shop Updates** thread for new items and price changes, and a **Transactions** thread with trades, drinks, songs and big slot wins), the Leaderboard, and the live map link. The same rules apply in both places.
 
 **Link your account:** type `/discord link` in game, then paste the code in **#link-your-account** on Discord. The code is deleted after a few seconds; you stay linked. You get **$1,000** once, and your faction's Discord role, which opens your faction's private channels. If you switch factions, your role switches too. Java and Bedrock players can both link.
 
@@ -769,6 +799,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/reportmenu` | Pick an online player to report to staff (or `/report <player>`) |
 | `/rewards` | Your [Daily Rewards](#daily-rewards) |
 | `/stat` | [Stats](#stats) for you, other players or the server |
+| `/links` | Clickable links to the wiki, the live map and Discord (or `/wiki`, `/map`, `/discord`) |
 
 ### Travel Commands
 | Command | What it does |
