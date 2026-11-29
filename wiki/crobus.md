@@ -393,6 +393,16 @@ Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Pv
 - The winner gets **$100**, counting toward the same **5 paid minigame wins a day**.
 - Leaving the arena mid-duel forfeits. Watch from the glass deck above. Peaceful players can duel too.
 
+### Mob Arena
+A dungeon in the minigames world. Talk to the **Traveler** at The Oasis and pick **Mob Arena**, or type `/mobarena` (`/dungeon` works too).
+
+- `/mobarena join` gets you in. The gates open 15 seconds later; anyone who joins before then fights too. **Solo works**, but it's better with friends.
+- **Survive the waves.** Mobs pour out of the four corner gates, more each wave: zombies, then spiders, skeletons, husks and witches. Every **5th wave** a **Dungeon Brute** joins in.
+- Every wave you get a **fresh kit** and full health: armor, an iron sword, a bow with arrows and a shield.
+- **Go down** and you watch from the roof until the next wave, then you're back in. When **everyone** is down at once, the game ends.
+- Your **best wave** is saved. Reach **wave 10** and everyone still in the game gets **$100**, counting toward the same **5 paid minigame wins a day**.
+- Nobody really dies, there's no friendly fire, and your inventory is safe.
+
 ### Drinks
 
 #### Brewed Drinks
@@ -691,6 +701,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/blockparty`, `/blockparty join`, `/blockparty leave` | Go to [Block Party](#block-party), join the party, go back |
 | `/boxing`, `/boxing join`, `/boxing leave` | Go ringside at [Boxing](#boxing), get in line to fight, go back |
 | `/pvparena`, `/pvparena join`, `/pvparena leave` | Go to the [PvP Arena](#pvp-arena), get in line to duel, go back |
+| `/mobarena`, `/mobarena join`, `/mobarena leave` | Go to the [Mob Arena](#mob-arena) dungeon, join the next game, go back |
 
 ### Inventory and Tools Commands
 | Command | What it does |
