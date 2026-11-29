@@ -71,6 +71,7 @@
         .ip b { color: var(--green); font-weight: normal; }
         .ip:hover { box-shadow: inset 0 0 0 2px var(--gold); }
         .ip small { font-size: 1rem; color: var(--gray); }
+        a.ip { text-decoration: none; }
         .banners { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 18px; }
         .banner {
             font-family: 'Press Start 2P', monospace; font-size: .55rem; padding: 8px 10px; color: #fff;
@@ -171,7 +172,7 @@
         .to-top.show { opacity: 1; pointer-events: auto; }
 
         /* Kingdom / Legacy Worlds switcher */
-        .wiki-switch { display: flex; gap: 6px; justify-content: center; margin: 0 0 14px; }
+        .wiki-switch { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 0 0 14px; }
         .wiki-switch a {
             font-family: 'Press Start 2P', monospace; font-size: .55rem; text-decoration: none; color: var(--gray);
             padding: 8px 10px; background: #111; border: 3px solid #000; box-shadow: inset 0 0 0 2px #3a342a;
@@ -222,6 +223,8 @@
     <nav class="wiki-switch" aria-label="Wikis">
         <a href="wiki.html" data-wiki="kingdom">👑 Kingdom</a>
         <a href="wiki.html?w=legacy" data-wiki="legacy">📜 Legacy Worlds</a>
+        <a href="wiki.html?w=discord" data-wiki="discord">💬 House of Horrors</a>
+        <a href="wiki.html?w=mods" data-wiki="mods">⛏️ My Mods</a>
     </nav>
 
     <div class="search">
@@ -236,7 +239,7 @@
 
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 <script>
-    // Two wikis share this page. The Kingdom's text is wiki/crobus.md (paper-server's
+    // Four wikis share this page. The Kingdom's text is wiki/crobus.md (paper-server's
     // publish-wiki.ps1); wiki.html?w=legacy shows wiki/legacy.md (bds-server's publish-wiki.ps1).
     // Each ## heading becomes its own panel; combat sections get the red PvP look.
     const WIKIS = {
@@ -268,9 +271,39 @@
             },
             pvp: ['broken-crown', 'outbreak-ground-zero'],
             factions: false
+        },
+        // Hand-written (no publish script): wiki/house-of-horrors.md and wiki/mods.md.
+        discord: {
+            file: 'wiki/house-of-horrors.md',
+            title: 'House of Horrors Wiki',
+            description: "A member's guide to The House of Horrors, TheCoberto's Discord community",
+            h1: 'HOUSE OF HORRORS',
+            sub: '💬 The Discord Community 💬',
+            motto: 'Game, connect and collaborate.',
+            link: 'https://discord.gg/XttGMkj', linkText: 'Join: discord.gg/XttGMkj',
+            placeholder: '🔎 Search the House of Horrors wiki (rules, channels, commits...)',
+            foot: '<span>The House of Horrors</span>. Join at <a href="https://discord.gg/XttGMkj" target="_blank" rel="noopener">discord.gg/XttGMkj</a>',
+            icons: { 'joining': '🚪', 'rules': '📜', 'whats-inside': '🏚', 'sister-communities': '👑', 'faq': '❓' },
+            pvp: [],
+            factions: false
+        },
+        mods: {
+            file: 'wiki/mods.md',
+            title: 'Mods Wiki',
+            description: "How to install and use TheCoberto's Minecraft Bedrock add-ons",
+            h1: 'MY MODS',
+            sub: "⛏️ TheCoberto's Minecraft Add-ons ⛏️",
+            motto: 'Recipes, commands and how-tos for every add-on.',
+            link: 'mods.html', linkText: 'Downloads: the Mods page',
+            placeholder: '🔎 Search the mods (soda, candyman, cleanup...)',
+            foot: 'Made by <span>TheCoberto</span>. Downloads on <a href="mods.html">the Mods page</a>',
+            icons: { 'installing': '📦', 'beverages': '🥤', 'skeleton-variants': '💀', 'world-cleanup': '🧹', 'faq': '❓' },
+            pvp: [],
+            factions: false
         }
     };
-    const which = new URLSearchParams(location.search).get('w') === 'legacy' ? 'legacy' : 'kingdom';
+    const wParam = new URLSearchParams(location.search).get('w');
+    const which = WIKIS[wParam] ? wParam : 'kingdom';
     const W = WIKIS[which];
     const ICONS = W.icons, PVP = W.pvp;
     document.querySelector(`.wiki-switch a[data-wiki="${which}"]`).setAttribute('aria-current', 'page');
@@ -281,7 +314,14 @@
         document.querySelector('.hero .sub').textContent = W.sub;
         document.querySelector('.hero .motto').textContent = W.motto;
         document.querySelector('.banners').remove();
-        document.querySelector('#ip b').nextSibling.textContent = ` ${W.address} port ${W.port} `;  // the text after ▶
+        if (W.address) document.querySelector('#ip b').nextSibling.textContent = ` ${W.address} port ${W.port} `;  // the text after ▶
+        else {
+            // No server address to copy: the box becomes a plain link.
+            const a = document.createElement('a');
+            a.className = 'ip'; a.href = W.link; a.innerHTML = `<b>▶</b> ${W.linkText}`;
+            if (/^https?:/.test(W.link)) { a.target = '_blank'; a.rel = 'noopener'; }
+            document.getElementById('ip').replaceWith(a);
+        }
         document.getElementById('q').placeholder = W.placeholder;
         document.getElementById('foot').innerHTML = W.foot;
     }
@@ -291,7 +331,7 @@
     const slug = t => t.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     const esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-    document.getElementById('ip').addEventListener('click', () => {
+    document.getElementById('ip')?.addEventListener('click', () => {
         const note = document.getElementById('ipnote');
         navigator.clipboard?.writeText(copyText)
             .then(() => { note.textContent = 'copied!'; setTimeout(() => note.textContent = 'click to copy', 1500); })
