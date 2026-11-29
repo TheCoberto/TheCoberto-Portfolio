@@ -151,7 +151,7 @@ Home of the server's top player.
 - **World Border**: the Overworld and the Nether have a border, scaled 1:8 like Nether travel, so Nether highways still work but can't take you past the edge.
 - **Area Titles**: a title pops up when you walk into a named area.
 - **One Player Sleep**: only one player needs to sleep to skip the night and clear the weather.
-- **Live Map**: the server has a live web map of the world, builds and online players. The link is in the [Discord](#discord). Other players can see you on it too.
+- **Live Map**: the server has a live web map of the world, builds and online players. The link is in the [Discord](#discord). Other players can see you on it too. Tilt the camera toward the horizon and look at the sky: someone is watching over the world.
 
 ## Land and Protection
 
@@ -522,6 +522,8 @@ Very rarely (about 1 in 1,000), a creeper or skeleton spawning in the overworld 
 
 #### The Moon
 Some nights the moon looks... different. It's random (most nights it's just the moon) and it's gone by sunrise.
+
+It can also show up out of nowhere. If chat says you're being **watched from above**, look up.
 
 - You need the **server resource pack** (accept it when you join).
 - **Bedrock:** if it starts while you're online, rejoin to see it.
