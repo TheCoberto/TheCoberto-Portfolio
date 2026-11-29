@@ -628,7 +628,7 @@ Each faction has small perks and one drawback. They follow your faction, so swit
 | 🔴 Crimson Dominion | Fire Resistance in the Nether; 3s Speed after a kill (every 10s) | 1 less hunger point from each meal |
 
 #### Clans
-Player-made groups for friends and allies (`/clan`). Make your own, invite members, pick a tag, and track kills, deaths and KDR. Clans can ally or become rivals, and clan battles are organized by players.
+Player-made groups for friends and allies. Type `/clan` (or pick **Clans** in the compass menu) for the clan menu. Make your own, invite members, pick a tag, and track kills, deaths and KDR. Clans can ally or become rivals, and clan battles are organized by players.
 
 A clan is deleted after **90 days** with none of its members online, and a player's clan data after 90 days away. A deleted clan isn't gone for good: **any member** can bring it back with `/clanrestore` and becomes its leader. The old leaders come back as leaders, and old members who aren't in another clan rejoin with their ranks, allies, rivals, clan home and founding date. The bank starts empty. If you had a clan that was deleted, you're reminded when you join, with a **[Restore]** button. A clan its players **disbanded** can only be restored by one of its old leaders.
 
