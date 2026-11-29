@@ -73,7 +73,7 @@ The heart of the server, where everyone starts.
 - **Parkour**: the Puddle, Deep End and Fred courses pay money when you finish. See [Parkour](#parkour).
 - **Beverage Stand**: the bartender sells Mugs ($100), Milk, Honey and Strength, and the fountain pours any drink into an empty Mug. See [Drinks](#drinks).
 - **Soda Machine**: Soda, Strong Soda and Extended Soda.
-- **Music Selector**: pay to queue a song for everyone nearby: any music disc, or one of 70 tracks from the game's own soundtrack (Sweden, Aria Math, Wet Hands and more). The soundtrack ones need the server resource pack, which the server offers when you join.
+- **Music Selector**: pay to queue a song for everyone nearby: any music disc, or one of 70 tracks from the game's own soundtrack (Sweden, Aria Math, Wet Hands and more). The soundtrack ones need the server resource pack, which the server offers when you join. Chat tells everyone nearby what was queued and what's playing, and where ("Now playing Sweden in The Oasis"). There's another one in the [VIP Lounge](#vip-lounge).
 - **XP Trader**: sell your XP levels for $10 each, up to 50 a day. See [XP Trader](#xp-trader).
 - **Community Chests**: shared chests anyone can open. Take what you need and leave spare items for other players. Please don't empty them or fill them with junk.
 - **NPCs**: see [NPCs at The Oasis](#npcs-at-the-oasis) below.
@@ -297,7 +297,7 @@ VIPs get more out of the same game: no pay-to-win weapons or armor.
 #### VIP Lounge
 `/viplounge` · `/lounge`
 
-A private lounge in its own world, only for VIPs (and staff). It has a full enchanting setup, a workshop (anvil, smithing table, grindstone, crafting table, brewing stand, stonecutter, cartography table), ender chests, a fountain and a jukebox. Your inventory comes with you, and nothing there can hurt you. `/viplounge leave` takes you back to where you were.
+A private lounge in its own world, only for VIPs (and staff). It has a full enchanting setup, a workshop (anvil, smithing table, grindstone, crafting table, brewing stand, stonecutter, cartography table), ender chests, a fountain and its own **Music Selector**. Your inventory comes with you, and nothing there can hurt you. `/viplounge leave` takes you back to where you were.
 
 ## Games and Fun
 
