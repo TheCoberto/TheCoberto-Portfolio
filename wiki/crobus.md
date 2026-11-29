@@ -327,10 +327,22 @@ A minigame in its own world, for Java and Bedrock. Talk to the **Traveler** at T
 
 - `/spleef join` puts you in the queue. A round starts 15 seconds after **2 players** are waiting.
 - Everyone gets a shovel and drops onto the snow. Dig the snow out from under the others: fall through and you're out.
-- The **last one standing wins $100**. The first **5 wins a day** pay; after that you play for glory.
+- The **last one standing wins $100**. The first **5 minigame wins a day** pay (Spleef and Thimble together); after that you play for glory.
 - `/spleef leave` takes you back where you came from.
 
 > **Your inventory is safe.** The minigames world has its own inventory, so you arrive empty-handed and get your survival gear, XP and health back when you leave. Your money is the same everywhere. No damage, hunger or building there.
+
+### Thimble
+Next to Spleef in the minigames world. Talk to the **Traveler** at The Oasis and pick **Thimble**, or type `/thimble`.
+
+- `/thimble join` puts you in line. The round starts 10 seconds later; anyone who joins before then plays too.
+- Take turns jumping off the diving board at the top of the tower into the pool below.
+- **Land in water**: that spot turns into your color of wool and you get **1 point**. Land in a one-block hole with no water next to it (a **thimble**) for **3 points**.
+- **Land on wool or miss the pool** (or wait more than 20 seconds) and you're out.
+- **Playing alone?** Keep jumping until you miss and try to beat your best score.
+- **With friends**: the last one left wins **$100**. If the pool fills up, the most points wins.
+- Prize money counts toward the same **5 paid minigame wins a day** as Spleef.
+- `/thimble leave` takes you back where you came from. Your inventory is safe, like in Spleef.
 
 ### Drinks
 
@@ -624,6 +636,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/clanrestore` | Bring back a deleted [clan](#clans) you were in. You become its leader |
 | `/pa leave` | Leave a [parkour](#parkour) course |
 | `/spleef`, `/spleef join`, `/spleef leave` | Go to [Spleef](#spleef), queue for a round, go back |
+| `/thimble`, `/thimble join`, `/thimble leave` | Go to [Thimble](#thimble), get in line, go back |
 
 ### Inventory and Tools Commands
 | Command | What it does |
