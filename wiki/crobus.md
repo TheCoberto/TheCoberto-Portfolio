@@ -406,6 +406,17 @@ A dungeon in the minigames world. Talk to the **Minigames** NPC at The Oasis (or
 - Your **best wave** is saved. Reach **wave 10** and everyone still in the game gets **$100**, counting toward the same **5 paid minigame wins a day**.
 - Nobody really dies, there's no friendly fire, and your inventory is safe.
 
+### Snake
+Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Snake**, or type `/snake`.
+
+- `/snake join` puts you in the queue. The round starts 15 seconds later; anyone who joins before then plays too.
+- Every block you step off turns into **your tail**, a line of carpet in your color.
+- Eat the **golden apples** (gold pressure plates) to grow longer and score a point.
+- **Step onto any tail**, even your own, and you're out. You also **can't stand still** for more than a second or so.
+- **Playing alone?** Eat as many apples as you can and beat your best.
+- **With friends**: the **last snake left wins $100**, counting toward the same **5 paid minigame wins a day**.
+- `/snake leave` takes you back where you came from. Your inventory is safe.
+
 ### Drinks
 
 #### Brewed Drinks
@@ -706,6 +717,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/boxing`, `/boxing join`, `/boxing leave` | Go ringside at [Boxing](#boxing), get in line to fight, go back |
 | `/pvparena`, `/pvparena join`, `/pvparena leave` | Go to the [PvP Arena](#pvp-arena), get in line to duel, go back |
 | `/mobarena`, `/mobarena join`, `/mobarena leave` | Go to the [Mob Arena](#mob-arena) dungeon, join the next game, go back |
+| `/snake`, `/snake join`, `/snake leave` | Go to [Snake](#snake), queue for a round, go back |
 
 ### Inventory and Tools Commands
 | Command | What it does |
