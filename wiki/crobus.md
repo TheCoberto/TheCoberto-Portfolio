@@ -61,6 +61,9 @@ Right-click a **compass** any time for a menu of the most-used commands, or see 
 
 Breaking the rules gets a temporary ban the first time and a permanent ban for repeat offenders. Cheating has immediate consequences.
 
+#### Jail
+For smaller offenses, staff can put you in **jail** instead of banning you. Jail is a sealed cell deep underground: you can't use commands, teleport out or break blocks until your time is up, and logging out doesn't get you out sooner because the timer keeps running while you're offline. When you're released, you go back to where you were.
+
 ## Places and Travel
 
 ### Locations
