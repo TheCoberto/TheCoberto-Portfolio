@@ -364,6 +364,8 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 ### Minigames
 All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (on the sand island next to Warps), or type `/minigames`, and pick a game. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
 
+**No shopping in the minigames:** the shop, `/sellall` and the auction house don't work in the minigames world, so game kits can't be sold and nobody can buy a win.
+
 **The Game Menu compass:** in the minigames world, the last slot of your hotbar always has a **Game Menu** compass. Right-click it (tap and hold on Bedrock) to **play** the game you're at, **leave** it, pick **another game**, **leave the minigames** world, or vote in the Arcade. It can't be dropped or lost, and comes back by itself after a game clears your inventory.
 
 ### Arcade Mode
