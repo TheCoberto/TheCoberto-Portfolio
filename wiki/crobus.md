@@ -384,6 +384,15 @@ Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **Bo
 - Leaving the ring mid-fight forfeits. `/boxing leave` takes you back where you came from. Your inventory is safe.
 - **Peaceful players can box too**: the Peaceful/Fighter setting doesn't apply in the minigames world.
 
+### PvP Arena
+Also in the minigames world. Talk to the **Traveler** at The Oasis and pick **PvP Arena**, or type `/pvparena` (`/duel` works too).
+
+- `/pvparena join` gets you in line. When there are **2 fighters**, the first two in line duel.
+- **Same kit for both**, every round: iron armor, an iron sword, a bow with 16 arrows and a shield. Your own gear stays safe at home.
+- **Best of 3**. Nobody really dies: the blow that would kill you ends the round and both fighters are healed.
+- The winner gets **$100**, counting toward the same **5 paid minigame wins a day**.
+- Leaving the arena mid-duel forfeits. Watch from the glass deck above. Peaceful players can duel too.
+
 ### Drinks
 
 #### Brewed Drinks
@@ -681,6 +690,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/koth`, `/koth join`, `/koth leave` | Go to [King of the Hill](#king-of-the-hill), queue for a round, go back |
 | `/blockparty`, `/blockparty join`, `/blockparty leave` | Go to [Block Party](#block-party), join the party, go back |
 | `/boxing`, `/boxing join`, `/boxing leave` | Go ringside at [Boxing](#boxing), get in line to fight, go back |
+| `/pvparena`, `/pvparena join`, `/pvparena leave` | Go to the [PvP Arena](#pvp-arena), get in line to duel, go back |
 
 ### Inventory and Tools Commands
 | Command | What it does |
