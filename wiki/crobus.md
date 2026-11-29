@@ -171,7 +171,7 @@ Claims cost **claim blocks**: one per block of ground, so a 10×10 claim uses 10
 **Getting more claim blocks**
 - **Play:** you start with 100 and earn **100 more every hour** you're online, up to 80,000.
 - **Buy them:** `/buyclaimblocks <amount>` costs **$25 a block**. `/buyclaimblocks` on its own shows your balance and the price.
-- **Sell spares:** `/sellclaimblocks <amount>` gives you **$6 a block** back for ones you aren't using.
+- **VIPs** get **500 bonus claim blocks** once, the first time they log in as VIP.
 
 **Making the claim bigger**
 1. Hold a **golden shovel** and stand by your claim so its border lights up.
@@ -312,6 +312,7 @@ VIPs get more out of the same game: no pay-to-win weapons or armor.
 | Server Shop prices | Normal | **5% off** everything |
 | Selling to the Server Shop | Normal | **5% more** for everything |
 | Graves last | 3 hours | **12 hours** |
+| Claim blocks | 100 to start, +100 an hour | **+500 bonus**, once |
 | VIP Lounge | No | **Yes**: `/viplounge` (or the compass menu) |
 
 #### VIP Lounge
@@ -804,7 +805,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/trustlist` | Who's trusted in the claim you're standing in |
 | `/claimslist` | Your claims and how many claim blocks you have left |
 | `/abandonclaim` | Delete the claim you're standing in |
-| `/buyclaimblocks`, `/sellclaimblocks <amount>` | Buy claim blocks at $25 each, sell spares back at $6 (see [Expanding Your Claim](#expanding-your-claim)) |
+| `/buyclaimblocks <amount>` | Buy claim blocks at $25 each (see [Expanding Your Claim](#expanding-your-claim)) |
 | `/clan` | [Clan](#clans) menu: make, join and manage clans |
 | `/clanrestore` | Bring back a deleted [clan](#clans) you were in. You become its leader |
 | `/pa leave` | Leave a [parkour](#parkour) course |
