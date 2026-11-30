@@ -717,6 +717,8 @@ Each faction has small perks and one drawback. They follow your faction, so swit
 #### Clans
 Player-made groups for friends and allies. Type `/clan` (or pick **Clans** in the compass menu) for the clan menu. Make your own, invite members, pick a tag, and track kills, deaths and KDR. Clans can ally or become rivals, and clan battles are organized by players.
 
+**Clan home:** a clan leader stands at your base and types **`/clan home set`**. Then anyone in the clan can use **`/clan home`** to teleport there (10-second wait, free). Leaders can **move** it later with `/clan home set` again, once every **7 days**. The first home is set right away.
+
 A clan is deleted after **90 days** with none of its members online, and a player's clan data after 90 days away. A deleted clan isn't gone for good: **any member** can bring it back with `/clanrestore` and becomes its leader. The old leaders come back as leaders, and old members who aren't in another clan rejoin with their ranks, allies, rivals, clan home and founding date. The bank starts empty. If you had a clan that was deleted, you're reminded when you join, with a **[Restore]** button. A clan its players **disbanded** can only be restored by one of its old leaders.
 
 ### Graves
@@ -940,7 +942,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/abandonclaim` | Delete the claim you're standing in |
 | `/buyclaimblocks <amount>` | Buy claim blocks at $25 each (see [Expanding Your Claim](#expanding-your-claim)) |
 | `/clan` | [Clan](#clans) menu: make, join and manage clans |
-| `/clan home`, `/clan home set` | Go to your [clan](#clans) home; leaders set it (once) |
+| `/clan home`, `/clan home set` | Go to your [clan](#clans) home; leaders set or move it (once a week) |
 | `/clanrestore` | Bring back a deleted [clan](#clans) you were in. You become its leader |
 | `/pa joinall` | Pick a [parkour](#parkour) course from a menu |
 | `/pa leave` | Leave a [parkour](#parkour) course |
