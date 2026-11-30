@@ -845,6 +845,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/rewards` | Your [Daily Rewards](#daily-rewards) |
 | `/stat` | [Stats](#stats) for you, other players or the server |
 | `/event` | What the [Weekly Event](#weekly-events) is, when, and the live standings |
+| `/fart` | 💨 Exactly what it sounds like (30-second cooldown) |
 | `/links` | Clickable links to the wiki, the live map and Discord (or `/wiki`, `/map`, `/discord`) |
 
 ### Travel Commands
