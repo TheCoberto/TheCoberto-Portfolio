@@ -349,6 +349,21 @@ VIPs get more out of the same game: no pay-to-win weapons or armor.
 
 A private lounge in its own world, only for VIPs (and staff). It has a full enchanting setup, a workshop (anvil, smithing table, grindstone, crafting table, brewing stand, stonecutter, cartography table), ender chests, a fountain and its own **Music Selector**. Your inventory comes with you, and nothing there can hurt you. `/viplounge leave` takes you back to where you were.
 
+### Hall of Fame
+`/halloffame` · `/hof` (or **Hall of Fame** in the Warps menu)
+
+Open to everyone. A trophy hall in its own world with every event champion on the wall: the newest winners, who has the most wins, the current Faction War champions, a **Legends** wall of past build contests and quests, and how to get into the Winner's Club. It has its own **Music Selector** too. `/halloffame leave` takes you back.
+
+### Winner's Club
+`/winnersclub` · `/club` (or **Winner's Club** in the Warps menu)
+
+A members-only lounge for event winners, with enchanting, a workshop, ender chests, a fountain and its own **Music Selector**. Your inventory comes with you. How to get in:
+
+- **For good:** win 1st in a **Minigame Tournament** (Wed 8 PM) or **Race Night** (Fri 8 PM), be the week's top **Crate Drop** hunter, or win a server build contest or special event (staff add those).
+- **While you're champion:** help your faction win the **Faction War**. Everyone who helped the winning faction is in until the next war's winners take over.
+
+`/winnersclub leave` takes you back.
+
 ## Games and Fun
 
 ### Mystical Slots
@@ -829,7 +844,9 @@ The server supports **proximity voice chat**: you hear players near you, and the
 
 ### Pets
 Tamed wolves, cats, parrots and other pets get extra care here.
-- **Sneak and double-click your pet** to open its **pet menu**.
+- **`/pets`** (or `/pet`, `/mypets`) opens a menu of **all your pets**, wherever they are.
+- **Sneak and double-click your pet** to open that pet's menu.
+- **Give a pet away:** type **`/givepet <player>`**, then right-click your pet. It now belongs to them. Changed your mind? **`/givepet cancel`**.
 
 - **Wolves stay out of creeper fights**: they won't attack creepers, so they won't get blown up next to you.
 - Cats don't chase monsters, so they stay put in your base.
@@ -884,6 +901,10 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/warp <name>` | Go to a warp: `oasis`, `practice`, `nether`, `end`, `shroom`, `ice`, `tree`, `market` |
 | `/hq` | Go to your [faction's HQ](#faction-hqs) |
 | `/viplounge` | The [VIP Lounge](#vip-lounge) (VIPs only; `/viplounge leave` to go back) |
+| `/pets` | Menu of all your [pets](#pets) |
+| `/givepet <player>`, `/givepet cancel` | Give a [pet](#pets) away: type it, then right-click the pet |
+| `/halloffame` | The [Hall of Fame](#hall-of-fame) (everyone) |
+| `/winnersclub` | The [Winner's Club](#winners-club) (event winners only) |
 | `/stall` | Your [Market District](#market-district) stall: `claim`, `tp`, `leave` |
 | `/warpmenu` | Open the Warp Menu |
 | `/sethome <name>`, `/home <name>` | Save a home, then go back to it |
@@ -919,6 +940,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/abandonclaim` | Delete the claim you're standing in |
 | `/buyclaimblocks <amount>` | Buy claim blocks at $25 each (see [Expanding Your Claim](#expanding-your-claim)) |
 | `/clan` | [Clan](#clans) menu: make, join and manage clans |
+| `/clan home`, `/clan home set` | Go to your [clan](#clans) home; leaders set it (once) |
 | `/clanrestore` | Bring back a deleted [clan](#clans) you were in. You become its leader |
 | `/pa joinall` | Pick a [parkour](#parkour) course from a menu |
 | `/pa leave` | Leave a [parkour](#parkour) course |
