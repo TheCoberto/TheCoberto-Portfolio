@@ -365,6 +365,37 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 - `/pa leave` quits the course you're on.
 - Finishing a course is announced to everyone, with your time.
 
+### Weekly Events
+Every **Saturday at 8 PM Eastern** there's a different event, picked at random each week. It's announced on Discord and in game the day before, with a reminder 15 minutes before it starts. Type `/event` any time to see what's next and the live standings.
+
+| Event | How to win |
+|---|---|
+| 🎁 **Crate Hunt** | Fresh crates are hidden around the map near The Oasis. Open the most crates (Holiday Crates count double). |
+| 🏆 **Minigame Tournament** | One minigame, picked for the week. Most wins in the hour. |
+| 🏁 **Race Night** | Ice Boat Racing, Elytra Rings or the Parkour Race. Fastest time in the hour. |
+| 🚩 **Control Point** | All three [Control Points](#control-points) go live. **Fighters** capture them for their faction and hold them. Every point your faction holds scores every second. Peaceful players can't capture. |
+
+The top 3 win **$3,000, $1,500 and $750**. In Control Point, every online member of the winning faction gets **$1,000**.
+
+#### Control Points
+Three permanent arenas around the world, each with its own look and a beacon in the middle. **Nobody can break or build there, ever.** Between events they sit neutral (white). During a **Control Point** event they all go live:
+
+| Point | Where | Look |
+|---|---|---|
+| 🏜️ **Oasis Point** | 190, -530 (south of the Practice Area) | Sandstone |
+| 🌲 **Wild Point** | 500, -200 (east of The Oasis) | Mossy ruins |
+| 🏰 **Far Point** | -580, -784 (between the faction HQs) | Dark blackstone fortress |
+
+- **To capture one**, stand inside its wool ring with your faction. If your faction has more **Fighters** in the ring than any other for **10 seconds**, it's yours: the ring and the beacon's beam turn your faction's color.
+- **A tie means contested**: nobody makes progress until one side has more.
+- **Every point your faction holds scores a point every second**, so holding two scores twice as fast.
+- **Peaceful players and newbies can't capture**, but they can visit.
+- When the event ends, the faction with the most points wins, and every online member gets **$1,000**. All points go back to neutral.
+- **You can't switch factions during a Control Point event.** Switching opens again when it ends.
+
+#### Faction Battle
+All week long, the factions compete too, switching each week between **kills** (killing players from other factions) and **money earned** (jobs, selling, shops). It ends at the Saturday event: every member of the winning faction who helped gets **$1,500**, and the week's top player gets **$2,500** more. Points stay with the faction you earned them for, so switching factions mid-week doesn't take them with you. The events channel on Discord keeps the history of every winner.
+
 ### Minigames
 All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (on the sand island next to Warps), or type `/minigames`, and pick a game. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
 
@@ -805,6 +836,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/reportmenu` | Pick an online player to report to staff (or `/report <player>`) |
 | `/rewards` | Your [Daily Rewards](#daily-rewards) |
 | `/stat` | [Stats](#stats) for you, other players or the server |
+| `/event` | What the [Weekly Event](#weekly-events) is, when, and the live standings |
 | `/links` | Clickable links to the wiki, the live map and Discord (or `/wiki`, `/map`, `/discord`) |
 
 ### Travel Commands
