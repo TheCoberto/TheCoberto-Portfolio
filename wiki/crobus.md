@@ -228,6 +228,8 @@ Jobs pay you for normal play: mining, farming, chopping, hunting, fishing and mo
 #### Server Shop
 `/shop`: buy and sell at server prices. Some items have limited stock that restocks over time. Prices move with supply and demand: selling lots of an item lowers its sell price by up to 20% (Ores hold their price longest; Farming, Mobs, iron and gold drop faster), and prices slowly drift back over a few hours.
 
+**Selling fast:** `/sell` opens the sell menu (drop items in, see the price, sell). `/sell hand` sells everything like what you're holding, and `/sell all` sells your whole inventory. (`/sellgui` and `/sellall` work too.)
+
 #### Magic Shop
 A rotating shop with rare items that changes completely **every hour**. If you see something you want, grab it before it's gone.
 
@@ -904,6 +906,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | Command | What it does |
 |---|---|
 | `/spawn` | Back to The Oasis |
+| `/back` | Back to where you were before your last teleport (not after dying) |
 | `/warp <name>` | Go to a warp: `oasis`, `practice`, `nether`, `end`, `shroom`, `ice`, `tree`, `market` |
 | `/hq` | Go to your [faction's HQ](#faction-hqs) |
 | `/viplounge` | The [VIP Lounge](#vip-lounge) (VIPs only; `/viplounge leave` to go back) |
@@ -928,6 +931,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/baltop` | The richest players |
 | `/pay <player> <amount>` | Send money to someone |
 | `/shop` | [Server Shop](#server-shop) |
+| `/sell`, `/sell hand`, `/sell all` | Sell to the [Server Shop](#server-shop): the sell menu, what you hold, or your whole inventory |
 | `/ah` | [Auction House](#auction-house). Hold an item and `/ah sell <price>` to list it |
 | `/jobs browse`, `/jobs join <job>` | See and join [jobs](#jobs) |
 | `/jobs stats` | Your job levels and progress |
