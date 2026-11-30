@@ -898,7 +898,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/fart` | 💨 Exactly what it sounds like (30-second cooldown) |
 | `/bounties` | Today's [Daily Bounties](#things-to-do-at-the-oasis) and your progress |
 | `/fortune` | Madame Zora reads your fortune (once a day) |
-| `/links` | Clickable links to the wiki, the live map and Discord (or `/wiki`, `/map`, `/discord`) |
+| `/links` | Links to the wiki, the live map and Discord (or `/wiki`, `/map`, `/discord`). Clickable on Java; on Bedrock you get the address to type plus a pop-up |
 
 ### Travel Commands
 | Command | What it does |
