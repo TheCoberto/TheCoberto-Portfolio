@@ -406,7 +406,7 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 - Finishing a course is announced to everyone, with your time.
 
 ### Weekly Events
-Something happens every week. Type `/event` any time to see what's on, the standings and what's next. Everything is announced in **#events** on [Discord](#discord) (with an @Events ping you can turn off in Channels & Roles).
+Something happens every week. Type `/event` any time to see what's on, the standings and what's next. **#events** on [Discord](#discord) has the **schedule board**: what's on, what's coming up and past winners. Every announcement, reminder, start, result, daily standing and crate drop goes in its **Event Updates** thread: follow it to get them. The @Events ping can be turned off in Channels & Roles.
 
 | Event | When | What |
 |---|---|---|
@@ -427,7 +427,7 @@ The Tournament and Race Night pay the top 3 **$3,000, $1,500 and $750**.
 
 Points stay with the faction you earned them for.
 
-📊 **Every day of the battle**, at the hour it started, the standings so far are posted in **#events**: each faction's points, kills, money and time held, the leader in each category, and who holds each Control Point. The [Faction War board](#things-to-do-at-the-oasis) at The Oasis shows them live and keeps the final standings up after the battle.
+📊 **Every day of the battle**, at the hour it started, the standings so far are posted in the **Event Updates** thread in #events: each faction's points, kills, money and time held, the leader in each category, and who holds each Control Point. The [Faction War board](#things-to-do-at-the-oasis) at The Oasis shows them live and keeps the final standings up after the battle.
 
 #### Control Points
 Three permanent arenas around the world, each with its own look and a beacon in the middle. **Nobody can break or build there, ever.** They're live during the Faction War battle and sit neutral (white) the rest of the time.
