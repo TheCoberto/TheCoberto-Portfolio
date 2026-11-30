@@ -417,6 +417,8 @@ Something happens every week. Type `/event` any time to see what's on, the stand
 
 The Tournament and Race Night pay the top 3 **$3,000, $1,500 and $750**.
 
+In game, every big moment shows **on your screen with a sound**: an event coming up, the 15-minute reminder, the start, the winner, and new crates. The Faction War gets a **raid horn**, and a **10-second countdown** right before the battle begins.
+
 #### Faction War
 1. **Prep (Saturday to Monday):** the war is announced. Gear up, and **switch factions now if you want**.
 2. **Battle (Monday to Saturday):** **faction switching is locked**. Four things count for your faction:
