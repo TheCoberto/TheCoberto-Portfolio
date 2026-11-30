@@ -412,6 +412,8 @@ The Tournament and Race Night pay the top 3 **$3,000, $1,500 and $750**.
 
 Points stay with the faction you earned them for.
 
+📊 **Every day of the battle**, at the hour it started, the standings so far are posted in **#events**: each faction's points, kills, money and time held, the leader in each category, and who holds each Control Point. The [Faction War board](#things-to-do-at-the-oasis) at The Oasis shows them live and keeps the final standings up after the battle.
+
 #### Control Points
 Three permanent arenas around the world, each with its own look and a beacon in the middle. **Nobody can break or build there, ever.** They're live during the Faction War battle and sit neutral (white) the rest of the time.
 
