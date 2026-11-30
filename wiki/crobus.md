@@ -275,6 +275,7 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
   - **lantern posts** and a bench along the south path, and a **flower garden** with beehives
   - a **reading deck** over the lake next to the sand causeway, with bookshelves and a lectern
   - a **hot spring** on the Warped Forest side: soul sand bubbles you up, and soul campfires steam beside it
+  - the **Oasis Library** on the warped island north of the plaza: shelves, a loft, reading tables and lecterns
 
 ### XP Trader
 Talk to the XP Trader at [The Oasis](#the-oasis-spawn) (or type `/xptrader`) to sell XP levels for **$10 a level**, up to **50 levels a day**. The menu sells 1, 5 or 10 levels; `/sellxp <levels>` sells any amount from anywhere, and `/sellxp` on its own shows how many you can still sell today. The limit resets at midnight (server time).
