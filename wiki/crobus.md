@@ -41,6 +41,7 @@ The first time you join, you get a free **Starter Kit**:
 That's the whole kit. You start with **$0** and no armor or food, so earn your first money with [Jobs](#jobs) and claim your [Daily Rewards](#daily-rewards) for food and XP. You also start with an hour of [Newbie Protection](#newbie-protection) from other players.
 
 ### Your First Day
+**New here?** Talk to the **Guide**, the cartographer standing right in front of spawn, or type `/guide`. It walks you through the rules and these steps, with a button for each.
 1. **Pick Peaceful or Fighter** when you first join. Not sure? Read [PvP: Peaceful or Fighter](#pvp-peaceful-or-fighter).
 2. **Pick a class**: the class menu opens right after, or use `/class` later. See [Classes](#classes).
 3. **Find a spot** with `/tpr`, then **claim it** with a golden shovel. See [Land Claims](#land-claims).
@@ -86,7 +87,7 @@ Click an NPC to talk to it. Some open a menu.
 
 | NPC | What it does |
 |---|---|
-| **Guide** | Helps new players find their way. |
+| **Guide** | Right in front of spawn. Click for the **Start Here** menu: the story, the rules, your first steps and where to go (also `/guide`). |
 | **Welcoming Crew Member** | Greets new players: "Hi! I hope you like reading!" |
 | **Notch** | Has retired to The Oasis. His advice: save up for PvP protection so you can claim land. |
 | **Warps** | Opens the [Warp Menu](#warps-and-spawn). |
