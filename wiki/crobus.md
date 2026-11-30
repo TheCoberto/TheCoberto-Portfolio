@@ -102,11 +102,17 @@ Click an NPC to talk to it. Some open a menu.
 | **Mr. Blub** | A swimmer you might spot around spawn. |
 | **Tarl** | The Oasis blacksmith. |
 | **Mooshroom**, **Treehouse**, **Vamps** | Statues for the old clans of the same names. |
+| **Wandering Merchant** | Walks a loop around The Oasis: the plaza, the Warped Forest side, the huts and over the bridge to the Practice Area. Click him for his [shop](#things-to-do-at-the-oasis), with new wares every day. |
+| **Madame Zora** | By the Wishing Well. Reads your fortune once a day (`/fortune`), and sometimes grants Luck. |
+| **The Bard** | Plays you a song when you talk to him: a different tune and instrument each time. |
+| **Pepper Pete** | On the Market dock. Click him for a fishing tip. |
+| **Oasis Guard** | Keeps an eye on the plaza. |
+| **Splash** | A dolphin who swims around the lake. |
 
 #### Practice Area
 `/warp practice`
 
-A PvP arena for training. **Keep inventory and keep XP are on**, so you can fight without losing your items. Deaths still count as PvP deaths, but you won't drop a [grave](#graves).
+A PvP arena for training under a black tinted-glass dome, built around a big jungle tree. The Wandering Merchant walks over the bridge to visit. **Keep inventory and keep XP are on**, so you can fight without losing your items. Deaths still count as PvP deaths, but you won't drop a [grave](#graves).
 
 #### Nether and End Hubs
 `/warp nether` · `/warp end`
@@ -251,6 +257,24 @@ Player shop docks on the Oasis lake, at The Oasis. There are **10 stalls**, free
 **Your chests are safe:** only the stall's owner can open chests in a stall. Customers buy and sell through your shop sign, so they never need to open the chest.
 
 Keep your stall stocked. A stall that sits empty for 2 weeks may be given to someone else.
+
+### Things to Do at The Oasis
+- **Leaderboards** float over the north beach: the richest players, the top killers and who has played the most.
+- **Faction War board**: behind the faction leaders on the spawn island, the current war's standings, when the battle starts or ends, and who won last time. After a battle it keeps the **final standings** up until the next one starts.
+- **Daily Bounties**: three tasks a day, like *Kill 20 Zombies* or *Mine 16 Iron Ore*, for $250 to $600 each. The board is on the beach; type `/bounties` for your progress. New ones every midnight.
+- **Wishing Well** on the west beach: right-click the water to toss in $10 and make a wish. Usually nothing happens... but sometimes you get a little money back, a snack or a golden apple, and once in a while **$150** (the whole server hears about it).
+- **Madame Zora**, by the well, reads your fortune once a day (`/fortune`). Sometimes the spirits grant you Luck.
+- **The Bard** plays a tune if you talk to him, **Pepper Pete** on the Market dock has fishing tips, and keep an eye out for **Splash** in the lake.
+- At night, **fireflies** glow over the lake.
+- Three little **Oasis huts** sit at the south edge of The Oasis, each with a bed, a barrel, a crafting table and a furnace.
+- **Warped homes:** three fungus houses on the Warped Forest side of The Oasis (around 42 -202, 46 -224 and 41 -190), with warped wood walls, a wart-cap roof, shroomlights and a bed.
+- **Wandering Merchant:** he walks a loop around The Oasis (the plaza, the Warped Forest side, the huts and over the bridge to the Practice Area), so you'll run into him all over. Click him for his shop: 6 to 10 wares a day (ender pearls, name tags, saddles, XP bottles and now and then rare finds like a Totem, Heart of the Sea or a Trident). Stock is limited, shared by everyone, sometimes sold out, and restocks every day at midnight.
+- **Cozy spots** to hang out:
+  - a **campfire circle** with log benches on the west beach, by the Wishing Well
+  - a **hammock and picnic corner** between the huts
+  - **lantern posts** and a bench along the south path, and a **flower garden** with beehives
+  - a **reading deck** over the lake next to the sand causeway, with bookshelves and a lectern
+  - a **hot spring** on the Warped Forest side: soul sand bubbles you up, and soul campfires steam beside it
 
 ### XP Trader
 Talk to the XP Trader at [The Oasis](#the-oasis-spawn) (or type `/xptrader`) to sell XP levels for **$10 a level**, up to **50 levels a day**. The menu sells 1, 5 or 10 levels; `/sellxp <levels>` sells any amount from anywhere, and `/sellxp` on its own shows how many you can still sell today. The limit resets at midnight (server time).
@@ -846,6 +870,8 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/stat` | [Stats](#stats) for you, other players or the server |
 | `/event` | What the [Weekly Event](#weekly-events) is, when, and the live standings |
 | `/fart` | 💨 Exactly what it sounds like (30-second cooldown) |
+| `/bounties` | Today's [Daily Bounties](#things-to-do-at-the-oasis) and your progress |
+| `/fortune` | Madame Zora reads your fortune (once a day) |
 | `/links` | Clickable links to the wiki, the live map and Discord (or `/wiki`, `/map`, `/discord`) |
 
 ### Travel Commands
