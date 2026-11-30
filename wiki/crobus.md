@@ -366,19 +366,29 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 - Finishing a course is announced to everyone, with your time.
 
 ### Weekly Events
-Every **Saturday at 8 PM Eastern** there's a different event, picked at random each week. It's announced on Discord and in game the day before, with a reminder 15 minutes before it starts. Type `/event` any time to see what's next and the live standings.
+Something happens every week. Type `/event` any time to see what's on, the standings and what's next. Everything is announced in **#events** on [Discord](#discord) (with an @Events ping you can turn off in Channels & Roles).
 
-| Event | How to win |
-|---|---|
-| 🎁 **Crate Hunt** | Fresh crates are hidden around the map near The Oasis. Open the most crates (Holiday Crates count double). |
-| 🏆 **Minigame Tournament** | One minigame, picked for the week. Most wins in the hour. |
-| 🏁 **Race Night** | Ice Boat Racing, Elytra Rings or the Parkour Race. Fastest time in the hour. |
-| 🚩 **Control Point** | All three [Control Points](#control-points) go live. **Fighters** capture them for their faction and hold them. Every point your faction holds scores every second. Peaceful players can't capture. |
+| Event | When | What |
+|---|---|---|
+| ⚔️ **Faction War** | All week: announced **Saturday 8 PM**, battle **Monday 8 PM to Saturday 8 PM** (Eastern) | The factions battle for the week. See below. |
+| 🎁 **Crate Drop** | Every **Saturday 8 PM** | Fresh crates are hidden around the world, up to about 1,500 blocks from The Oasis. Last week's unopened crates disappear. |
+| 🏆 **Minigame Tournament** | **Wednesday 8 PM**, 1 hour | One minigame, picked each week. Most wins in the hour. |
+| 🏁 **Race Night** | **Friday 8 PM**, 1 hour | Ice Boat Racing, Elytra Rings or the Parkour Race. Fastest time wins. |
 
-The top 3 win **$3,000, $1,500 and $750**. In Control Point, every online member of the winning faction gets **$1,000**.
+The Tournament and Race Night pay the top 3 **$3,000, $1,500 and $750**.
+
+#### Faction War
+1. **Prep (Saturday to Monday):** the war is announced. Gear up, and **switch factions now if you want**.
+2. **Battle (Monday to Saturday):** **faction switching is locked**. Three things count for your faction:
+   - ⚔️ **Kills** of players from other factions
+   - 💰 **Money earned** (jobs, selling, shops)
+   - 🚩 **Control Point time**: every second your faction holds a [Control Point](#control-points)
+3. **Results (Saturday):** each category ranks the factions (3, 2 and 1 points). **The most points wins.** Everyone who helped is paid by their faction's place: **$2,000 / $1,000 / $500**. The top player in each category (top killer, top earner, top point-holder) gets **$1,500** more. Then the next war is announced.
+
+Points stay with the faction you earned them for.
 
 #### Control Points
-Three permanent arenas around the world, each with its own look and a beacon in the middle. **Nobody can break or build there, ever.** Between events they sit neutral (white). During a **Control Point** event they all go live:
+Three permanent arenas around the world, each with its own look and a beacon in the middle. **Nobody can break or build there, ever.** They're live during the Faction War battle and sit neutral (white) the rest of the time.
 
 | Point | Where | Look |
 |---|---|---|
@@ -388,13 +398,11 @@ Three permanent arenas around the world, each with its own look and a beacon in 
 
 - **To capture one**, stand inside its wool ring with your faction. If your faction has more **Fighters** in the ring than any other for **10 seconds**, it's yours: the ring and the beacon's beam turn your faction's color.
 - **A tie means contested**: nobody makes progress until one side has more.
-- **Every point your faction holds scores a point every second**, so holding two scores twice as fast.
-- **Peaceful players and newbies can't capture**, but they can visit.
-- When the event ends, the faction with the most points wins, and every online member gets **$1,000**. All points go back to neutral.
-- **You can't switch factions during a Control Point event.** Switching opens again when it ends.
+- Every second your faction holds a point counts. Holding two counts twice as fast.
+- **Peaceful players and newbies can't capture.**
 
-#### Faction Battle
-All week long, the factions compete too, switching each week between **kills** (killing players from other factions) and **money earned** (jobs, selling, shops). It ends at the Saturday event: every member of the winning faction who helped gets **$1,500**, and the week's top player gets **$2,500** more. Points stay with the faction you earned them for, so switching factions mid-week doesn't take them with you. The events channel on Discord keeps the history of every winner.
+#### Crate Drop
+Every Saturday a new set of crates is hidden on solid ground around the world (never in anyone's claim). In **October** some are **Spooky Crates** (pumpkins), in **November** a mix of Spooky and **Holiday Crates**, and in **December and January** Holiday Crates. They look like wrapped presents. Holiday and Spooky Crates count double for the week's top crate hunter, posted in #events.
 
 ### Minigames
 All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (on the sand island next to Warps), or type `/minigames`, and pick a game. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
