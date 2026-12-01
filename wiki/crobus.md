@@ -444,7 +444,7 @@ Three permanent arenas around the world, each with its own look and a beacon in 
 | 🌲 **Wild Point** | 500, -200 (east of The Oasis) | Mossy ruins |
 | 🏰 **Far Point** | -580, -784 (between the faction HQs) | Dark blackstone fortress |
 
-**Who holds them?** During the battle, the **Faction War board** at The Oasis lists each point with its holder (or ⚪ neutral), and so do `/event` and the board in #events on Discord. The beacon beam also turns the holder's color.
+**Who holds them?** During the battle, the **Faction War board** at The Oasis and inside every [faction HQ](#faction-hqs) lists each point with its holder (or ⚪ neutral), and so do `/event` and the board in #events on Discord. The beacon beam also turns the holder's color.
 
 - **To capture one**, stand inside its wool ring with your faction. If your faction has more **Fighters** in the ring than any other for **10 seconds**, it's yours: the ring and the beacon's beam turn your faction's color.
 - **A tie means contested**: nobody makes progress until one side has more.
