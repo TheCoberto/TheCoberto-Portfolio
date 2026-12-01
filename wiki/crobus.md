@@ -399,8 +399,8 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 | Course | Made by | Checkpoints | Prize | Difficulty |
 |---|---|---|---|---|
 | **Puddle** | DrCrobus | 2 | $250 | Easy: a good first course |
-| **Deep End** | DrCrobus | 1 | $2,500 | Medium: falling in the water sends you back |
-| **Fred** | Ducky | 1 | $4,500 | Hard: big prize, tricky jumps |
+| **Deep End** | DrCrobus | 1 | $2,000 | Medium: falling in the water sends you back |
+| **Fred** | Ducky | 1 | $3,000 | Hard: big prize, tricky jumps |
 
 #### Parkour Rules
 - **Prize cooldown**: you can win each course's prize once every **hour**. You can still run it as often as you like.
@@ -426,7 +426,7 @@ In game, every big moment shows **on your screen with a sound**: an event coming
 1. **Prep (Saturday to Monday):** the war is announced. Gear up, and **switch factions now if you want**.
 2. **Battle (Monday to Saturday):** **faction switching is locked**. Four things count for your faction:
    - ⚔️ **Kills** of players from other factions
-   - 💰 **Money earned** (jobs, selling, shops)
+   - 💰 **Money earned** (jobs, selling, shops, Daily Bounties and Parkour prizes; DailyRewards, `/pay` transfers and Essentials `/eco give` or `/eco set` command grants don't count)
    - 🚩 **Control Point time**: every second your faction holds a [Control Point](#control-points)
    - 🛠️ **Service**: **10** for each [Daily Bounty](#things-to-do-at-the-oasis) you finish, and **1** for each hostile mob you kill (up to 100 a day; mobs from spawners don't count). **Peaceful players can help here too.**
 3. **Results (Saturday):** each category ranks the factions (3, 2 and 1 points). **The most points wins.** Everyone who helped is paid by their faction's place: **$2,000 / $1,000 / $500**. The top player in each category (top killer, top earner, top point-holder, top servant) gets **$1,500** more. Then the next war is announced.
@@ -996,7 +996,7 @@ If it was **inside your claim**, tell staff: every block is logged and can be ro
 Peaceful players can't be hurt by other players at all, so check `/pvpmenu`. If you couldn't pay the hourly $100 Civilian tax, you were switched to Fighter. Mobs, lava and fall damage still count.
 
 ### How do I make money fast?
-Join one or two [jobs](#jobs) and stick with them. Mine with [Vein Miner](#vein-miner) once you hit Miner level 25, claim your [Daily Rewards](#daily-rewards), finish the [parkour courses](#parkour) (Fred pays $4,500), and sell to players on the [Auction House](#auction-house) for more than the shop pays.
+Join one or two [jobs](#jobs) and stick with them. Mine with [Vein Miner](#vein-miner) once you hit Miner level 25, claim your [Daily Rewards](#daily-rewards), finish the [parkour courses](#parkour) (Fred pays $3,000), and sell to players on the [Auction House](#auction-house) for more than the shop pays.
 
 ### I'm on Bedrock and can't join.
 Use the address with port **19132**. On Xbox, PlayStation or Switch, add **KingdomCrobus** as a friend and join from **Joinable Friends** (see [Joining](#joining)). Make sure your game is up to date.
