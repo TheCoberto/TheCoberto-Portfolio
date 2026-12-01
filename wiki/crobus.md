@@ -409,7 +409,7 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 - Finishing a course is announced to everyone, with your time.
 
 ### Weekly Events
-Something happens every week. Type `/event` any time to see what's on, the standings and what's next. **#events** on [Discord](#discord) has the **schedule board**: what's on, what's coming up and past winners. Every announcement, reminder, start, result, daily standing and crate drop goes in its **Event Updates** thread: follow it to get them. The @Events ping can be turned off in Channels & Roles.
+Something happens every week. Type `/event` any time to see what's on, the standings and what's next. During the Faction War, `/event me` shows your own score, `/event top` the top players and `/event points` who holds each Control Point. **#events** on [Discord](#discord) has the **schedule board**: what's on, what's coming up and past winners. Every announcement, reminder, start, result, daily standing and crate drop goes in its **Event Updates** thread: follow it to get them. The @Events ping can be turned off in Channels & Roles.
 
 | Event | When | What |
 |---|---|---|
@@ -899,6 +899,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/rewards` | Your [Daily Rewards](#daily-rewards) |
 | `/stat` | [Stats](#stats) for you, other players or the server |
 | `/event` | What the [Weekly Event](#weekly-events) is, when, and the live standings |
+| `/event me`, `/event top`, `/event points` | Your own [Faction War](#faction-war) score, the top 5 players in each category, and who holds each [Control Point](#control-points) (with distance) |
 | `/fart` | 💨 Exactly what it sounds like (30-second cooldown) |
 | `/bounties` | Today's [Daily Bounties](#things-to-do-at-the-oasis) and your progress |
 | `/fortune` | Madame Zora reads your fortune (once a day) |
