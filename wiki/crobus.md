@@ -51,6 +51,21 @@ That's the whole kit. You start with **$0** and no armor or food, so earn your f
 
 Right-click a **compass** any time for a menu of the most-used commands, or see [Handy Commands](#handy-commands). It has buttons for Spawn, **Warps**, Home, **My Claims**, **Daily Rewards**, the shops, Jobs, **Minigames**, **Parkour**, your **Faction** and **Faction HQ**, **My Stats**, **Report a Player** and more.
 
+### Daily Checklist
+Pick what sounds fun; you don't have to do everything. `/spawn` brings you back to The Oasis.
+
+- [ ] **Claim rewards:** `/rewards` for money and items; check your weekly and monthly rewards too. Make room in your inventory first.
+- [ ] **Check the bounties:** `/bounties` shows three daily tasks and your progress. Each pays $250–$600.
+- [ ] **Work on Jobs quests:** `/jobs quests` shows the challenge for each joined job. Completing one pays $250–$500 and 50–100 Jobs points on top of normal earnings. Use `/jobs points` and `/jobs shop` to check and spend points.
+- [ ] **Get a fortune:** `/fortune` or visit Madame Zora by the Wishing Well. She sometimes grants Luck.
+- [ ] **Visit the Wandering Merchant:** find him walking around The Oasis for rotating wares and limited shared stock.
+- [ ] **Check Happy Harvest Farmer:** his crop and food offers rotate daily, with shared stock. He trades during Minecraft daytime.
+- [ ] **Sell spare XP:** `/xptrader` or `/sellxp` pays $10 per level, up to 50 levels a day. Keep enough for enchanting.
+- [ ] **Thank someone:** `/rep` lets you commend an online player once every 24 hours; the same person can be thanked once every 7 days.
+- [ ] **Check events:** `/event` shows what's on. During Faction War, completing bounties helps your faction.
+
+Want more to do? Try [parkour](#parkour), play [minigames](#minigames), or use `/bm` to look for [Shady Pete](#black-market) at Minecraft night. Bounties and merchant stock reset at midnight server time; Jobs quests reset at 4:00 server time.
+
 ### Rules
 1. Be respectful to other players.
 2. No cheating or hacking: no unauthorized mods, exploits or unfair advantages.
