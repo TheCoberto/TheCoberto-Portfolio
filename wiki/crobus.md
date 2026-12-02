@@ -108,6 +108,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Madame Zora** | By the Wishing Well. Reads your fortune once a day (`/fortune`), and sometimes grants Luck. |
 | **The Bard** | Plays you a song when you talk to him: a different tune and instrument each time. |
 | **Pepper Pete** | On the Market dock. Click him for a fishing tip. |
+| **Sleepy Pete** | By the campfire. Click him for a sleepy one-liner. |
 | **Oasis Guard** | Keeps an eye on the plaza. |
 | **Splash** | A dolphin who swims around the lake. |
 
@@ -268,7 +269,7 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
 - **Daily Bounties**: three tasks a day, like *Kill 20 Zombies* or *Mine 16 Iron Ore*, for $250 to $600 each. The board is on the beach; type `/bounties` for your progress. New ones every midnight.
 - **Wishing Well** on the west beach: click the water to toss in $10 and make a wish. Usually nothing happens... but sometimes you get a little money back, a snack or a golden apple, and once in a while **$150** (the whole server hears about it).
 - **Madame Zora**, by the well, reads your fortune once a day (`/fortune`). Sometimes the spirits grant you Luck.
-- **The Bard** plays a tune if you talk to him, **Pepper Pete** on the Market dock has fishing tips, and keep an eye out for **Splash** in the lake.
+- **The Bard** plays a tune if you talk to him, **Pepper Pete** on the Market dock has fishing tips, and **Sleepy Pete** by the campfire has sleepy one-liners. Keep an eye out for **Splash** in the lake.
 - At night, **fireflies** glow over the lake.
 - Three little **Oasis huts** sit at the south edge of The Oasis, each with a bed, a barrel, a crafting table and a furnace.
 - **Warped homes:** three fungus houses on the Warped Forest side of The Oasis (around 42 -202, 46 -224 and 41 -190), with warped wood walls, a wart-cap roof, shroomlights and a bed.
@@ -323,7 +324,7 @@ Some goods you won't find in the [Server Shop](#server-shop). **Shady Pete** dea
 - **At sunrise** he vanishes in smoke and turns up at a **different spot** the next night. Sleep through the night and he's gone too.
 - **Right-click** him to open his shop. Missed the hint? Type `/blackmarket` (`/bm`).
 - Each night he brings **3 or 4** of the goods below. Stock is limited and **shared by the whole server**: when it's gone, it's gone until the next night.
-- He's a crook: now and then you pay and get a **bag of dirt** instead. No refunds. (He never pulls that on the Bootleg Elytra.)
+- He's a crook: now and then you pay and get a **bag of dirt** instead. No refunds. He doesn't scam items priced over $5,000 (currently the Bootleg Elytra and Stolen Totem).
 
 | Item | Price | What it does |
 |---|---|---|
@@ -331,8 +332,10 @@ Some goods you won't find in the [Server Shop](#server-shop). **Shady Pete** dea
 | **Shiv** | $2,500 | An iron sword with **Sharpness VI** that breaks after about 20 hits. Can't be repaired |
 | **Smoke Bomb** | $800 | Throw it: everyone nearby is blinded and slowed in a cloud of smoke |
 | **Mystery Brew** | $500 | A random effect. Could be speed or regeneration... or poison or levitation |
+| **Fugitive's Tonic** | $3,000 | Speed II for 20 seconds and invisibility for 10. After 20 seconds, you glow for 10 seconds and are slowed for 5 |
 | **Counterfeit Money** | $100 | A crisp "$1,000 bill" that's worth nothing. Great for pranks |
 | **Bootleg Elytra** | $25,000 | Rare: only some nights, and only one. A quarter of the usual durability, and it can't be repaired or mended |
+| **Stolen Totem** | $35,000 | Rare: only some nights, and only one. Works like a normal Totem of Undying |
 
 ### VIP Perks
 
