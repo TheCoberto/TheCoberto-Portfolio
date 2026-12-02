@@ -91,7 +91,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Welcoming Crew Member** | Greets new players: "Hi! I hope you like reading!" |
 | **Notch** | Has retired to The Oasis. His advice: save up for PvP protection so you can claim land. |
 | **Warps** | Opens the [Warp Menu](#warps-and-spawn). |
-| **Minigames** | On the sand island next to Warps. Opens the [Minigames](#minigames) menu (`/minigames`). |
+| **Minigames** | On the sand island next to Warps. Takes you to the [Minigames Hub](#minigames); `/minigames` opens the game menu. |
 | **Traveler** | Next to Warps. Opens the travel menu (`/servers`). Bedrock players can go to the [Legacy Worlds](#legacy-worlds-bedrock-only). |
 | **XP Trader** | Opens the [XP Trader](#xp-trader): sell XP levels for money. |
 | **Farmer** | By the Happy Harvest stand. Opens a DeluxeMenus market for rotating crops and food; trades are open from sunrise to sunset. |
@@ -99,6 +99,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Azure**, **Verdant**, **Crimson** | The faction leaders. Click one to see that faction and its members, or to join it. See [Factions](#factions). |
 | **Royal Guards** | Guard The Oasis. One points the way to the Treehouse Clan. |
 | **Judy** | Hangs out by the parkour and heckles your jumps. |
+| **Merlin** | A wizard in a cave at The Oasis, with a cozy hideaway and a small bedroom and kitchen behind him. His one-time quest asks you to give him one red and one brown mushroom for his brews; in return, he shares 32 bottles o' enchanting and extended Fire Resistance and Night Vision potions. |
 | **Announcer** | At the [Practice Area](#practice-area): explains its keep-inventory rules. |
 | **Bo Billy** | An old friend from Jean's world. |
 | **Mr. Blub** | A swimmer you might spot around spawn. |
@@ -320,7 +321,8 @@ Reach **Woodcutter level 20** in [Jobs](#jobs) and you unlock Lumberjack: chop o
 ### Black Market
 Some goods you won't find in the [Server Shop](#server-shop). **Shady Pete** deals them, and he only comes out **at night**.
 
-- **At dusk** he appears in a puff of smoke at a secret spot somewhere in the world, and chat drops a hint: *Word is Shady Pete has been seen near...*
+- **At dusk** he appears in a puff of smoke at a secret spot somewhere in the world. Chat names the clue clearly (for example, *Shady Pete: near Hobo*); type `/bm` for details.
+- Admins can change a clue without moving its spot: `/blackmarket sethint <spot> <hint>`.
 - **At sunrise** he vanishes in smoke and turns up at a **different spot** the next night. Sleep through the night and he's gone too.
 - **Right-click** him to open his shop. Missed the hint? Type `/blackmarket` (`/bm`).
 - Each night he brings **3 or 4** of the goods below. Stock is limited and **shared by the whole server**: when it's gone, it's gone until the next night.
@@ -461,13 +463,13 @@ Three permanent arenas around the world, each with its own look and a beacon in 
 Every Saturday a new set of crates is hidden on solid ground around the world (never in anyone's claim). In **October** some are **Spooky Crates** (pumpkins), in **November** a mix of Spooky and **Holiday Crates**, and in **December and January** Holiday Crates. They look like wrapped presents. Holiday and Spooky Crates count double for the week's top crate hunter, posted in #events.
 
 ### Minigames
-All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (on the sand island next to Warps), or type `/minigames`, and pick a game. The separate central hub is available with `/minigameshub` or the Hub button in the menu; each game keeps its own lobby. Falling into the void sends you back to the hub. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
+All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (on the sand island next to Warps), or use `/minigameshub`, to visit the central hub. Use the game selector sign, the Game Menu compass, or `/minigames` to pick a game; direct game commands still take you straight to that game's lobby. After a round you stay at the game lobby for a rematch. Leaving a game takes you to the hub; `/minigamesleave` or the hub's exit sign returns you to where you entered from, or spawn if no return location was saved. Falling into the void sends you back to the hub. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
 
 **Class powers are disabled in minigames:** class buffs are cleared and class abilities won't trigger there. Your class stays selected and works again when you leave.
 
 **No shopping in the minigames:** the shop, `/sellall` and the auction house don't work in the minigames world, so game kits can't be sold and nobody can buy a win.
 
-**The Game Menu compass:** in the minigames world, the last slot of your hotbar always has a **Game Menu** compass. Right-click it (tap and hold on Bedrock) to **play** the game you're at, **leave** it, pick **another game**, **leave the minigames** world, or vote in the Arcade. It can't be dropped or lost, and comes back by itself after a game clears your inventory.
+**The Game Menu compass:** in the minigames world, the last slot of your hotbar always has a **Game Menu** compass. At the hub it opens the game selector; at a game, right-click it (tap and hold on Bedrock) to **play**, **leave for the hub**, pick **another game**, or **leave the minigames** world. It can't be dropped or lost, and comes back by itself after a game clears your inventory.
 
 ### Arcade Mode
 Can't decide? Type `/arcade` (or pick **Arcade Mode** in the Minigames menu).
@@ -475,7 +477,7 @@ Can't decide? Type `/arcade` (or pick **Arcade Mode** in the Minigames menu).
 - Everyone in the arcade **votes** on 3 random games. Your vote menu pops up; `/arcade vote` reopens it.
 - The games on offer **fit how many players are there**: alone, you only get games that work solo.
 - After the vote, everyone goes into the winning game together. When it's over, you're back in the arcade for the next vote.
-- `/arcade leave` takes you back where you came from.
+- `/arcade leave` takes you back to the Minigames Hub.
 
 ### Spleef
 A minigame in its own world, for Java and Bedrock. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Spleef**, or type `/spleef`. You land in a glass lobby above a round snow arena.
@@ -483,7 +485,7 @@ A minigame in its own world, for Java and Bedrock. Talk to the **Minigames** NPC
 - `/spleef join` puts you in the queue. A round starts 15 seconds after **2 players** are waiting.
 - Everyone gets a shovel and drops onto the snow. Dig the snow out from under the others: fall through and you're out.
 - The **last one standing wins $100**. The first **5 minigame wins a day** pay (all minigames together); after that you play for glory.
-- `/spleef leave` takes you back where you came from.
+- `/spleef leave` takes you back to the Minigames Hub.
 
 > **Your inventory is safe.** The minigames world has its own inventory, so you arrive empty-handed and get your survival gear, XP and health back when you leave. Your money is the same everywhere. No damage, hunger or building there.
 
@@ -495,9 +497,10 @@ Next to Spleef in the minigames world. Talk to the **Minigames** NPC at The Oasi
 - **Land in water**: that spot turns into your color of wool and you get **1 point**. Land in a one-block hole with no water next to it (a **thimble**) for **3 points**.
 - **Land on wool or miss the pool** (or wait more than 20 seconds) and you're out.
 - **Playing alone?** Keep jumping until you miss and try to beat your best score.
-- **With friends**: the last one left wins **$100**. If the pool fills up, the most points wins.
+- **With 2 players**: the player with the longest run of successful jumps wins. If the pool fills first, the player with more successful jumps wins; a tie is a draw. Thimble bonus points don't affect this duel.
+- **With 3 or more players**: the last one left wins **$100**. If the pool fills, the most points wins.
 - Prize money counts toward the same **5 paid minigame wins a day** as Spleef.
-- `/thimble leave` takes you back where you came from. Your inventory is safe, like in Spleef.
+- `/thimble leave` takes you back to the Minigames Hub. Your inventory is safe, like in Spleef.
 
 ### TNT Run
 Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **TNT Run**, or type `/tntrun` (`/tnt` works too).
@@ -507,7 +510,7 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 - Fall through a floor and you land on the next one. Fall through the **bottom floor** and you're out.
 - **Playing alone?** Run as long as you can and try to beat your best time.
 - **With friends**: the **last one left wins $100**, counting toward the same **5 paid minigame wins a day**.
-- `/tntrun leave` takes you back where you came from. Your inventory is safe, like in Spleef.
+- `/tntrun leave` takes you back to the Minigames Hub. Your inventory is safe, like in Spleef.
 
 ### King of the Hill
 Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **King of the Hill**, or type `/koth`.
@@ -516,7 +519,7 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 - Climb the hill to the **gold blocks** on top. Every second you're up there **alone**, you score a point. Two or more on top: nobody scores.
 - Hits don't hurt, they **shove**. Everyone gets a **Shove Stick** that pushes harder.
 - **First to 60 points wins $100**, or whoever has the most after 3 minutes. Counts toward the same **5 paid minigame wins a day**.
-- `/koth leave` takes you back where you came from. Your inventory is safe.
+- `/koth leave` takes you back to the Minigames Hub. Your inventory is safe.
 
 ### Block Party
 Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Block Party**, or type `/blockparty` (`/bp` works too).
@@ -527,7 +530,7 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 - Each round is faster than the last.
 - **Playing alone?** See how many rounds you can survive and beat your best.
 - **With friends**: the **last one standing wins $100**, counting toward the same **5 paid minigame wins a day**.
-- `/blockparty leave` takes you back where you came from. Your inventory is safe.
+- `/blockparty leave` takes you back to the Minigames Hub. Your inventory is safe.
 
 ### Boxing
 Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Boxing**, or type `/boxing` (`/box` works too).
@@ -536,7 +539,7 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 - **Bare fists only**: holding anything blocks your punch. No armor, no weapons.
 - **Best of 3**: knock your opponent out to win a round. Nobody really dies: the knockout punch ends the round and both boxers are healed.
 - The winner gets **$100**, counting toward the same **5 paid minigame wins a day**.
-- Leaving the ring mid-fight forfeits. `/boxing leave` takes you back where you came from. Your inventory is safe.
+- Leaving the ring mid-fight forfeits. `/boxing leave` takes you back to the Minigames Hub. Your inventory is safe.
 - **Peaceful players can box too**: the Peaceful/Fighter setting doesn't apply in the minigames world.
 
 ### PvP Arena
@@ -568,7 +571,7 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 - **Step onto any tail**, even your own, and you're out. You also **can't stand still** for more than a second or so.
 - **Playing alone?** Eat as many apples as you can and beat your best.
 - **With friends**: the **last snake left wins $100**, counting toward the same **5 paid minigame wins a day**.
-- `/snake leave` takes you back where you came from. Your inventory is safe.
+- `/snake leave` takes you back to the Minigames Hub. Your inventory is safe.
 
 ### Archery Range
 Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Archery Range**, or type `/archery`.
@@ -579,7 +582,7 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 - Rounds last **60 seconds**. Everyone shoots at the same targets, so be quick!
 - **Playing alone?** Beat your best score.
 - **With friends**: the **top score wins $100**, counting toward the same **5 paid minigame wins a day**.
-- `/archery leave` takes you back where you came from. Your inventory is safe.
+- `/archery leave` takes you back to the Minigames Hub. Your inventory is safe.
 
 ### Elytra Rings
 Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Elytra Rings**, or type `/elytra`.
@@ -589,7 +592,7 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 - Fly through all **10 rings** in order. The last one is gold. **Missing a ring adds 5 seconds** to your time.
 - Fall out of the course and the run is over. Try again with `/elytra fly`.
 - Your **best time** is saved, and there's a **server record**. Beat the record and you get **$100**, counting toward the same **5 paid minigame wins a day**.
-- `/elytra leave` takes you back where you came from. Your inventory is safe.
+- `/elytra leave` takes you back to the Minigames Hub. Your inventory is safe.
 
 ### Sumo
 Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Sumo**, or type `/sumo`.
@@ -608,9 +611,9 @@ Pick **Parkour Race** in the Minigames menu, or type `/parkourrace` (`/race` wor
 ### Ice Boat Racing
 Pick **Ice Boat Racing** in the Minigames menu, or type `/boatrace` (`/boats` works too).
 
-- `/boatrace join` gets you in. Everyone starts in a **boat** on the ice track.
-- Race **3 laps** counter-clockwise. You can't get out of your boat until the race is over, and cutting across doesn't count.
-- First across the line after 3 laps wins **$100**. **Playing alone?** Race the clock and beat your best time.
+- `/boatrace join` gets you in. While the queue counts down, vote for **Classic Loop** (3 laps), **Square** (4 laps) or **Long Straight** (a one-way race with a 1,000-block straight, a short opening leg and a final turn); use `/boatrace vote` to reopen the menu. If nobody votes, the course is random, and ties are broken at random.
+- Boats appear only at **GO**. The two loop courses run clockwise; Long Straight has no loop and runs one way to the finish. Cutting across doesn't count, and you can't get out of your boat until the race is over.
+- First across the line wins **$100**. **Playing alone?** Race the clock; your personal best is tracked separately for each course.
 
 ### Drinks
 
@@ -970,6 +973,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/minigames` | The [Minigames](#minigames) menu: pick a game |
 | `/minigameshub` | Go to the central Minigames Hub (not during an active game) |
 | `/arcade`, `/arcade vote`, `/arcade leave` | [Arcade Mode](#arcade-mode): vote on random games and play them back to back |
+| `/boatrace vote` | Reopen the Ice Boat Racing course vote during the queue countdown |
 | `/spleef`, `/spleef join`, `/spleef leave` | Go to [Spleef](#spleef), queue for a round, go back |
 | `/thimble`, `/thimble join`, `/thimble leave` | Go to [Thimble](#thimble), get in line, go back |
 | `/tntrun`, `/tntrun join`, `/tntrun leave` | Go to [TNT Run](#tnt-run), queue for a round, go back |
