@@ -94,6 +94,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Minigames** | On the sand island next to Warps. Opens the [Minigames](#minigames) menu (`/minigames`). |
 | **Traveler** | Next to Warps. Opens the travel menu (`/servers`). Bedrock players can go to the [Legacy Worlds](#legacy-worlds-bedrock-only). |
 | **XP Trader** | Opens the [XP Trader](#xp-trader): sell XP levels for money. |
+| **Farmer** | By the Happy Harvest stand. Opens a DeluxeMenus market for rotating crops and food; trades are open from sunrise to sunset. |
 | **Barkeep** and **Waiter** | Open the Beverage Stand menu. See [Drinks](#drinks). |
 | **Azure**, **Verdant**, **Crimson** | The faction leaders. Click one to see that faction and its members, or to join it. See [Factions](#factions). |
 | **Royal Guards** | Guard The Oasis. One points the way to the Treehouse Clan. |
@@ -265,13 +266,15 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
 - **Leaderboards** float over the north beach: the richest players, the top killers and who has played the most.
 - **Faction War board**: behind the faction leaders on the spawn island, the current war's standings, when the battle starts or ends, and who won last time. After a battle it keeps the **final standings** up until the next one starts.
 - **Daily Bounties**: three tasks a day, like *Kill 20 Zombies* or *Mine 16 Iron Ore*, for $250 to $600 each. The board is on the beach; type `/bounties` for your progress. New ones every midnight.
-- **Wishing Well** on the west beach: right-click the water to toss in $10 and make a wish. Usually nothing happens... but sometimes you get a little money back, a snack or a golden apple, and once in a while **$150** (the whole server hears about it).
+- **Wishing Well** on the west beach: click the water to toss in $10 and make a wish. Usually nothing happens... but sometimes you get a little money back, a snack or a golden apple, and once in a while **$150** (the whole server hears about it).
 - **Madame Zora**, by the well, reads your fortune once a day (`/fortune`). Sometimes the spirits grant you Luck.
 - **The Bard** plays a tune if you talk to him, **Pepper Pete** on the Market dock has fishing tips, and keep an eye out for **Splash** in the lake.
 - At night, **fireflies** glow over the lake.
 - Three little **Oasis huts** sit at the south edge of The Oasis, each with a bed, a barrel, a crafting table and a furnace.
 - **Warped homes:** three fungus houses on the Warped Forest side of The Oasis (around 42 -202, 46 -224 and 41 -190), with warped wood walls, a wart-cap roof, shroomlights and a bed.
 - **Wandering Merchant:** he walks a loop around The Oasis (the plaza, the Warped Forest side, the huts and over the bridge to the Practice Area), so you'll run into him all over. Click him for his shop: 6 to 10 wares a day (ender pearls, name tags, saddles, XP bottles and now and then rare finds like a Totem, Heart of the Sea or a Trident). Stock is limited, shared by everyone, sometimes sold out, and restocks every day at midnight.
+- **Disposal and Repair signs:** floating labels point out the Disposal sign near the Wandering Merchant and the Repair sign near Tarl. Click either sign to use it.
+- **Happy Harvest Farmer:** just east of the harvest corner. His DeluxeMenus market has 6 to 10 rotating crops and foods, with shared stock and demand that restock at midnight. Trade 16 items at a time; he only buys and sells from sunrise to sunset. Player sales pay the Server Shop's listed sell rates.
 - **Cozy spots** to hang out:
   - a **campfire circle** with log benches on the west beach, by the Wishing Well
   - a **hammock and picnic corner** between the huts
@@ -455,7 +458,9 @@ Three permanent arenas around the world, each with its own look and a beacon in 
 Every Saturday a new set of crates is hidden on solid ground around the world (never in anyone's claim). In **October** some are **Spooky Crates** (pumpkins), in **November** a mix of Spooky and **Holiday Crates**, and in **December and January** Holiday Crates. They look like wrapped presents. Holiday and Spooky Crates count double for the week's top crate hunter, posted in #events.
 
 ### Minigames
-All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (on the sand island next to Warps), or type `/minigames`, and pick a game. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
+All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (on the sand island next to Warps), or type `/minigames`, and pick a game. The separate central hub is available with `/minigameshub` or the Hub button in the menu; each game keeps its own lobby. Falling into the void sends you back to the hub. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
+
+**Class powers are disabled in minigames:** class buffs are cleared and class abilities won't trigger there. Your class stays selected and works again when you leave.
 
 **No shopping in the minigames:** the shop, `/sellall` and the auction house don't work in the minigames world, so game kits can't be sold and nobody can buy a win.
 
@@ -586,7 +591,7 @@ Also in the minigames world. Talk to the **Minigames** NPC at The Oasis (or type
 ### Sumo
 Talk to the **Minigames** NPC at The Oasis (or type `/minigames`) and pick **Sumo**, or type `/sumo`.
 
-- `/sumo join` gets you in line. The first two in line wrestle on a **small round ring over the void**.
+- `/sumo join` gets you in line. The first two in line wrestle on a **13-block-wide round ring** (up from 11) over the void; the waiting area is fenced in.
 - Hits don't hurt, they **shove**. Push your opponent off the ring to win the round. **Best of 3**.
 - The winner gets **$100**, counting toward the same **5 paid minigame wins a day**.
 
@@ -632,7 +637,7 @@ Craft a drink with **Glowstone** for a stronger version or **Redstone** for a lo
 
 #### Choosing a Side
 - You choose when you first join. Change it any time with `/pvpmenu` or the shield in the faction menu.
-- **Peaceful**: nobody can hurt you, and you can't hurt anyone. Costs the **$100 Civilian tax** every hour. If you can't pay it, you're switched to Fighter.
+- **Peaceful**: nobody can hurt you, and you can't hurt anyone. Costs a **$100 Civilian fee** every hour. If you can't pay it, you're switched to Fighter.
 - **Fighter**: you can fight other Fighters anywhere outside safe zones. No tax.
 - 1-minute cooldown between switches, and you can't switch mid-fight.
 
@@ -673,6 +678,7 @@ The wilderness is dangerous: travel with gear you can afford to lose, bring food
 
 ### Classes
 Type `/class` (or compass menu → **Pick a Class**) to pick one. One class at a time; it stays through logging out and dying. After picking, you wait **5 minutes** to change again (your first pick is free). Powers marked "charged hit" only work on a [fully charged, direct melee hit](#whats-a-charged-hit).
+Class powers are paused while you're in the minigames world and resume when you leave.
 
 #### Class List
 | Class | Powers |
@@ -820,14 +826,14 @@ The Shifter's hiding form: it looks exactly like an ordinary mob.
 - **What to do:** go to bed. It only happens if you haven't slept in over a day.
 
 #### Bosses
-Very rarely (about 1 in 1,000), a creeper or skeleton spawning in the overworld is a boss instead. You'll hear a growl and see **Something big is nearby...** when one appears near you. They don't burn in the sun.
+Very rarely (about 1 in 1,000), a creeper or skeleton spawning in the overworld is a boss instead. Nearby players hear a growl; Mutant Creepers announce **Mutant Creeper Nearby!** in chat, while Skeleton Kings show **Something big is nearby...**. They don't burn in the sun.
 
 | Boss | Health | Fights by | Rewards |
 |---|---|---|---|
-| **Mutant Creeper** | 200 | Huge explosions (much stronger than a creeper's) that it survives, then keeps coming | 6-14 gunpowder, 1-3 TNT, lots of XP |
+| **Mutant Creeper** | 200 | Power 5 explosions (down from 8); survives its blast and has a 10-second attack cooldown | 6-14 gunpowder, 1-3 TNT, lots of XP |
 | **Skeleton King** | 250 | Shoots, slams anyone within 5 blocks, summons skeletons, enraged below half health | **Skeleton King's Crown** (enchanted), enchanted bow, bones, gold, lots of XP |
 
-> Bring friends. Fight the Mutant Creeper away from your base: its blasts break blocks.
+> Natural Mutant Creepers despawn after 5 minutes without any players within 48 blocks; summoned ones stay until killed. Their blasts still break blocks when `mobGriefing` is on, so fight them away from your base.
 
 #### The Moon
 Some nights the moon looks... different. It's random (most nights it's just the moon) and it's gone by sunrise.
@@ -959,6 +965,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/pa leave` | Leave a [parkour](#parkour) course |
 | `/factionmembers` | Who's in your [faction](#factions), online members first |
 | `/minigames` | The [Minigames](#minigames) menu: pick a game |
+| `/minigameshub` | Go to the central Minigames Hub (not during an active game) |
 | `/arcade`, `/arcade vote`, `/arcade leave` | [Arcade Mode](#arcade-mode): vote on random games and play them back to back |
 | `/spleef`, `/spleef join`, `/spleef leave` | Go to [Spleef](#spleef), queue for a round, go back |
 | `/thimble`, `/thimble join`, `/thimble leave` | Go to [Thimble](#thimble), get in line, go back |
@@ -993,7 +1000,7 @@ In your [grave](#graves), right where you died. Only you can open it, and it las
 If it was **inside your claim**, tell staff: every block is logged and can be rolled back. If it was **outside a claim**, it's allowed ([rule 4](#rules)), and it can't be undone. [Claim](#land-claims) everything you care about with a golden shovel.
 
 ### Someone killed me, and I'm Peaceful!
-Peaceful players can't be hurt by other players at all, so check `/pvpmenu`. If you couldn't pay the hourly $100 Civilian tax, you were switched to Fighter. Mobs, lava and fall damage still count.
+Peaceful players can't be hurt by other players at all, so check `/pvpmenu`. If you couldn't pay the hourly $100 Civilian fee, you were switched to Fighter. Mobs, lava and fall damage still count.
 
 ### How do I make money fast?
 Join one or two [jobs](#jobs) and stick with them. Mine with [Vein Miner](#vein-miner) once you hit Miner level 25, claim your [Daily Rewards](#daily-rewards), finish the [parkour courses](#parkour) (Fred pays $3,000), and sell to players on the [Auction House](#auction-house) for more than the shop pays.
