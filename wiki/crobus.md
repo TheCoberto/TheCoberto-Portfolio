@@ -532,6 +532,8 @@ All the minigames are in their own world, with their own inventory: you arrive e
 
 **Flight Tokens are suspended in minigames:** their time continues counting while you're online, and any remaining token flight returns when you leave.
 
+**Safe waiting areas:** enclosed glass rooms or viewing galleries protect players at Ice Boat Racing, Thimble, Archery, Elytra Rings, Boxing, Sumo, Parkour Race, PvP Arena and Mob Arena.
+
 **No shopping in the minigames:** the shop, `/sellall` and the auction house don't work in the minigames world, so game kits can't be sold and nobody can buy a win.
 
 **The Game Menu compass:** in the minigames world, the last slot of your hotbar always has a **Game Menu** compass. At the hub it opens the game selector; at a game, right-click it (tap and hold on Bedrock) to **play**, **leave for the hub**, pick **another game**, or **leave the minigames** world. It can't be dropped or lost, and comes back by itself after a game clears your inventory.
@@ -1077,6 +1079,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/factionmembers` | Who's in your [faction](#factions), online members first |
 | `/minigames` | The [Minigames](#minigames) menu: pick a game |
 | `/minigameshub` | Go to the central Minigames Hub (not during an active game) |
+| `/minigamesleave` | Leave the minigames world and return to where you entered from |
 | `/arcade`, `/arcade vote`, `/arcade leave` | [Arcade Mode](#arcade-mode): vote on random games and play them back to back |
 | `/boatrace vote` | Reopen the Ice Boat Racing course vote during the queue countdown |
 | `/spleef`, `/spleef join`, `/spleef leave` | Go to [Spleef](#spleef), queue for a round, go back |
