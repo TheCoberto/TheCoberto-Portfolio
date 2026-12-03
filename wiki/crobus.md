@@ -101,7 +101,7 @@ The heart of the server, where everyone starts.
 - **XP Trader**: sell your XP levels for $10 each, up to 50 a day. See [XP Trader](#xp-trader).
 - **Community Chests**: shared chests anyone can open. Take what you need and leave spare items for other players. Please don't empty them or fill them with junk.
 - **Community Appreciation**: thank an online player with `/rep` or Compass Menu → Players → pick a player → **Thank them**. Choose Helpful, Good Trader, Great Teammate or Just Awesome. You can give one commendation every 24 hours and thank the same person once every 7 days; you can't commend yourself. `/rep` shows your total and recent thanks. The recipient sees who thanked them, and the board beside the Oasis Kitchen and Pantry shows the five latest recipients and reasons. Commendations are positive recognition, not proof someone is trustworthy.
-- **Suggestion Box (prepared, not deployed)**: `/suggest <idea>` previews a public idea before you confirm it. Confirmed ideas create individual posts in Discord's **Help & Feedback** forum with the **Suggestion** tag and your Minecraft name. Use 20-1500 characters; one successful submission per 24 hours, with no rewards. Previews expire after five minutes. Closing the preview or choosing Cancel sends nothing; `/suggest status` shows your latest delivery status and post link. If delivery is unconfirmed, staff must check before you retry, to avoid duplicate posts. Discussion and voting stay in Discord. This is not a private complaint or player-report box: never include personal details. The physical Oasis box still needs placement.
+- **Suggestion Box (posting disabled for now)**: `/suggest <idea>` previews a public idea before you confirm it. Public posting is disabled until the production Help & Feedback webhook is configured, so confirming a preview will not create a forum post yet. The physical Oasis box still needs placement. Discussion and voting stay in Discord; this is not a private complaint or player-report box, so never include personal details.
 - **NPCs**: see [NPCs at The Oasis](#npcs-at-the-oasis) below.
 
 #### NPCs at The Oasis
@@ -388,7 +388,7 @@ Some goods you won't find in the [Server Shop](#server-shop). **Shady Pete** dea
 ### VIP Perks
 VIP is a **permanent thank-you** for a qualifying server boost, Twitch subscription or staff-verified donation. Existing and new supporters follow the same policy; ending support does not remove VIP. All current perks stay the same.
 
-**Automatic delivery is prepared, not deployed.** Once enabled, the server records your eligibility when it sees a qualifying Discord role, even before you link. Use `/discord link` in game and paste the code in Discord's **#link-your-account**. Your permanent award is bound to one Minecraft account (Java or Bedrock); unlinking and relinking cannot give it to extra accounts. Ask staff for a verified transfer or historical support that has not been recognized. Staff verify donations and assign Discord VIP; there is no automatic payment-provider verification yet.
+**Automatic delivery is installed in audit-only mode, not live.** No roles or ranks are being granted automatically while staff review eligibility and account links. Once enabled, the server records your eligibility when it sees a qualifying Discord role, even before you link. Use `/discord link` in game and paste the code in Discord's **#link-your-account**. Your permanent award is bound to one Minecraft account (Java or Bedrock); unlinking and relinking cannot give it to extra accounts. Ask staff for a verified transfer or historical support that has not been recognized. Staff verify donations and assign Discord VIP; there is no automatic payment-provider verification yet.
 
 VIPs get more out of the same game: no pay-to-win weapons or armor.
 
@@ -669,15 +669,15 @@ Pick **Ice Boat Racing** in the Minigames menu, or type `/boatrace` (`/boats` wo
 - First across the line wins **$100**. **Playing alone?** Race the clock; your personal best is tracked separately for each course.
 
 ### Turf Wars
-**Prepared, not yet deployed.** Real-player Java/Bedrock interaction and survival-inventory restoration still need testing.
+**Available in the Minigames menu; the arena is built.** Real-player Java/Bedrock interaction and survival-inventory restoration still need testing.
 
-- Choose **Turf Wars** in the Minigames menu or use `/turfwars` to visit its lobby. `/turfwars join` queues and `/turfwars leave` returns to the hub. At least two players are needed; teams are randomized and balanced, including odd-sized groups. Arcade can choose it once the arena is built.
+- Choose **Turf Wars** in the Minigames menu or use `/turfwars` to visit its lobby. `/turfwars join` queues and `/turfwars leave` returns to the hub. At least two players are needed; teams are randomized and balanced, including odd-sized groups. Arcade can choose it now that the arena is built.
 - Each cycle has **20 seconds of building**, then **40 seconds of combat**. Build with your 32 team-colored wool blocks, only on your own turf and up to three blocks above the floor. The rear two columns stay clear for respawns. You can break your team's tracked cover during building, without drops; the rest of the arena stays protected.
 - During combat, use your bow: each enemy arrow hit captures **one territory column** without dealing damage. Tagged players wait **three seconds** before respawning. Friendly hits and melee do not score. Arrows replenish one per second up to two; arrows can destroy wool cover, and cover on captured ground is removed.
 - Capture all 40 columns to win immediately. After **five minutes**, the team holding more territory wins; equal territory is a draw. Winning teammates are eligible for **$100 each**, within the shared first-five-paid-minigame-wins daily limit. Turf Wars doesn't count for the Minigame Tournament. Draws, staff stops and rounds cancelled when a team empties pay nothing.
 
 ### Free Blackjack
-**Prepared, not yet deployed.** Java and Bedrock player interaction still needs testing.
+**Available in the Minigames menu.** Java and Bedrock player interaction still needs testing.
 
 - Use `/blackjack` to start a solo hand against the dealer. It's free to play: there are no bets and no money to lose.
 - Each hand uses a fresh 52-card deck. Number cards are worth their number, face cards are 10, and aces count as 1 or 11. Hit for another card or stand; going over 21 loses. The dealer stands on every 17, including a soft 17. A tie is a push and pays nothing; there are no splits, doubles or insurance.
@@ -685,7 +685,7 @@ Pick **Ice Boat Racing** in the Minigames menu, or type `/boatrace` (`/boats` wo
 - The menu has **Hit**, **Stand**, **Play again** and **Leave** buttons. `/blackjack hit`, `/blackjack stand` and `/blackjack leave` work too; leaving returns to the minigames hub.
 
 ### Death Tag
-**Prepared, not yet deployed.** Java and Bedrock player interaction still needs testing.
+**Available in the Minigames menu; the arena is built.** Java and Bedrock player interaction still needs testing.
 
 - Use `/deathtag` to visit the lobby, `/deathtag join` to queue, and `/deathtag leave` to return to the hub. At least two players are needed.
 - One player starts as Death, marked by a skull and soul particles. Everyone else runs through the graveyard; a tag causes no damage and turns the runner into another Death.
@@ -693,7 +693,7 @@ Pick **Ice Boat Racing** in the Minigames menu, or type `/boatrace` (`/boats` wo
 - Eligible winners receive $100 within the shared first-five-paid-minigame-wins daily limit. Death Tag wins don't count for the Minigame Tournament. A round cancelled by a forfeit pays no prizes.
 
 ### Prop Hunt
-**Prepared, not yet deployed.** Java and Bedrock player visuals and interaction still need testing.
+**Available in the Minigames menu; the arena is built.** Java and Bedrock player visuals and interaction still need testing.
 
 - Use `/prophunt` to visit the lobby, `/prophunt join` to queue, and `/prophunt leave` to return to the hub. At least two players are needed.
 - One player starts as the seeker; everyone else hides as a barrel, melon, hay block or crafting table in an Oasis-style village. Hiders get 20 seconds to hide, then seekers have three minutes to find them.
@@ -1084,10 +1084,10 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/archery`, `/archery join`, `/archery leave` | Go to the [Archery Range](#archery-range), join the next round, go back |
 | `/elytra`, `/elytra fly`, `/elytra leave` | Go to [Elytra Rings](#elytra-rings), start a run, go back |
 | `/sumo`, `/parkourrace`, `/boatrace` (each with `join` and `leave`) | [Sumo](#sumo), the [Parkour Race](#parkour-race) and [Ice Boat Racing](#ice-boat-racing) |
-| `/prophunt`, `/prophunt join`, `/prophunt leave` | [Prop Hunt](#prop-hunt): lobby, queue and return to the hub (not deployed yet) |
-| `/deathtag`, `/deathtag join`, `/deathtag leave` | [Death Tag](#death-tag): lobby, queue and return to the hub (not deployed yet) |
-| `/blackjack`, `/blackjack hit`, `/blackjack stand`, `/blackjack leave` | [Free Blackjack](#free-blackjack): play the dealer with no bets (not deployed yet) |
-| `/turfwars`, `/turfwars join`, `/turfwars leave` | [Turf Wars](#turf-wars): lobby, queue and return to the hub (not deployed yet) |
+| `/prophunt`, `/prophunt join`, `/prophunt leave` | [Prop Hunt](#prop-hunt): lobby, queue and return to the hub |
+| `/deathtag`, `/deathtag join`, `/deathtag leave` | [Death Tag](#death-tag): lobby, queue and return to the hub |
+| `/blackjack`, `/blackjack hit`, `/blackjack stand`, `/blackjack leave` | [Free Blackjack](#free-blackjack): play the dealer with no bets |
+| `/turfwars`, `/turfwars join`, `/turfwars leave` | [Turf Wars](#turf-wars): lobby, queue and return to the hub |
 
 ### Inventory and Tools Commands
 | Command | What it does |
