@@ -279,6 +279,8 @@ The Jobs shop offers the following rewards for points:
 #### Server Shop
 `/shop`: buy and sell at server prices. Some items have limited stock that restocks over time. Prices move with supply and demand: selling lots of an item lowers its sell price by up to 20% (Ores hold their price longest; Farming, Mobs, iron and gold drop faster), and prices slowly drift back over a few hours.
 
+Raw Copper, Raw Iron, Raw Gold and their blocks are in the **Ores** section.
+
 **Selling fast:** `/sell` opens the sell menu (drop items in, see the price, sell). `/sell hand` sells everything like what you're holding, and `/sell all` sells your whole inventory. (`/sellgui` and `/sellall` work too.)
 
 #### Magic Shop
@@ -488,6 +490,7 @@ Something happens every week. Type `/event` any time to see what's on, the stand
 | 🏁 **Race Night** | **Friday 8 PM**, 1 hour | Ice Boat Racing, Elytra Rings or the Parkour Race. Fastest time wins. |
 
 The Tournament and Race Night pay the top 3 **$3,000, $1,500 and $750**. A win decided by the last opponent forfeiting doesn't count toward the Minigame Tournament, though it can still pay the normal minigame prize.
+The Minigame Tournament can also pick **Mob Arena, Prop Hunt, Death Tag or Turf Wars**.
 
 In game, every big moment shows **on your screen with a sound**: an event coming up, the 15-minute reminder, the start, the winner, and new crates. The Faction War gets a **raid horn**, and a **10-second countdown** right before the battle begins.
 
@@ -688,7 +691,7 @@ Pick **Ice Boat Racing** in the Minigames menu, or type `/boatrace` (`/boats` wo
 - Choose **Turf Wars** in the Minigames menu or use `/turfwars` to visit its lobby. `/turfwars join` queues and `/turfwars leave` returns to the hub. At least two players are needed; teams are randomized and balanced, including odd-sized groups. Arcade can choose it now that the arena is built.
 - Each cycle has **20 seconds of building**, then **40 seconds of combat**. Build with your 32 team-colored wool blocks, only on your own turf and up to three blocks above the floor. The rear two columns stay clear for respawns. You can break your team's tracked cover during building, without drops; the rest of the arena stays protected.
 - During combat, use your bow: each enemy arrow hit captures **one territory column** without dealing damage. Tagged players wait **three seconds** before respawning. Friendly hits and melee do not score. Arrows replenish one per second up to two; arrows can destroy wool cover, and cover on captured ground is removed.
-- Capture all 40 columns to win immediately. After **five minutes**, the team holding more territory wins; equal territory is a draw. Winning teammates are eligible for **$100 each**, within the shared first-five-paid-minigame-wins daily limit. Turf Wars doesn't count for the Minigame Tournament. Draws, staff stops and rounds cancelled when a team empties pay nothing.
+- Capture all 40 columns to win immediately. After **five minutes**, the team holding more territory wins; equal territory is a draw. Winning teammates are eligible for **$100 each**, within the shared first-five-paid-minigame-wins daily limit. Draws, staff stops and rounds cancelled when a team empties pay nothing.
 
 ### Death Tag
 **Available in the Minigames menu; the arena is built.** Java and Bedrock player interaction still needs testing.
@@ -696,7 +699,7 @@ Pick **Ice Boat Racing** in the Minigames menu, or type `/boatrace` (`/boats` wo
 - Use `/deathtag` to visit the lobby, `/deathtag join` to queue, and `/deathtag leave` to return to the hub. At least two players are needed.
 - One player starts as Death, marked by a skull and soul particles. Everyone else runs through the graveyard; a tag causes no damage and turns the runner into another Death.
 - Runners who survive three minutes win. If all runners are tagged, the starting Death and converted players who tagged someone win.
-- Eligible winners receive $100 within the shared first-five-paid-minigame-wins daily limit. Death Tag wins don't count for the Minigame Tournament. A round cancelled by a forfeit pays no prizes.
+- Eligible winners receive $100 within the shared first-five-paid-minigame-wins daily limit. A round cancelled by a forfeit pays no prizes.
 
 ### Prop Hunt
 **Available in the Minigames menu; the arena is built.** Java and Bedrock player visuals and interaction still need testing.
@@ -704,7 +707,7 @@ Pick **Ice Boat Racing** in the Minigames menu, or type `/boatrace` (`/boats` wo
 - Use `/prophunt` to visit the lobby, `/prophunt join` to queue, and `/prophunt leave` to return to the hub. At least two players are needed.
 - One player starts as the seeker; everyone else hides as a barrel, melon, hay block or crafting table in an Oasis-style village. Hiders get 20 seconds to hide, then seekers have three minutes to find them.
 - Seekers tag hiders without dealing damage. Found hiders join the seekers. If time runs out, remaining hiders win; if all are found, the starting seeker and converted seekers who found someone win.
-- Eligible winners receive $100 within the shared first-five-paid-minigame-wins daily limit. Prop Hunt wins don't count for the Minigame Tournament. A round cancelled by a forfeit pays no prizes.
+- Eligible winners receive $100 within the shared first-five-paid-minigame-wins daily limit. A round cancelled by a forfeit pays no prizes.
 
 ### Drinks
 
@@ -901,12 +904,13 @@ The Shifter's hiding form: it looks exactly like an ordinary mob.
 
 #### Shifted Players
 - **What you'll see:** a "player" in armor using a real player's name and skin (or one that's almost right), who walks up and stares.
+- **How often:** most Shifter disguises look like players rather than mobs.
 - **Danger: yes.** It's [the Shifter](#the-shifter).
 - **What to do:** check the name. Don't stand next to them.
 
 #### Shifter Presence
-- **What you'll see:** nothing, at first. Whistles, knocks, footsteps and torches going out, for 30-60 seconds in the dark.
-- **Danger:** mostly scary. Maybe a jumpscare.
+- **What you'll see:** nothing, at first. Whistles, knocks, footsteps and occasionally one torch going out, for 30-60 seconds in the dark.
+- **Danger:** mostly scary. A jumpscare is rare.
 - **What to do:** find some light and keep moving.
 
 #### Herobrine
@@ -925,7 +929,7 @@ The Shifter's hiding form: it looks exactly like an ordinary mob.
 - **What to do:** go to bed. It only happens if you haven't slept in over a day.
 
 #### Bosses
-Very rarely (about 1 in 1,000), a creeper or skeleton spawning in the overworld is a boss instead. Nearby players hear a growl; Mutant Creepers announce **Mutant Creeper Nearby!** in chat, while Skeleton Kings show **Something big is nearby...**. They don't burn in the sun.
+Very rarely (about 1 in 2,000), a creeper or skeleton spawning in the overworld is a boss instead. Nearby players hear a growl; Mutant Creepers announce **Mutant Creeper Nearby!** in chat, while Skeleton Kings show **Something big is nearby...**. They don't burn in the sun.
 
 | Boss | Health | Fights by | Rewards |
 |---|---|---|---|
