@@ -91,9 +91,10 @@ The heart of the server, where everyone starts.
 - **Observatory and Hanging Gardens**: climb the ladder on the obsidian tower by the End portal to explore the observatory and its garden bridges.
 - **End portal**: the main end-stone area around it has an End biome, while remaining in the Overworld.
 - **Oasis Kitchen and Pantry**: an open kitchen beside the Oasis Library, with two furnaces, a smoker, a campfire and a crafting table. Bring food and fuel; the two pantry chests are shared, not private, and don't restock automatically.
-- **Portal Paws**: the warped-wood pet shop near 60, 63, -170; its entrance faces east toward the Oasis. Ring the counter bell for [pet adoptions and supplies](#pets).
+- **Portal Paws**: the warped-wood pet shop beside the Oasis Nether garden; its entrance faces east toward the Oasis. Ring the counter bell for [pet adoptions and supplies](#pets).
 - **Happy Harvest barn**: a red-timber barn beside the Farmer, with hay stacks, a crafting table, composter and an empty shared barrel. Its entrance faces east toward the jungle. The barrel is not private storage and doesn't restock. The Farmer's original trading spot and daytime opening hours are unchanged.
 - **Mystical Slots**: Slot Machines with Low Risk ($100) and High Roller ($10,000) bets. See [Mystical Slots](#mystical-slots).
+- **Blackjack Table**: beside Mystical Slots. Choose a $150 or $15,000 wager; see [Oasis Blackjack](#oasis-blackjack).
 - **Parkour**: the Puddle, Deep End and Fred courses pay money when you finish. See [Parkour](#parkour).
 - **Beverage Stand**: the bartender sells Mugs ($100), Milk, Honey and Strength, and the fountain pours any drink into an empty Mug. See [Drinks](#drinks).
 - **Soda Machine**: Soda, Strong Soda and Extended Soda.
@@ -449,6 +450,15 @@ On average a spin pays back about **93.5%** of your bet, so the house keeps abou
 - Jackpots are announced to everyone.
 - You need the full bet in your balance to spin.
 
+### Oasis Blackjack
+At The Oasis, beside Mystical Slots. Right-click the table or its sign to choose a wager.
+
+- Pick **$150** or **$15,000**; the wager is taken before the hand starts.
+- Each hand uses a fresh 52-card deck. Number cards are worth their number, face cards are 10, and aces count as 1 or 11. Use **Hit** or **Stand**; going over 21 loses. The dealer stands on every 17, including a soft 17.
+- An ordinary win returns **2×** your wager, a natural two-card Blackjack returns **2.5×**, and a tie returns your wager. A loss forfeits it.
+- There are no doubles, splits or insurance. Leaving during an active hand forfeits your wager.
+- `/blackjack` opens the table menu; `/blackjack hit`, `/blackjack stand` and `/blackjack leave` are also available while a hand is active.
+
 ### Parkour
 Courses near The Oasis pay money when you reach the finish. Step on the start to begin; checkpoints save your progress, so a fall sends you back to the last one instead of the start. There's no fall damage on the courses.
 
@@ -675,14 +685,6 @@ Pick **Ice Boat Racing** in the Minigames menu, or type `/boatrace` (`/boats` wo
 - Each cycle has **20 seconds of building**, then **40 seconds of combat**. Build with your 32 team-colored wool blocks, only on your own turf and up to three blocks above the floor. The rear two columns stay clear for respawns. You can break your team's tracked cover during building, without drops; the rest of the arena stays protected.
 - During combat, use your bow: each enemy arrow hit captures **one territory column** without dealing damage. Tagged players wait **three seconds** before respawning. Friendly hits and melee do not score. Arrows replenish one per second up to two; arrows can destroy wool cover, and cover on captured ground is removed.
 - Capture all 40 columns to win immediately. After **five minutes**, the team holding more territory wins; equal territory is a draw. Winning teammates are eligible for **$100 each**, within the shared first-five-paid-minigame-wins daily limit. Turf Wars doesn't count for the Minigame Tournament. Draws, staff stops and rounds cancelled when a team empties pay nothing.
-
-### Free Blackjack
-**Available in the Minigames menu.** Java and Bedrock player interaction still needs testing.
-
-- Use `/blackjack` to start a solo hand against the dealer. It's free to play: there are no bets and no money to lose.
-- Each hand uses a fresh 52-card deck. Number cards are worth their number, face cards are 10, and aces count as 1 or 11. Hit for another card or stand; going over 21 loses. The dealer stands on every 17, including a soft 17. A tie is a push and pays nothing; there are no splits, doubles or insurance.
-- Your first winning hand per day is eligible for $100 within the shared five-paid-minigame-wins daily limit. Later hands are for fun. Blackjack doesn't count for the Minigame Tournament.
-- The menu has **Hit**, **Stand**, **Play again** and **Leave** buttons. `/blackjack hit`, `/blackjack stand` and `/blackjack leave` work too; leaving returns to the minigames hub.
 
 ### Death Tag
 **Available in the Minigames menu; the arena is built.** Java and Bedrock player interaction still needs testing.
@@ -940,7 +942,7 @@ It can also show up out of nowhere. If chat says you're being **watched from abo
 ## Community and Extras
 
 ### Discord
-In-game chat and the Discord chat channel are linked, so you can talk to players from your phone. Discord also has the Kingdom Board (factions and clans), the Market (a live market board, a **Shop Updates** thread for new items and price changes, and a **Transactions** thread with trades, drinks, songs and big slot wins), the Leaderboard, and the live map link. The same rules apply in both places.
+In-game chat and the Discord chat channel are linked, so you can talk to players from your phone. Discord also has the Kingdom Board (factions and clans), the Market (a live market board, a **Shop Updates** thread for new items and price changes, and a **Transactions** thread with trades, drinks, songs, big slot wins and successful Portal Paws purchases), the Leaderboard, and the live map link. The same rules apply in both places.
 
 **Link your account:** type `/discord link` in game, then paste the code in **#link-your-account** on Discord. The code is deleted after a few seconds; you stay linked. You get **$1,000** once, and your faction's Discord role, which opens your faction's private channels. If you switch factions, your role switches too. Java and Bedrock players can both link.
 
@@ -955,9 +957,10 @@ The server supports **proximity voice chat**: you hear players near you, and the
 
 ### Pets
 Tamed wolves, cats, parrots and other pets get extra care here.
-- **Portal Paws pet shop:** visit the warped-wood shop near 60, 63, -170, with its entrance facing east toward the Oasis. Ring its counter bell or use `/petshop` inside, in survival mode. Each purchase has a confirmation screen.
+- **Portal Paws pet shop:** visit the warped-wood shop beside the Oasis Nether garden, with its entrance facing east toward the Oasis. Ring its counter bell or use `/petshop` inside, in survival mode. Each purchase has a confirmation screen.
 - **Adopt a cat ($1,000) or wolf ($1,500)**, one adoption per player per 24 hours. Your pet arrives already tamed to you and sitting beside you; it is registered in `/pets`. Take it home rather than leaving it in the shop.
 - **Care supplies:** 8 bones $40, 8 raw cod $40, 16 wheat seeds $20, one lead $150, or one name tag $350. Supplies require inventory space; the shop doesn't buy items back.
+- Successful adoptions and supply purchases appear in the Kingdom Market Transactions thread; failed attempts are not logged.
 - **`/pets`** (or `/pet`, `/mypets`) opens a menu of **all your pets**, wherever they are.
 - **Sneak and double-click your pet** to open that pet's menu.
 - **Give a pet away:** type **`/givepet <player>`**, then right-click your pet. It now belongs to them. Changed your mind? **`/givepet cancel`**.
@@ -1051,6 +1054,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/jobs leave <job>` | Quit a job |
 | `/sellxp <levels>` | Sell XP levels to the [XP Trader](#xp-trader) ($10 each, 50 a day). `/sellxp` alone shows what's left today |
 | `/slotstop` | [Slots](#mystical-slots) leaderboard |
+| `/blackjack`, `/blackjack hit`, `/blackjack stand`, `/blackjack leave` | [Oasis Blackjack](#oasis-blackjack): play the dealer at The Oasis |
 | `/blackmarket` (`/bm`) | Where the [Black Market](#black-market) dealer was last seen |
 
 ### Claims, Clans and Games Commands
@@ -1086,7 +1090,6 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/sumo`, `/parkourrace`, `/boatrace` (each with `join` and `leave`) | [Sumo](#sumo), the [Parkour Race](#parkour-race) and [Ice Boat Racing](#ice-boat-racing) |
 | `/prophunt`, `/prophunt join`, `/prophunt leave` | [Prop Hunt](#prop-hunt): lobby, queue and return to the hub |
 | `/deathtag`, `/deathtag join`, `/deathtag leave` | [Death Tag](#death-tag): lobby, queue and return to the hub |
-| `/blackjack`, `/blackjack hit`, `/blackjack stand`, `/blackjack leave` | [Free Blackjack](#free-blackjack): play the dealer with no bets |
 | `/turfwars`, `/turfwars join`, `/turfwars leave` | [Turf Wars](#turf-wars): lobby, queue and return to the hub |
 
 ### Inventory and Tools Commands
