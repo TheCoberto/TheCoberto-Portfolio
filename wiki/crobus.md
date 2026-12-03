@@ -88,6 +88,11 @@ For smaller offenses, staff can put you in **jail** instead of banning you. Jail
 `/warp oasis` · `/spawn`
 
 The heart of the server, where everyone starts.
+- **Observatory and Hanging Gardens**: climb the ladder on the obsidian tower by the End portal to explore the observatory and its garden bridges.
+- **End portal**: the main end-stone area around it has an End biome, while remaining in the Overworld.
+- **Oasis Kitchen and Pantry**: an open kitchen beside the Oasis Library, with two furnaces, a smoker, a campfire and a crafting table. Bring food and fuel; the two pantry chests are shared, not private, and don't restock automatically.
+- **Portal Paws**: the warped-wood pet shop near 60, 63, -170; its entrance faces east toward the Oasis. Ring the counter bell for [pet adoptions and supplies](#pets).
+- **Happy Harvest barn**: a red-timber barn beside the Farmer, with hay stacks, a crafting table, composter and an empty shared barrel. Its entrance faces east toward the jungle. The barrel is not private storage and doesn't restock. The Farmer's original trading spot and daytime opening hours are unchanged.
 - **Mystical Slots**: Slot Machines with Low Risk ($100) and High Roller ($10,000) bets. See [Mystical Slots](#mystical-slots).
 - **Parkour**: the Puddle, Deep End and Fred courses pay money when you finish. See [Parkour](#parkour).
 - **Beverage Stand**: the bartender sells Mugs ($100), Milk, Honey and Strength, and the fountain pours any drink into an empty Mug. See [Drinks](#drinks).
@@ -95,6 +100,8 @@ The heart of the server, where everyone starts.
 - **Music Selector**: pay to queue a song for everyone nearby: any music disc, or one of 70 tracks from the game's own soundtrack (Sweden, Aria Math, Wet Hands and more). The soundtrack ones need the server resource pack, which the server offers when you join. Chat tells everyone nearby what was queued and what's playing, and where ("Now playing Sweden in The Oasis"). There's another one in the [VIP Lounge](#vip-lounge).
 - **XP Trader**: sell your XP levels for $10 each, up to 50 a day. See [XP Trader](#xp-trader).
 - **Community Chests**: shared chests anyone can open. Take what you need and leave spare items for other players. Please don't empty them or fill them with junk.
+- **Community Appreciation**: thank an online player with `/rep` or Compass Menu → Players → pick a player → **Thank them**. Choose Helpful, Good Trader, Great Teammate or Just Awesome. You can give one commendation every 24 hours and thank the same person once every 7 days; you can't commend yourself. `/rep` shows your total and recent thanks. The recipient sees who thanked them, and the board beside the Oasis Kitchen and Pantry shows the five latest recipients and reasons. Commendations are positive recognition, not proof someone is trustworthy.
+- **Suggestion Box (prepared, not deployed)**: `/suggest <idea>` previews a public idea before you confirm it. Confirmed ideas create individual posts in Discord's **Help & Feedback** forum with the **Suggestion** tag and your Minecraft name. Use 20-1500 characters; one successful submission per 24 hours, with no rewards. Previews expire after five minutes. Closing the preview or choosing Cancel sends nothing; `/suggest status` shows your latest delivery status and post link. If delivery is unconfirmed, staff must check before you retry, to avoid duplicate posts. Discussion and voting stay in Discord. This is not a private complaint or player-report box: never include personal details. The physical Oasis box still needs placement.
 - **NPCs**: see [NPCs at The Oasis](#npcs-at-the-oasis) below.
 
 #### NPCs at The Oasis
@@ -125,6 +132,8 @@ Click an NPC to talk to it. Some open a menu.
 | **The Bard** | Plays you a song when you talk to him: a different tune and instrument each time. |
 | **Pepper Pete** | On the Market dock. Click him for a fishing tip. |
 | **Sleepy Pete** | By the campfire. Click him for a sleepy one-liner. |
+| **Astrid the Stargazer** | Inside the observatory above the obsidian towers. Click her for a thought about the stars. |
+| **Professor Pippin** | On a hanging garden tower. Click him for a theory about the stars and the End portal. |
 | **Oasis Guard** | Keeps an eye on the plaza. |
 | **Splash** | A dolphin who swims around the lake. |
 
@@ -190,6 +199,8 @@ Claims protect your builds: inside one, nobody else can break or place blocks, o
 #### Making a Claim
 Hold a **golden shovel**, right-click one corner, then the opposite corner. `/claimslist` shows your claims and how many claim blocks you have left, and `/abandonclaim` deletes the claim you're standing in.
 
+You can also open the **Compass Menu** (right-click a compass or type `/servermenu`) and choose **My Claims** to run `/claimslist`. The **Guide** (`/guide`) points this out in its land-claim step.
+
 #### Expanding Your Claim
 Claims cost **claim blocks**: one per block of ground, so a 10×10 claim uses 100. A claim has to be at least 5 blocks wide and 100 blocks in area.
 
@@ -237,9 +248,29 @@ Not sure? Start with the lower trust level. Giving `/trust` to the wrong player 
 Jobs pay you for normal play: mining, farming, chopping, hunting, fishing and more. The more you work, the higher your level and the better the pay.
 - `/jobs browse` shows them and `/jobs join <job>` joins one.
 - `/jobs stats` shows your levels, and `/jobs leave <job>` quits one.
+- `/jobs points` shows your Jobs points and `/jobs shop` opens the Jobs shop. Points are separate from dollars.
+- `/jobs quests` shows daily challenges for your jobs. They reset at 4:00 server time; you can skip one quest for free per reset.
 - Tip: stick to one or two jobs to level faster, then sell what you gather.
 - Reach Miner level 25 to unlock [Vein Miner](#vein-miner).
 - Reach Woodcutter level 20 to unlock [Lumberjack](#lumberjack).
+
+Each job has three possible daily quests, with one assigned per joined job. A completed new quest pays $250-$500 and 50-100 Jobs points in addition to normal job earnings. Existing assignments may continue until the next reset. Explorer quests require being the first player to discover chunks.
+
+The Jobs shop offers the following rewards for points:
+
+| Reward | Points |
+|---|---:|
+| 16 bottles o' enchanting | 350 |
+| 32 firework rockets | 300 |
+| Explorer Pack: 1 shulker box, 16 rockets and 8 ender pearls | 850 |
+| 16 golden carrots | 250 |
+| 2 golden apples | 400 |
+| Name tag | 200 |
+| Saddle | 250 |
+| 16 sea lanterns | 400 |
+| 4 nautilus shells | 700 |
+| 4 echo shards | 1,200 |
+| Pigstep music disc | 1,000 |
 
 ### Shops and Trading
 
@@ -328,7 +359,7 @@ Reach **Woodcutter level 20** in [Jobs](#jobs) and you unlock Lumberjack: chop o
 ### Special Items
 | Item | Where to get it | What it does |
 |---|---|---|
-| **Ancient Flight Token** | Server Shop, **$100,000**. Only 2 in stock for the whole server, restocking every 12 hours | Right-click for **15 minutes of flight**, anywhere. One at a time, and not on parkour courses. It keeps counting if you log out or change worlds |
+| **Ancient Flight Token** | Server Shop, **$100,000**. Only 2 in stock for the whole server, restocking every 12 hours | Right-click for **15 minutes of flight**. One at a time; it can't be used on parkour courses or in the minigames world. Active token flight is suspended in minigames, and the remaining time keeps counting while you're online |
 | **Rain Dance Artifact** | Server Shop ($7,500), or sometimes the Magic Shop ($5,000) | Right-click to summon a **thunderstorm for the whole server**. Used up on use. Perfect for charged creepers, tridents, and ruining everyone's day |
 
 **PvP tip:** a Flight Token is a great escape, but you can still be shot down. Landing in enemy territory with 10 seconds left is a classic way to lose your gear.
@@ -355,6 +386,9 @@ Some goods you won't find in the [Server Shop](#server-shop). **Shady Pete** dea
 | **Stolen Totem** | $35,000 | Rare: only some nights, and only one. Works like a normal Totem of Undying |
 
 ### VIP Perks
+VIP is a **permanent thank-you** for a qualifying server boost, Twitch subscription or staff-verified donation. Existing and new supporters follow the same policy; ending support does not remove VIP. All current perks stay the same.
+
+**Automatic delivery is prepared, not deployed.** Once enabled, the server records your eligibility when it sees a qualifying Discord role, even before you link. Use `/discord link` in game and paste the code in Discord's **#link-your-account**. Your permanent award is bound to one Minecraft account (Java or Bedrock); unlinking and relinking cannot give it to extra accounts. Ask staff for a verified transfer or historical support that has not been recognized. Staff verify donations and assign Discord VIP; there is no automatic payment-provider verification yet.
 
 VIPs get more out of the same game: no pay-to-win weapons or armor.
 
@@ -441,7 +475,7 @@ Something happens every week. Type `/event` any time to see what's on, the stand
 | 🏆 **Minigame Tournament** | **Wednesday 8 PM**, 1 hour | One minigame, picked each week. Most wins in the hour. |
 | 🏁 **Race Night** | **Friday 8 PM**, 1 hour | Ice Boat Racing, Elytra Rings or the Parkour Race. Fastest time wins. |
 
-The Tournament and Race Night pay the top 3 **$3,000, $1,500 and $750**.
+The Tournament and Race Night pay the top 3 **$3,000, $1,500 and $750**. A win decided by the last opponent forfeiting doesn't count toward the Minigame Tournament, though it can still pay the normal minigame prize.
 
 In game, every big moment shows **on your screen with a sound**: an event coming up, the 15-minute reminder, the start, the winner, and new crates. The Faction War gets a **raid horn**, and a **10-second countdown** right before the battle begins.
 
@@ -481,6 +515,10 @@ Every Saturday a new set of crates is hidden on solid ground around the world (n
 All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (on the sand island next to Warps), or use `/minigameshub`, to visit the central hub. Use the game selector sign, the Game Menu compass, or `/minigames` to pick a game; direct game commands still take you straight to that game's lobby. After a round you stay at the game lobby for a rematch. Leaving a game takes you to the hub; `/minigamesleave` or the hub's exit sign returns you to where you entered from, or spawn if no return location was saved. Falling into the void sends you back to the hub. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
 
 **Class powers are disabled in minigames:** class buffs are cleared and class abilities won't trigger there. Your class stays selected and works again when you leave.
+
+**Faction traits are paused in minigames:** neither perks nor drawbacks apply in the minigames world. Your faction stays the same and its traits work again when you leave.
+
+**Flight Tokens are suspended in minigames:** their time continues counting while you're online, and any remaining token flight returns when you leave.
 
 **No shopping in the minigames:** the shop, `/sellall` and the auction house don't work in the minigames world, so game kits can't be sold and nobody can buy a win.
 
@@ -630,6 +668,38 @@ Pick **Ice Boat Racing** in the Minigames menu, or type `/boatrace` (`/boats` wo
 - Boats appear only at **GO**. The two loop courses run clockwise; Long Straight has no loop and runs one way to the finish. Cutting across doesn't count, and you can't get out of your boat until the race is over.
 - First across the line wins **$100**. **Playing alone?** Race the clock; your personal best is tracked separately for each course.
 
+### Turf Wars
+**Prepared, not yet deployed.** Real-player Java/Bedrock interaction and survival-inventory restoration still need testing.
+
+- Choose **Turf Wars** in the Minigames menu or use `/turfwars` to visit its lobby. `/turfwars join` queues and `/turfwars leave` returns to the hub. At least two players are needed; teams are randomized and balanced, including odd-sized groups. Arcade can choose it once the arena is built.
+- Each cycle has **20 seconds of building**, then **40 seconds of combat**. Build with your 32 team-colored wool blocks, only on your own turf and up to three blocks above the floor. The rear two columns stay clear for respawns. You can break your team's tracked cover during building, without drops; the rest of the arena stays protected.
+- During combat, use your bow: each enemy arrow hit captures **one territory column** without dealing damage. Tagged players wait **three seconds** before respawning. Friendly hits and melee do not score. Arrows replenish one per second up to two; arrows can destroy wool cover, and cover on captured ground is removed.
+- Capture all 40 columns to win immediately. After **five minutes**, the team holding more territory wins; equal territory is a draw. Winning teammates are eligible for **$100 each**, within the shared first-five-paid-minigame-wins daily limit. Turf Wars doesn't count for the Minigame Tournament. Draws, staff stops and rounds cancelled when a team empties pay nothing.
+
+### Free Blackjack
+**Prepared, not yet deployed.** Java and Bedrock player interaction still needs testing.
+
+- Use `/blackjack` to start a solo hand against the dealer. It's free to play: there are no bets and no money to lose.
+- Each hand uses a fresh 52-card deck. Number cards are worth their number, face cards are 10, and aces count as 1 or 11. Hit for another card or stand; going over 21 loses. The dealer stands on every 17, including a soft 17. A tie is a push and pays nothing; there are no splits, doubles or insurance.
+- Your first winning hand per day is eligible for $100 within the shared five-paid-minigame-wins daily limit. Later hands are for fun. Blackjack doesn't count for the Minigame Tournament.
+- The menu has **Hit**, **Stand**, **Play again** and **Leave** buttons. `/blackjack hit`, `/blackjack stand` and `/blackjack leave` work too; leaving returns to the minigames hub.
+
+### Death Tag
+**Prepared, not yet deployed.** Java and Bedrock player interaction still needs testing.
+
+- Use `/deathtag` to visit the lobby, `/deathtag join` to queue, and `/deathtag leave` to return to the hub. At least two players are needed.
+- One player starts as Death, marked by a skull and soul particles. Everyone else runs through the graveyard; a tag causes no damage and turns the runner into another Death.
+- Runners who survive three minutes win. If all runners are tagged, the starting Death and converted players who tagged someone win.
+- Eligible winners receive $100 within the shared first-five-paid-minigame-wins daily limit. Death Tag wins don't count for the Minigame Tournament. A round cancelled by a forfeit pays no prizes.
+
+### Prop Hunt
+**Prepared, not yet deployed.** Java and Bedrock player visuals and interaction still need testing.
+
+- Use `/prophunt` to visit the lobby, `/prophunt join` to queue, and `/prophunt leave` to return to the hub. At least two players are needed.
+- One player starts as the seeker; everyone else hides as a barrel, melon, hay block or crafting table in an Oasis-style village. Hiders get 20 seconds to hide, then seekers have three minutes to find them.
+- Seekers tag hiders without dealing damage. Found hiders join the seekers. If time runs out, remaining hiders win; if all are found, the starting seeker and converted seekers who found someone win.
+- Eligible winners receive $100 within the shared first-five-paid-minigame-wins daily limit. Prop Hunt wins don't count for the Minigame Tournament. A round cancelled by a forfeit pays no prizes.
+
 ### Drinks
 
 #### Brewed Drinks
@@ -729,6 +799,8 @@ You can be in a faction **and** a clan: the faction is the big picture, the clan
 #### Factions
 The three big powers of the kingdom, made and run by the server: 🔵 Azure Order, 🟢 Verdant Syndicate and 🔴 Crimson Dominion. Pick one in the faction menu (compass menu → **Factions**, or `/faction_select`) or by talking to a faction leader, and each has its own [traits](#faction-traits). Your first pick is free; after that, switching costs **$1000** and you wait **5 minutes** between changes. Faction changes may be locked during faction events. Faction wars, tournaments and events are run by the server.
 
+Joining or switching has a short cosmetic celebration themed to your new faction, including the lightning effect. It doesn't alter blocks or change faction rules.
+
 Faction-mates can't hurt each other (see [Who Can Hurt Who](#who-can-hurt-who)); `/factionspar` lets two of you spar.
 
 To see who's in a faction, right-click its banner in the faction menu, or type `/factionmembers <azure|verdant|crimson>` (`/fmembers`). Online members show first.
@@ -741,7 +813,7 @@ Each faction has its own headquarters: type `/hq` (or pick **Faction HQ** in the
 - **Safe zone**: no PvP, explosions, fire or block changes.
 
 #### Faction Traits
-Each faction has small perks and one drawback. They follow your faction, so switching factions switches traits.
+Each faction has small perks and one drawback. They follow your faction, so switching factions switches traits. Both perks and drawbacks are paused in the minigames world and work again when you leave.
 
 | Faction | Perks | Drawback |
 |---|---|---|
@@ -872,6 +944,8 @@ In-game chat and the Discord chat channel are linked, so you can talk to players
 
 **Link your account:** type `/discord link` in game, then paste the code in **#link-your-account** on Discord. The code is deleted after a few seconds; you stay linked. You get **$1,000** once, and your faction's Discord role, which opens your faction's private channels. If you switch factions, your role switches too. Java and Bedrock players can both link.
 
+**Prepared, not deployed:** linking will also deliver an eligible supporter's [permanent VIP](#vip-perks). Your faction and other ranks stay in place; VIP does not expire when a boost or subscription ends.
+
 ### Voice Chat
 The server supports **proximity voice chat**: you hear players near you, and they get quieter the farther away they are. It's optional.
 - **Java only.** Install the **Simple Voice Chat** mod (Fabric, Forge, NeoForge or Quilt, from Modrinth or CurseForge) for your Minecraft version, then join as normal.
@@ -881,6 +955,9 @@ The server supports **proximity voice chat**: you hear players near you, and the
 
 ### Pets
 Tamed wolves, cats, parrots and other pets get extra care here.
+- **Portal Paws pet shop:** visit the warped-wood shop near 60, 63, -170, with its entrance facing east toward the Oasis. Ring its counter bell or use `/petshop` inside, in survival mode. Each purchase has a confirmation screen.
+- **Adopt a cat ($1,000) or wolf ($1,500)**, one adoption per player per 24 hours. Your pet arrives already tamed to you and sitting beside you; it is registered in `/pets`. Take it home rather than leaving it in the shop.
+- **Care supplies:** 8 bones $40, 8 raw cod $40, 16 wheat seeds $20, one lead $150, or one name tag $350. Supplies require inventory space; the shop doesn't buy items back.
 - **`/pets`** (or `/pet`, `/mypets`) opens a menu of **all your pets**, wherever they are.
 - **Sneak and double-click your pet** to open that pet's menu.
 - **Give a pet away:** type **`/givepet <player>`**, then right-click your pet. It now belongs to them. Changed your mind? **`/givepet cancel`**.
@@ -921,8 +998,10 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/servers` | Travel to our other servers. Bedrock players can go to the **Legacy Worlds**, our classic modded Bedrock worlds (`/legacy`); Java can't join them |
 | `/newbie disable` | Ends your [Newbie Protection](#newbie-protection) early (can't be undone) |
 | `/msg <player> <message>` | Private message (`/r` replies) |
+| `/itemname <name>` | Rename the item in your hand without XP; use color and formatting codes such as `/itemname &b&lOcean Sword`, including `&k` for obfuscated text. `/itemname` clears its custom name |
 | `/sit`, `/lay`, `/crawl` | Sit, lie down or crawl anywhere |
 | `/reportmenu` | Pick an online player to report to staff (or `/report <player>`) |
+| `/suggest <idea>`, `/suggest status` | **Prepared, not deployed:** preview a public Discord suggestion, or check your latest submission; confirm/cancel before posting |
 | `/rewards` | Your [Daily Rewards](#daily-rewards) |
 | `/stat` | [Stats](#stats) for you, other players or the server |
 | `/event` | What the [Weekly Event](#weekly-events) is, when, and the live standings |
@@ -941,6 +1020,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/hq` | Go to your [faction's HQ](#faction-hqs) |
 | `/viplounge` | The [VIP Lounge](#vip-lounge) (VIPs only; `/viplounge leave` to go back) |
 | `/pets` | Menu of all your [pets](#pets) |
+| `/petshop` | Open [Portal Paws](#pets) while inside the Oasis pet shop |
 | `/givepet <player>`, `/givepet cancel` | Give a [pet](#pets) away: type it, then right-click the pet |
 | `/halloffame` | The [Hall of Fame](#hall-of-fame) (everyone) |
 | `/winnersclub` | The [Winner's Club](#winners-club) (event winners only) |
@@ -948,7 +1028,8 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/warpmenu` | Open the Warp Menu |
 | `/sethome <name>`, `/home <name>` | Save a home, then go back to it |
 | `/homes`, `/delhome <name>` | List or delete your homes |
-| `/playermenu` (or `/tpamenu`) | Pick an online player, then teleport to them, bring them to you, or pay them (also Accept / Deny teleport requests). In the compass menu as **Players** |
+| `/playermenu` (or `/tpamenu`) | Pick an online player, then teleport to them, bring them to you, pay them, or thank them (also Accept / Deny teleport requests). In the compass menu as **Players** |
+| `/rep` or `/rep <online player>` | Community Appreciation: see your thanks and choose an online player, or thank the named player |
 | `/graves` | Your graves and where they are. In the compass menu as **My Graves** |
 | `/tpa <player>` | Ask to teleport to someone |
 | `/tpaccept`, `/tpdeny` | Accept or refuse a teleport request |
@@ -965,6 +1046,8 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/ah` | [Auction House](#auction-house). Hold an item and `/ah sell <price>` to list it |
 | `/jobs browse`, `/jobs join <job>` | See and join [jobs](#jobs) |
 | `/jobs stats` | Your job levels and progress |
+| `/jobs quests` | See your [daily job quests](#jobs) |
+| `/jobs points`, `/jobs shop` | Check your Jobs points and open the [Jobs shop](#jobs) |
 | `/jobs leave <job>` | Quit a job |
 | `/sellxp <levels>` | Sell XP levels to the [XP Trader](#xp-trader) ($10 each, 50 a day). `/sellxp` alone shows what's left today |
 | `/slotstop` | [Slots](#mystical-slots) leaderboard |
@@ -1001,6 +1084,10 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/archery`, `/archery join`, `/archery leave` | Go to the [Archery Range](#archery-range), join the next round, go back |
 | `/elytra`, `/elytra fly`, `/elytra leave` | Go to [Elytra Rings](#elytra-rings), start a run, go back |
 | `/sumo`, `/parkourrace`, `/boatrace` (each with `join` and `leave`) | [Sumo](#sumo), the [Parkour Race](#parkour-race) and [Ice Boat Racing](#ice-boat-racing) |
+| `/prophunt`, `/prophunt join`, `/prophunt leave` | [Prop Hunt](#prop-hunt): lobby, queue and return to the hub (not deployed yet) |
+| `/deathtag`, `/deathtag join`, `/deathtag leave` | [Death Tag](#death-tag): lobby, queue and return to the hub (not deployed yet) |
+| `/blackjack`, `/blackjack hit`, `/blackjack stand`, `/blackjack leave` | [Free Blackjack](#free-blackjack): play the dealer with no bets (not deployed yet) |
+| `/turfwars`, `/turfwars join`, `/turfwars leave` | [Turf Wars](#turf-wars): lobby, queue and return to the hub (not deployed yet) |
 
 ### Inventory and Tools Commands
 | Command | What it does |
