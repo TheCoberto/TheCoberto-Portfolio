@@ -89,7 +89,7 @@ For smaller offenses, staff can put you in **jail** instead of banning you. Jail
 
 The heart of the server, where everyone starts.
 - **Observatory and Hanging Gardens**: climb the ladder on the obsidian tower by the End portal to explore the observatory and its garden bridges.
-- **End portal**: the main end-stone area around it has an End biome, while remaining in the Overworld.
+- **End portal**: the main end-stone area around it has a Soul Sand Valley biome, while remaining in the Overworld.
 - **Oasis Kitchen and Pantry**: an open kitchen beside the Oasis Library, with two furnaces, a smoker, a campfire and a crafting table. Bring food and fuel; the two pantry chests are shared, not private, and don't restock automatically.
 - **Portal Paws**: the warped-wood pet shop beside the Oasis Nether garden; its entrance faces east toward the Oasis. Ring the counter bell for [pet adoptions and supplies](#pets).
 - **Happy Harvest barn**: a red-timber barn beside the Farmer, with hay stacks, a crafting table, composter and an empty shared barrel. Its entrance faces east toward the jungle. The barrel is not private storage and doesn't restock. The Farmer's original trading spot and daytime opening hours are unchanged.
@@ -102,7 +102,8 @@ The heart of the server, where everyone starts.
 - **XP Trader**: sell your XP levels for $10 each, up to 50 a day. See [XP Trader](#xp-trader).
 - **Community Chests**: shared chests anyone can open. Take what you need and leave spare items for other players. Please don't empty them or fill them with junk.
 - **Community Appreciation**: thank an online player with `/rep` or Compass Menu → Players → pick a player → **Thank them**. Choose Helpful, Good Trader, Great Teammate or Just Awesome. You can give one commendation every 24 hours and thank the same person once every 7 days; you can't commend yourself. `/rep` shows your total and recent thanks. The recipient sees who thanked them, and the board beside the Oasis Kitchen and Pantry shows the five latest recipients and reasons. Commendations are positive recognition, not proof someone is trustworthy.
-- **Suggestion Box (posting disabled for now)**: `/suggest <idea>` previews a public idea before you confirm it. Public posting is disabled until the production Help & Feedback webhook is configured, so confirming a preview will not create a forum post yet. The physical Oasis box still needs placement. Discussion and voting stay in Discord; this is not a private complaint or player-report box, so never include personal details.
+- **Suggestion Box**: the barrel is at The Oasis (76 63 -200), under a floating "Suggestion Box" label. `/suggest`, Compass Menu → Suggestion Box, and right-clicking the barrel open the Suggestion Box menu. To write one, press **Write a suggestion**: on Bedrock a box pops up to type your idea; on Java type `/suggest <your idea>` in chat (or click the green line to have `/suggest` typed for you). Then review the public preview and confirm or cancel. Confirmed ideas are public in Discord's Help & Feedback forum and include your Minecraft name. One successful post every 24 hours. This is not a private complaint box, so never include personal details.
+- **Complaint Box**: the barrel next to it (78 63 -198), or `/complain`, lets you tell staff about a problem privately. Press **Write a complaint**: on Bedrock a private box pops up; on Java type `/complain <your complaint>`. Never type a complaint as a normal chat message; chat is public. (After you press Write, normal chat is blocked for 2 minutes so it can't slip out by mistake; `/complain cancel` lifts it.) Preview and confirm; only staff see it, with your name so they can follow up. One per hour. For emergencies, message an online staff member.
 - **NPCs**: see [NPCs at The Oasis](#npcs-at-the-oasis) below.
 
 #### NPCs at The Oasis
@@ -452,6 +453,7 @@ On average a spin pays back about **93.5%** of your bet, so the house keeps abou
 
 ### Oasis Blackjack
 At The Oasis, beside Mystical Slots. Right-click the table or its sign to choose a wager.
+Look at the table or its sign to see the floating Blackjack label.
 
 - Pick **$150** or **$15,000**; the wager is taken before the hand starts.
 - Each hand uses a fresh 52-card deck. Number cards are worth their number, face cards are 10, and aces count as 1 or 11. Use **Hit** or **Stand**; going over 21 loses. The dealer stands on every 17, including a soft 17.
@@ -491,7 +493,7 @@ In game, every big moment shows **on your screen with a sound**: an event coming
 
 #### Faction War
 1. **Prep (Saturday to Monday):** the war is announced. Gear up, and **switch factions now if you want**.
-2. **Battle (Monday to Saturday):** **faction switching is locked**. Four things count for your faction:
+2. **Battle (Monday to Saturday):** **faction switching is locked**, but players without a faction can still make their first choice. Four things count for your faction:
    - ⚔️ **Kills** of players from other factions
    - 💰 **Money earned** (jobs, selling, shops, Daily Bounties and Parkour prizes; DailyRewards, `/pay` transfers and Essentials `/eco give` or `/eco set` command grants don't count)
    - 🚩 **Control Point time**: every second your faction holds a [Control Point](#control-points)
@@ -799,7 +801,7 @@ After each swing, your weapon takes a moment to recharge (the little sword icon 
 You can be in a faction **and** a clan: the faction is the big picture, the clan is your crew. The Kingdom Board on [Discord](#discord) shows every faction and clan.
 
 #### Factions
-The three big powers of the kingdom, made and run by the server: 🔵 Azure Order, 🟢 Verdant Syndicate and 🔴 Crimson Dominion. Pick one in the faction menu (compass menu → **Factions**, or `/faction_select`) or by talking to a faction leader, and each has its own [traits](#faction-traits). Your first pick is free; after that, switching costs **$1000** and you wait **5 minutes** between changes. Faction changes may be locked during faction events. Faction wars, tournaments and events are run by the server.
+The three big powers of the kingdom, made and run by the server: 🔵 Azure Order, 🟢 Verdant Syndicate and 🔴 Crimson Dominion. Pick one in the faction menu (compass menu → **Factions**, or `/faction_select`) or by talking to a faction leader, and each has its own [traits](#faction-traits). Your first pick is free; after that, switching costs **$1000** and you wait **5 minutes** between changes. During a Faction War battle, you can make your first pick, but switching factions is locked. Faction wars, tournaments and events are run by the server.
 
 Joining or switching has a short cosmetic celebration themed to your new faction, including the lightning effect. It doesn't alter blocks or change faction rules.
 
@@ -1004,7 +1006,8 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/itemname <name>` | Rename the item in your hand without XP; use color and formatting codes such as `/itemname &b&lOcean Sword`, including `&k` for obfuscated text. `/itemname` clears its custom name |
 | `/sit`, `/lay`, `/crawl` | Sit, lie down or crawl anywhere |
 | `/reportmenu` | Pick an online player to report to staff (or `/report <player>`) |
-| `/suggest <idea>`, `/suggest status` | **Prepared, not deployed:** preview a public Discord suggestion, or check your latest submission; confirm/cancel before posting |
+| `/suggest [<idea>]`, `/suggest status` | Open the Suggestion Box menu, or preview an idea before posting it; check your latest submission |
+| `/complain`, `/complain <text>`, `/complain status` | Open the private Complaint Box; write a complaint (private preview first); check whether your latest complaint reached staff |
 | `/rewards` | Your [Daily Rewards](#daily-rewards) |
 | `/stat` | [Stats](#stats) for you, other players or the server |
 | `/event` | What the [Weekly Event](#weekly-events) is, when, and the live standings |
