@@ -949,6 +949,9 @@ It can also show up out of nowhere. If chat says you're being **watched from abo
 
 ## Community and Extras
 
+### Live Map
+Use `/map` or `/livemap` to open the BlueMap link. The map selector includes the Overworld, Nether, End, **Minigames**, **VIP Lounge**, **Hall of Fame** and **Winner's Club**.
+
 ### Discord
 In-game chat and the Discord chat channel are linked, so you can talk to players from your phone. Discord also has the Kingdom Board (factions and clans), the Market (a live market board, a **Shop Updates** thread for new items and price changes, and a **Transactions** thread with trades, drinks, songs, big slot wins and successful Portal Paws purchases), the Leaderboard, and the live map link. The same rules apply in both places.
 
