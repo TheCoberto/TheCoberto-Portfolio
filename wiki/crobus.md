@@ -1009,7 +1009,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/sit`, `/lay`, `/crawl` | Sit, lie down or crawl anywhere |
 | `/reportmenu` | Pick an online player to report to staff (or `/report <player>`) |
 | `/suggest [<idea>]`, `/suggest status` | Open the Suggestion Box menu, or preview an idea before posting it; check your latest submission |
-| `/complain`, `/complain <text>`, `/complain status` | Open the private Complaint Box; write a complaint (private preview first); check whether your latest complaint reached staff |
+| `/complain`, `/complain <text>`, `/complain status` | Open the Complaint Box; preview a complaint before posting publicly; check your latest submission |
 | `/rewards` | Your [Daily Rewards](#daily-rewards) |
 | `/stat` | [Stats](#stats) for you, other players or the server |
 | `/event` | What the [Weekly Event](#weekly-events) is, when, and the live standings |
