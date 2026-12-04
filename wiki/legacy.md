@@ -14,8 +14,8 @@
 | World | What it is |
 | --- | --- |
 | [Broken Crown](#broken-crown) | A world of war, ruin and renewal: factions, classes, an economy and a whole cast of characters. Two chapters: *A World of War, Ruin & Renewal* and *The Bloom*. |
-| [Jean's Bean Burrito](#jeans-bean-burrito) | A friendly survival world: exploring, building, an economy and NPCs, with a Fight Week now and then. |
-| [The Blockiest SMP](#the-blockiest-smp) | **Running now.** Open to explore as a visitor. |
+| [Jean's Bean Burrito](#jeans-bean-burrito) | A friendly survival world: exploring, building, an economy and NPCs, with a Fight Week now and then. **Running now.** Open to explore as a visitor. |
+| [The Blockiest SMP](#the-blockiest-smp) | Survival with Whispers of the Void. Not running right now. |
 
 ### Other Worlds
 
@@ -460,6 +460,8 @@ These were on when the old wiki was written. The **Broken Crown Update** (2026-1
 
 **A friendly survival world** about surviving, exploring, building and trading. It adds to the vanilla survival experience without replacing it, so new and experienced players alike feel at home. Created 2023-12-03.
 
+**Running now on the Legacy Worlds.** Everyone joins as a **visitor**: explore as much as you like, but there's no building or breaking, so nobody can grief it. Type `/kingdom` to go back to the Kingdom.
+
 ### Rules
 
 On top of the [Legacy Worlds rules](#rules):
@@ -504,23 +506,28 @@ This is a **friendly** server. Respect your fellow players and keep the communit
 
 | Add-on | Kind |
 | --- | --- |
-| Coberto's Utilities | Gameplay |
+| Coberto's Utilities | Gameplay (`/kingdom`, Look Info) |
 | Better on Bedrock | Gameplay |
 | Pao's Essentials | Gameplay (economy, homes, warps, claims) |
+| Forsaken Odyssey | All of Nico's add-ons: mobs, structures, mineshafts, lamps and lanterns, ruins |
 | Beverages | Gameplay |
 | Brewing Guide UI | Gameplay |
-| From the Forest | Gameplay |
-| Forsaken Odyssey | Structures and gameplay |
+| Skeleton Variants | Mobs |
+| Whispers of the Void | Mobs and bosses: the Shifter, Herobrine, Eyes in the Dark |
+| Bedrock-Bridge | Chat linked with Discord |
 | More Simple Structures | Structures |
 | Red's More Structures | Structures |
 | Feudal Furniture | Furniture |
 | Modern Furniture | Furniture |
 | Pet Furniture | Furniture |
-| Vanilla RTX Shaders | Shaders |
+| Vanilla RTX | Shaders |
+| Sarcastic Messages | Sarcastic loading tips and menu splashes. Shows best installed yourself as a global pack ([download](https://github.com/TheCoberto/sarcastic-messages/releases/download/v1.0.0/Sarcastic-Messages-1.0.0.mcaddon)) |
+
+> Fake Blocks (from an old Marketplace version of the Essentials add-on) is retired, so blocks made with it are gone.
 
 ## The Blockiest SMP
 
-**Running now on the Legacy Worlds.**
+**Not running right now** (Jean's Bean Burrito is). When it's back, it's open to explore as a visitor.
 
 ### Visitors Only
 
@@ -539,6 +546,7 @@ The **What's New** menu shows what changed when you join. `/thecoberto:whatsnew`
 - **Whispers of the Void** replaces From the Forest: the Shifter, Herobrine, Eyes in the Dark and two bosses.
 - Forsaken Odyssey, Better on Bedrock, Beverages, Skeleton Variants, Bounty System, the furniture packs (Feudal, Modern, Pet) and the structure packs (More Simple Structures, Red's More Structures) are all on.
 - Coberto's Utilities, Brewing Guide UI, and Bedrock-Bridge (chat linked with Discord).
+- **Sarcastic Messages**: sarcastic loading tips and menu splashes. It shows best installed yourself as a global pack ([download](https://github.com/TheCoberto/sarcastic-messages/releases/download/v1.0.0/Sarcastic-Messages-1.0.0.mcaddon)).
 
 > Some old lamps show up as **unknown blocks** for now. We're working on bringing them back.
 
