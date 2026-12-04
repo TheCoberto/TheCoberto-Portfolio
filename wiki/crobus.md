@@ -925,6 +925,23 @@ Something lives in the dark. None of these creatures are announced, and most of 
 | [Eyes in the Dark](#eyes-in-the-dark) | No |
 | [Staring Animals](#staring-animals) | No |
 
+#### Spawn Rates
+Each creature rolls separately for **every player** in the Overworld. Only one of each can be near a player (within 64 blocks) at a time.
+
+| Creature | Rolls every | Chance per roll | Average wait | Distance | Light |
+|---|---|---|---|---|---|
+| [Disguised Shifter](#disguised-shifter) | 2.5 minutes | 8% | ~30 minutes | 24-48 blocks | Any |
+| [The Shifter](#the-shifter) (on its own) | 5 minutes | 1.5% | ~5.5 hours | 30-48 blocks | Any |
+| [Shifter Presence](#shifter-presence) | 4 minutes | 2% | ~3.3 hours | 16-32 blocks | Dark (7 or less) |
+| [Herobrine](#herobrine) | 5 minutes | 5% | ~1.7 hours | 28-48 blocks | Any |
+| [Eyes in the Dark](#eyes-in-the-dark) | 2.5 minutes | 10% | ~25 minutes | 18-40 blocks | Very dark (4 or less) |
+| [Staring Animals](#staring-animals) | 20 seconds | 3% | ~11 minutes | Animals within 24 blocks | Any |
+| [Bosses](#bosses) | Each creeper or skeleton spawn | 0.05% (1 in 2,000) | - | Where the mob spawns | - |
+
+- **Disguised Shifters:** 3 in 5 are [Shifted Players](#shifted-players), and the rest are ordinary-looking mobs.
+- **Staring Animals** only roll if you haven't slept in over a day and no other player is within 32 blocks. They can happen at most once every 2 days.
+- **Average waits** assume there's a valid spot to spawn. Bright areas, unloaded chunks or one already nearby make it take longer.
+
 #### Disguised Shifter
 The Shifter's hiding form: it looks exactly like an ordinary mob.
 - **What you'll see:** a sheep, pig, cow, chicken, wolf, villager, zombie, skeleton, spider or creeper that **keeps turning to look at you**. Even the hostile ones never attack.
