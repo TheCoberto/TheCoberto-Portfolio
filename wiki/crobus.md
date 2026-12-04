@@ -929,7 +929,7 @@ Each creature rolls separately for **every player** in the Overworld. Only one o
 
 | Creature | Rolls every | Chance per roll | Average wait | Distance | Light |
 |---|---|---|---|---|---|
-| [Disguised Shifter](#disguised-shifter) | 2.5 minutes | 8% | ~30 minutes | 24-48 blocks | Any |
+| [Disguised Shifter](#disguised-shifter) | 2.5 minutes | 6% | ~40 minutes | 24-48 blocks | Any |
 | [The Shifter](#the-shifter) (on its own) | 5 minutes | 1.5% | ~5.5 hours | 30-48 blocks | Any |
 | [Shifter Presence](#shifter-presence) | 4 minutes | 2% | ~3.3 hours | 16-32 blocks | Dark (7 or less) |
 | [Herobrine](#herobrine) | 5 minutes | 5% | ~1.7 hours | 28-48 blocks | Any |
