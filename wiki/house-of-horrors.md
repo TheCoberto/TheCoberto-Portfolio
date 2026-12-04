@@ -132,7 +132,7 @@ Some of the server's own emojis: `:merrrr:`, `:weirdweird:`, `:deeznuts:`, `:thr
 
 ## Sister Communities
 
-- **[Kingdom of Crobus](wiki.html)**: the Minecraft server (Java & Bedrock), with its own Discord: [discord.gg/sKKPrWjpAs](https://discord.gg/sKKPrWjpAs).
+- **[Kingdom of Crobus](wiki.html?w=kingdom)**: the Minecraft server (Java & Bedrock), with its own Discord: [discord.gg/sKKPrWjpAs](https://discord.gg/sKKPrWjpAs).
 - **[Legacy Worlds](wiki.html?w=legacy)**: the classic modded Bedrock worlds.
 - **[My Mods](wiki.html?w=mods)**: TheCoberto's Minecraft add-ons.
 

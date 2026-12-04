@@ -8,7 +8,7 @@
 
 **Crobus SMP** is the whole server, from the first private Realm to today. It has two parts:
 
-- 👑 **[The Kingdom of Crobus](wiki.html)**: the main server, Java and Bedrock. Season 7 is happening there now.
+- 👑 **[The Kingdom of Crobus](wiki.html?w=kingdom)**: the main server, Java and Bedrock. Season 7 is happening there now.
 - 📜 **[The Legacy Worlds](wiki.html?w=legacy)**: the worlds of past seasons, kept on their own Bedrock server so you can still visit them.
 
 The server has been running one **season** at a time. A season is a world, or a big new era of one. Some seasons tell a story in **chapters**, like Broken Crown's two.
@@ -59,4 +59,4 @@ From the Broken Crown's ruins rose the **Kingdom of Crobus**, on a new dedicated
 ### Season 7: The Kingdom Thrives
 **Happening now.** The kingdom is thriving: factions, weekly events and the Faction War, minigames, a busy market and more.
 
-**Play it:** `crobus.minecraft.best`. See the [Kingdom wiki](wiki.html).
+**Play it:** `crobus.minecraft.best`. See the [Kingdom wiki](wiki.html?w=kingdom).

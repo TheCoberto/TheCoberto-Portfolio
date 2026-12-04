@@ -179,8 +179,20 @@
         }
         .wiki-switch a:hover { color: var(--yellow); }
         .wiki-switch a[aria-current="page"] { color: var(--gold); box-shadow: inset 0 0 0 2px var(--gold-lo); }
-        .wiki-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; padding: 6px; border: 3px solid #000; box-shadow: inset 0 0 0 2px var(--gold-lo); background: #0b0a08; }
-        .wiki-group-label { font-family: 'Press Start 2P', monospace; font-size: .5rem; color: var(--gold); padding: 0 6px; }
+        .wiki-switch[hidden], .wiki-home[hidden] { display: none; }
+        .wiki-sub { margin-top: -6px; }
+        .wiki-sub a { font-size: .5rem; }
+        /* Wiki home: a card per wiki */
+        .wiki-home { display: grid; gap: 14px; margin: 6px 0 20px; }
+        .home-card { background: #111; border: 3px solid #000; box-shadow: inset 0 0 0 2px #3a342a; padding: 16px 18px; }
+        .home-card.crobus { box-shadow: inset 0 0 0 2px var(--gold-lo); }
+        .home-card p { margin: .5rem 0 0; color: var(--gray); }
+        .home-title { font-family: 'Press Start 2P', monospace; font-size: .9rem; color: var(--gold); text-decoration: none; }
+        .home-title:hover { color: var(--yellow); }
+        .home-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; margin-top: 12px; }
+        .home-links a { display: block; padding: 10px 12px; background: #0b0a08; border: 3px solid #000; box-shadow: inset 0 0 0 2px #3a342a; color: var(--yellow); text-decoration: none; font-weight: bold; }
+        .home-links a:hover { box-shadow: inset 0 0 0 2px var(--gold-lo); }
+        .home-links small { display: block; color: var(--gray); font-weight: normal; margin-top: 4px; }
 
         @media (max-width: 600px) {
             .container { padding: 24px 16px; }
@@ -222,16 +234,20 @@
         </div>
     </header>
 
+    <!-- Wiki home (wiki.html) is the parent of three: Crobus SMP (Minecraft: Seasons, Kingdom,
+         Legacy Worlds), House of Horrors and My Mods. The second row only shows inside Crobus SMP. -->
     <nav class="wiki-switch" aria-label="Wikis">
-        <span class="wiki-group" role="group" aria-label="Crobus SMP">
-            <span class="wiki-group-label">CROBUS SMP</span>
-            <a href="wiki.html?w=seasons" data-wiki="seasons">🗓️ Seasons</a>
-            <a href="wiki.html" data-wiki="kingdom">👑 Kingdom</a>
-            <a href="wiki.html?w=legacy" data-wiki="legacy">📜 Legacy Worlds</a>
-        </span>
+        <a href="wiki.html" data-wiki="home">🏠 Wiki Home</a>
+        <a href="wiki.html?w=crobus" data-wiki="crobus" data-family="crobus">🏰 Crobus SMP</a>
         <a href="wiki.html?w=discord" data-wiki="discord">💬 House of Horrors</a>
         <a href="wiki.html?w=mods" data-wiki="mods">⛏️ My Mods</a>
     </nav>
+    <nav class="wiki-switch wiki-sub" id="crobusNav" aria-label="Crobus SMP" hidden>
+        <a href="wiki.html?w=crobus" data-wiki="crobus">🗓️ Seasons</a>
+        <a href="wiki.html?w=kingdom" data-wiki="kingdom">👑 Kingdom</a>
+        <a href="wiki.html?w=legacy" data-wiki="legacy">📜 Legacy Worlds</a>
+    </nav>
+    <div class="wiki-home" id="home" hidden></div>
 
     <div class="search">
         <input id="q" type="search" placeholder="🔎 Search the wiki (herobrine, homes, slots...)" autocomplete="off" aria-label="Search the wiki">
@@ -278,13 +294,25 @@
             pvp: ['broken-crown', 'outbreak-ground-zero'],
             factions: false
         },
-        // Hand-written (no publish script): wiki/seasons.md, the Crobus SMP's history (it covers the Kingdom and the Legacy Worlds).
-        seasons: {
+        // The wiki home: links to every wiki, no text file.
+        home: {
+            home: true,
+            title: "TheCoberto's Wikis",
+            description: "TheCoberto's wikis: the Crobus SMP Minecraft server, the House of Horrors Discord and the mods",
+            h1: 'THE WIKI',
+            sub: '📖 Pick a Wiki 📖',
+            motto: 'The Crobus SMP, the House of Horrors and the mods.',
+            foot: 'Made by <span>TheCoberto</span>.',
+            icons: {}, pvp: [], factions: false
+        },
+        // Crobus SMP's own page (hand-written, no publish script): wiki/seasons.md, the server's
+        // history. The Kingdom and Legacy Worlds wikis sit under it.
+        crobus: {
             file: 'wiki/seasons.md',
-            title: 'Crobus SMP Seasons',
-            description: "The history of the Crobus SMP, season by season: from the first Realm to the Kingdom of Crobus",
+            title: 'Crobus SMP Wiki',
+            description: "The Crobus SMP Minecraft server: the Kingdom of Crobus, the Legacy Worlds and every season so far",
             h1: 'CROBUS SMP',
-            sub: '🗓️ The Seasons 🗓️',
+            sub: '⛏️ The Minecraft Server: Seasons ⛏️',
             motto: 'From a private Realm to a kingdom. Every season, one world.',
             address: 'crobus.minecraft.best',
             placeholder: '🔎 Search the seasons (bloom, burrito, founding...)',
@@ -323,11 +351,45 @@
             factions: false
         }
     };
-    const wParam = new URLSearchParams(location.search).get('w');
-    const which = WIKIS[wParam] ? wParam : 'kingdom';
+    // wiki.html alone is the home page. Old Kingdom links (wiki.html#faction-hqs) still open the
+    // Kingdom, and ?w=seasons (the first name of the Crobus SMP page) still works.
+    const wParam = { seasons: 'crobus' }[new URLSearchParams(location.search).get('w')] || new URLSearchParams(location.search).get('w');
+    const which = WIKIS[wParam] ? wParam : (location.hash ? 'kingdom' : 'home');
     const W = WIKIS[which];
     const ICONS = W.icons, PVP = W.pvp;
-    document.querySelector(`.wiki-switch a[data-wiki="${which}"]`).setAttribute('aria-current', 'page');
+    const inCrobus = ['crobus', 'kingdom', 'legacy'].includes(which);
+    document.querySelectorAll(`.wiki-switch a[data-wiki="${which}"]`).forEach(a => a.setAttribute('aria-current', 'page'));
+    if (inCrobus) {
+        document.querySelector('.wiki-switch a[data-family="crobus"]').setAttribute('aria-current', 'page');
+        document.getElementById('crobusNav').hidden = false;
+    }
+    if (W.home) {
+        // The home page: a card per wiki instead of a text file.
+        document.querySelector('.search').remove();
+        document.getElementById('toc').remove();
+        document.getElementById('wiki').remove();
+        document.getElementById('ip').remove();
+        const home = document.getElementById('home');
+        home.hidden = false;
+        home.innerHTML = `
+            <section class="home-card crobus">
+                <a class="home-title" href="wiki.html?w=crobus">🏰 CROBUS SMP</a>
+                <p>The Minecraft server, Java &amp; Bedrock: <b>crobus.minecraft.best</b></p>
+                <div class="home-links">
+                    <a href="wiki.html?w=crobus">🗓️ Seasons<small>The server's story, Season 1 to now</small></a>
+                    <a href="wiki.html?w=kingdom">👑 Kingdom<small>The main server: guides, rules, commands</small></a>
+                    <a href="wiki.html?w=legacy">📜 Legacy Worlds<small>Past seasons' worlds, Bedrock only</small></a>
+                </div>
+            </section>
+            <section class="home-card">
+                <a class="home-title" href="wiki.html?w=discord">💬 HOUSE OF HORRORS</a>
+                <p>The Discord community: rules, channels and how to join.</p>
+            </section>
+            <section class="home-card">
+                <a class="home-title" href="wiki.html?w=mods">⛏️ MY MODS</a>
+                <p>Recipes, commands and how-tos for every add-on.</p>
+            </section>`;
+    }
     if (W.h1) {
         document.title = W.title;
         document.querySelector('meta[name="description"]').content = W.description;
@@ -336,14 +398,14 @@
         document.querySelector('.hero .motto').textContent = W.motto;
         document.querySelector('.banners').remove();
         if (W.address) document.querySelector('#ip b').nextSibling.textContent = ` ${W.address}${W.port ? ' port ' + W.port : ''} `;  // the text after ▶
-        else {
+        else if (!W.home) {
             // No server address to copy: the box becomes a plain link.
             const a = document.createElement('a');
             a.className = 'ip'; a.href = W.link; a.innerHTML = `<b>▶</b> ${W.linkText}`;
             if (/^https?:/.test(W.link)) { a.target = '_blank'; a.rel = 'noopener'; }
             document.getElementById('ip').replaceWith(a);
         }
-        document.getElementById('q').placeholder = W.placeholder;
+        if (W.placeholder) document.getElementById('q').placeholder = W.placeholder;
         document.getElementById('foot').innerHTML = W.foot;
     }
     const copyText = W.address || 'crobus.minecraft.best';
@@ -359,7 +421,7 @@
             .catch(() => {});
     });
 
-    fetch(W.file, { cache: 'no-cache' })
+    if (!W.home) fetch(W.file, { cache: 'no-cache' })
         .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
         .then(md => {
             const wiki = document.getElementById('wiki');
