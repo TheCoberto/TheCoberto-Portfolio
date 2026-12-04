@@ -18,7 +18,7 @@ The Legacy Worlds are the past seasons of the **Crobus SMP**, kept so you can st
 | World | What it is |
 | --- | --- |
 | [Broken Crown](#broken-crown) | A world of war, ruin and renewal: factions, classes, an economy and a whole cast of characters. Two chapters: *A World of War, Ruin & Renewal* and *The Bloom*. |
-| [Jean's Bean Burrito](#jeans-bean-burrito) | A friendly survival world: exploring, building, an economy and NPCs, with a Fight Week now and then. **Running now.** Open to explore as a visitor. |
+| [Jean's Bean Burrito](#jeans-bean-burrito) | A friendly survival world: exploring, building, an economy and NPCs, with a Fight Week now and then. **Running now.** Everyone can build. |
 | [The Blockiest SMP](#the-blockiest-smp) | Survival with Whispers of the Void. Not running right now. |
 
 ### Other Worlds
@@ -470,7 +470,7 @@ These were on when the old wiki was written. The **Broken Crown Update** (2026-1
 
 **A friendly survival world** about surviving, exploring, building and trading. It adds to the vanilla survival experience without replacing it, so new and experienced players alike feel at home. Created 2023-12-03. **[Season 3](wiki.html?w=seasons).**
 
-**Running now on the Legacy Worlds.** Everyone joins as a **visitor**: explore as much as you like, but there's no building or breaking, so nobody can grief it. Type `/kingdom` to go back to the Kingdom.
+**Running now on the Legacy Worlds.** Everyone joins as a **member**: build, mine and explore like a normal survival world. Follow the rules below: no griefing. Type `/kingdom` to go back to the Kingdom.
 
 ### Rules
 
