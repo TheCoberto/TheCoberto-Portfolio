@@ -567,10 +567,25 @@ Install the add-ons listed on this page first, or add-on blocks and mobs will be
 
 ### Add-ons
 
-- **Whispers of the Void** replaces From the Forest: the Shifter, Herobrine, Eyes in the Dark and two bosses.
-- Forsaken Odyssey, Better on Bedrock, Beverages, Skeleton Variants, Bounty System, the furniture packs (Feudal, Modern, Pet) and the structure packs (More Simple Structures, Red's More Structures) are all on.
-- Coberto's Utilities, Brewing Guide UI, and Bedrock-Bridge (chat linked with Discord).
-- **Sarcastic Messages**: sarcastic loading tips and menu splashes. It shows best installed yourself as a global pack ([download](https://github.com/TheCoberto/sarcastic-messages/releases/download/v1.0.0/Sarcastic-Messages-1.0.0.mcaddon)).
+| Add-on | Kind |
+| --- | --- |
+| Coberto's Utilities | Gameplay (`/kingdom`, Look Info) |
+| Better on Bedrock | Gameplay |
+| Forsaken Odyssey | All of Nico's add-ons: mobs, structures, mineshafts, lamps and lanterns, ruins |
+| Beverages | Gameplay |
+| Brewing Guide UI | Gameplay |
+| Bounty System | Gameplay |
+| Skeleton Variants | Mobs |
+| Whispers of the Void | Mobs and bosses: the Shifter, Herobrine, Eyes in the Dark. Replaces From the Forest |
+| Bedrock-Bridge | Chat linked with Discord |
+| More Simple Structures | Structures |
+| Red's More Structures | Structures |
+| Feudal Furniture | Furniture |
+| Modern Furniture | Furniture |
+| Pet Furniture | Furniture |
+| Zoom | Gameplay (zoom in) |
+| What's New | The What's New menu |
+| Sarcastic Messages | Sarcastic loading tips and menu splashes. Shows best installed yourself as a global pack ([download](https://github.com/TheCoberto/sarcastic-messages/releases/download/v1.0.0/Sarcastic-Messages-1.0.0.mcaddon)) |
 
 > Some old lamps show up as **unknown blocks** for now. We're working on bringing them back.
 
