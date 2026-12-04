@@ -230,6 +230,30 @@
         .theme-portfolio .home-card p { color: rgb(200,146,249); opacity: .6; font-size: .9rem; }
         .theme-portfolio .wiki-foot { font-family: 'Segoe UI', Arial, sans-serif; color: rgb(200,146,249); opacity: .7; }
         .theme-portfolio .wiki-foot span { color: #fff; }
+        /* My Mods (an article page) in the same purple look */
+        .theme-portfolio .ip { font-family: 'Segoe UI', Arial, sans-serif; font-size: 1rem; color: rgb(200,146,249); background: rgba(255,255,255,.02); border: 1px solid rgba(200,146,249,.3); border-radius: 10px; box-shadow: none; }
+        .theme-portfolio .ip b { color: rgb(200,146,249); }
+        .theme-portfolio .toc a, .theme-portfolio .subnav a {
+            font-family: 'Segoe UI', Arial, sans-serif; font-size: .9rem; color: rgb(200,146,249); text-shadow: none;
+            background: rgba(255,255,255,.02); border: 1px solid rgba(200,146,249,.25); border-radius: 10px; box-shadow: none;
+        }
+        .theme-portfolio .toc a:hover, .theme-portfolio .subnav a:hover { background: rgba(200,146,249,.08); color: #fff; box-shadow: 0 0 12px rgba(200,146,249,.35); }
+        .theme-portfolio .search input { font-family: 'Segoe UI', Arial, sans-serif; font-size: 1rem; color: #eee; background: rgba(255,255,255,.03); border: 1px solid rgba(200,146,249,.3); border-radius: 10px; box-shadow: none; }
+        .theme-portfolio .search input:focus { box-shadow: 0 0 12px rgba(200,146,249,.35); }
+        .theme-portfolio .wiki { font-family: 'Segoe UI', Arial, sans-serif; font-size: 1rem; }
+        .theme-portfolio .wiki section { background: rgba(255,255,255,.02); border: 1px solid rgba(200,146,249,.2); border-radius: 12px; box-shadow: none; }
+        .theme-portfolio .wiki h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 1.35rem; font-weight: 700; color: rgb(200,146,249); text-shadow: 0 0 10px rgba(200,146,249,.4); border-image: linear-gradient(90deg, rgba(200,146,249,.6), transparent) 1; border-bottom-width: 1px; }
+        .theme-portfolio .wiki h3 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 1.1rem; font-weight: 600; color: #e4c8ff; text-shadow: none; }
+        .theme-portfolio .wiki p, .theme-portfolio .wiki li, .theme-portfolio .wiki td { color: #ddd; }
+        .theme-portfolio .wiki li::marker { color: rgb(200,146,249); }
+        .theme-portfolio .wiki strong { color: #fff; }
+        .theme-portfolio .wiki a { color: rgb(200,146,249); }
+        .theme-portfolio .wiki code { font-family: Consolas, 'Cascadia Mono', monospace; font-size: .9em; color: #e4c8ff; background: rgba(200,146,249,.08); border: 1px solid rgba(200,146,249,.2); border-radius: 4px; }
+        .theme-portfolio .wiki .table-wrap { border: 1px solid rgba(200,146,249,.25); border-radius: 10px; box-shadow: none; }
+        .theme-portfolio .wiki th { background: rgba(200,146,249,.12); color: rgb(200,146,249); font-family: 'Segoe UI', Arial, sans-serif; font-size: .95rem; font-weight: 600; }
+        .theme-portfolio .wiki th, .theme-portfolio .wiki td { border-color: rgba(200,146,249,.15); }
+        .theme-portfolio .num { font-family: inherit; font-size: 1em; }
+        .theme-portfolio .to-top { font-family: 'Segoe UI', Arial, sans-serif; color: rgb(200,146,249); background: #14161b; border: 1px solid rgba(200,146,249,.3); border-radius: 10px; box-shadow: none; }
     </style>
 </head>
 
@@ -327,7 +351,7 @@
         },
         // The wiki home: links to every wiki, no text file.
         home: {
-            home: true,
+            home: true, portfolio: true,
             title: "Coberto Wiki",
             description: "TheCoberto's wikis: the Crobus SMP Minecraft server, the House of Horrors Discord and the mods",
             h1: 'COBERTO WIKI',
@@ -383,6 +407,7 @@
             factions: false
         },
         mods: {
+            portfolio: true,
             file: 'wiki/mods.md',
             title: 'Mods Wiki',
             description: "How to install and use TheCoberto's Minecraft Bedrock add-ons",
@@ -419,9 +444,10 @@
         document.querySelector('.wiki-switch a[data-family="crobus"]').setAttribute('aria-current', 'page');
         document.getElementById('crobusNav').hidden = which === 'crobus'; // the Crobus SMP page has big options instead
     }
+    // Home and My Mods use the portfolio's purple look; the Crobus SMP pages keep the crown.
+    if (W.portfolio) document.body.classList.add('theme-portfolio');
     if (W.home) {
         // The home page: a card per wiki instead of a text file.
-        document.body.classList.add('theme-portfolio');
         document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#c892f9');
         document.querySelector('.search').remove();
         document.getElementById('toc').remove();
