@@ -279,8 +279,6 @@ The Jobs shop offers the following rewards for points:
 #### Server Shop
 `/shop`: buy and sell at server prices. Some items have limited stock that restocks over time. Prices move with supply and demand: selling lots of an item lowers its sell price by up to 20% (Ores hold their price longest; Farming, Mobs, iron and gold drop faster), and prices slowly drift back over a few hours.
 
-Raw Copper, Raw Iron, Raw Gold and their blocks are in the **Ores** section.
-
 **Selling fast:** `/sell` opens the sell menu (drop items in, see the price, sell). `/sell hand` sells everything like what you're holding, and `/sell all` sells your whole inventory. (`/sellgui` and `/sellall` work too.)
 
 #### Magic Shop
@@ -1012,6 +1010,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/servers` | Travel to our other servers. Bedrock players can go to the **Legacy Worlds**, our classic modded Bedrock worlds (`/legacy`); Java can't join them |
 | `/newbie disable` | Ends your [Newbie Protection](#newbie-protection) early (can't be undone) |
 | `/msg <player> <message>` | Private message (`/r` replies) |
+| `/chattoggle` (or `/deafen`) | Hide other players' chat messages, or show them again. Private messages, announcements and events still show, and it stays on until you turn it back |
 | `/itemname <name>` | Rename the item in your hand without XP; use color and formatting codes such as `/itemname &b&lOcean Sword`, including `&k` for obfuscated text. `/itemname` clears its custom name |
 | `/sit`, `/lay`, `/crawl` | Sit, lie down or crawl anywhere |
 | `/reportmenu` | Pick an online player to report to staff (or `/report <player>`) |
