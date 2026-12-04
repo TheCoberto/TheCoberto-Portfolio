@@ -120,7 +120,7 @@ Click an NPC to talk to it. Some open a menu.
 | **XP Trader** | Opens the [XP Trader](#xp-trader): sell XP levels for money. |
 | **Farmer** | By the Happy Harvest stand. Opens a DeluxeMenus market for rotating crops and food; trades are open from sunrise to sunset. |
 | **Barkeep** and **Waiter** | Open the Beverage Stand menu. See [Drinks](#drinks). |
-| **Azure**, **Verdant**, **Crimson** | The faction leaders. Click one to see that faction and its members, or to join it. See [Factions](#factions). |
+| **Azure**, **Verdant**, **Crimson** | The faction leaders. Each greets you with their faction's motto. Click one to see that faction and its members, or to join it. See [Factions](#factions). |
 | **Royal Guards** | Guard The Oasis. One points the way to the Treehouse Clan. |
 | **Judy** | Hangs out by the parkour and heckles your jumps. |
 | **Merlin** | A wizard in a cave at The Oasis, with a cozy hideaway and a small bedroom and kitchen behind him. His one-time quest asks you to give him one red and one brown mushroom for his brews; in return, he shares 32 bottles o' enchanting and extended Fire Resistance and Night Vision potions. |
