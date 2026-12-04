@@ -7,6 +7,22 @@
 - **Back to the Kingdom:** type `/kingdom`.
 - **Java:** sorry, the Legacy Worlds are Bedrock only.
 
+## Seasons
+
+The server has been running since the Realm days, one **season** at a time. Every past season's world is kept, and most of them are Legacy Worlds you can still visit.
+
+| Season | World | Where | What it was |
+| --- | --- | --- | --- |
+| 1 | Blocky Playground | Private Realm | Vanilla survival for friends and family. It became The Blockiest SMP. |
+| 2 | [The Blockiest SMP](#the-blockiest-smp) | Public Realm | The same world, now modded and open to everyone. |
+| 3 | [Jean's Bean Burrito](#jeans-bean-burrito) | Public Realm | A friendly survival world with an economy, NPCs and Fight Week. Started 2023-12-03. |
+| 4 | [Broken Crown](#broken-crown) | Public Realm | Chapter 1, *A World of War, Ruin & Renewal*: factions, classes and a kingdom at war. Started 2025-02-10. |
+| 5 | [Broken Crown](#broken-crown) | Dedicated Bedrock server | Chapter 2, *The Bloom*: the move from a Realm to our own dedicated server, and the same world blooming again. |
+| 6 | The Kingdom | Dedicated Java + Bedrock server | The founding year: the kingdom rose from the Broken Crown's ruins, still being built and finding its feet. |
+| 7 | The Kingdom | Dedicated Java + Bedrock server | **Now.** The kingdom is thriving: factions, weekly events, minigames and a busy market. |
+
+Seasons 6 and 7 are the Kingdom: type `/kingdom` to go there.
+
 ## The Worlds
 
 ### Main Worlds
@@ -85,7 +101,7 @@ The community decides together what happens to the current world and what kind o
 
 ## Broken Crown
 
-**A World of War, Ruin & Renewal.** Created 2025-02-10.
+**Seasons 4 and 5.** Chapter 1, *A World of War, Ruin & Renewal* (Season 4, created 2025-02-10), and Chapter 2, *The Bloom* (Season 5), when the server moved from a Realm to its own dedicated server. See [Seasons](#seasons).
 
 > The once-great kingdom has fallen to ruin. The throne lies shattered, its last ruler long forgotten. Now the land is divided: warring factions rise from the ashes, each vying for power, dominance and survival.
 >
@@ -458,7 +474,7 @@ These were on when the old wiki was written. The **Broken Crown Update** (2026-1
 
 ## Jean's Bean Burrito
 
-**A friendly survival world** about surviving, exploring, building and trading. It adds to the vanilla survival experience without replacing it, so new and experienced players alike feel at home. Created 2023-12-03.
+**A friendly survival world** about surviving, exploring, building and trading. It adds to the vanilla survival experience without replacing it, so new and experienced players alike feel at home. Created 2023-12-03. **[Season 3](#seasons).**
 
 **Running now on the Legacy Worlds.** Everyone joins as a **visitor**: explore as much as you like, but there's no building or breaking, so nobody can grief it. Type `/kingdom` to go back to the Kingdom.
 
@@ -526,6 +542,8 @@ This is a **friendly** server. Respect your fellow players and keep the communit
 > Fake Blocks (from an old Marketplace version of the Essentials add-on) is retired, so blocks made with it are gone.
 
 ## The Blockiest SMP
+
+**[Seasons 1 and 2](#seasons).** It started as Blocky Playground, a private vanilla Realm for friends and family, then went modded and public as The Blockiest SMP.
 
 **Not running right now** (Jean's Bean Burrito is). When it's back, it's open to explore as a visitor.
 
