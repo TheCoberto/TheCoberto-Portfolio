@@ -98,7 +98,7 @@ The heart of the server, where everyone starts.
 - **Mystical Slots**: Slot Machines with Low Risk ($100) and High Roller ($10,000) bets. See [Mystical Slots](#mystical-slots).
 - **Blackjack Table**: beside Mystical Slots. Choose a $150 or $15,000 wager; see [Oasis Blackjack](#oasis-blackjack).
 - **Parkour**: the Puddle, Deep End and Fred courses pay money when you finish. See [Parkour](#parkour).
-- **Beverage Stand**: the bartender sells Mugs ($100), Milk, Honey and Strength, and the fountain pours any drink into an empty Mug. See [Drinks](#drinks).
+- **Beverage Stand**: the bartender sells Mugs ($25), Milk, Honey and Strength, and the fountain pours any drink into an empty Mug. See [Drinks](#drinks).
 - **Soda Machine**: Soda, Strong Soda and Extended Soda.
 - **Music Selector**: pay to queue a song for everyone nearby: any music disc, or one of 70 tracks from the game's own soundtrack (Sweden, Aria Math, Wet Hands and more). The soundtrack ones need the server resource pack, which the server offers when you join. Chat tells everyone nearby what was queued and what's playing, and where ("Now playing Sweden in The Oasis"). There's another one in the [VIP Lounge](#vip-lounge).
 - **XP Trader**: sell your XP levels for $10 each, up to 50 a day. See [XP Trader](#xp-trader).
@@ -730,6 +730,23 @@ Craft a **Mug** from 5 Bricks (makes 2), or buy one at the Beverage Stand in [Th
 
 #### Stronger and Longer
 Craft a drink with **Glowstone** for a stronger version or **Redstone** for a longer one.
+
+#### Buying Drinks
+Don't want to brew? The Oasis sells them. Drinks that cost $1,000 or more ask you to confirm first.
+
+| Drink | Price (normal / stronger / longer) | Where |
+|---|---|---|
+| Haste Potion | $500 / $600 / $900 | Beverage Fountain |
+| Soda | $150 / $200 / $250 | Beverage Fountain, Soda Machine |
+| Coffee | $100 / $150 / $175 | Beverage Fountain (bring a Mug) |
+| Hot Cocoa | $100 | Beverage Fountain (bring a Mug) |
+| Iced Tea | $75 / $100 / $150 | Beverage Fountain |
+| Apple Cider | $50 / $50 / $100 | Beverage Fountain |
+| Glow Berry Juice | $250 | Beverage Fountain |
+| Sweet Berry Smoothie | $50 | Beverage Fountain |
+| Brewmaster's Strength | $150 | Beverage Stand (Barkeep, Waiter) |
+| Milk / Honey / Water | $50 / $50 / $25 | Beverage Stand |
+| Mug | $25 | Beverage Stand |
 
 ## Combat
 
