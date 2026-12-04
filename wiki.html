@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="styles/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Pixelify+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Creepster&family=Special+Elite&family=VT323&family=Pixelify+Sans:wght@400;600&display=swap" rel="stylesheet">
     <style>
         /* Minecraft formatting colors (§ codes) and Broken Crown gold */
         :root {
@@ -254,6 +254,73 @@
         .theme-portfolio .wiki th, .theme-portfolio .wiki td { border-color: rgba(200,146,249,.15); }
         .theme-portfolio .num { font-family: inherit; font-size: 1em; }
         .theme-portfolio .to-top { font-family: 'Segoe UI', Arial, sans-serif; color: rgb(200,146,249); background: #14161b; border: 1px solid rgba(200,146,249,.3); border-radius: 10px; box-shadow: none; }
+        /* House of Horrors: a haunted house. Blood red, candlelight, fog. */
+        body.theme-horror {
+            background: radial-gradient(ellipse at 50% -10%, rgba(120,0,0,.35), transparent 60%), radial-gradient(ellipse at 50% 120%, rgba(40,60,40,.35), transparent 60%), #070506;
+            color: #d8cfc4; font-family: 'Special Elite', 'Courier New', monospace;
+        }
+        body.theme-horror::before {
+            content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+            background: radial-gradient(circle at 20% 80%, rgba(200,200,200,.05), transparent 40%), radial-gradient(circle at 80% 30%, rgba(200,200,200,.04), transparent 45%);
+            animation: horrorFog 18s ease-in-out infinite alternate;
+        }
+        @keyframes horrorFog { from { transform: translateX(-3%); } to { transform: translateX(3%); } }
+        .theme-horror .container { position: relative; z-index: 1; }
+        .theme-horror .top-nav a { font-family: 'Creepster', cursive; font-size: 1.1rem; letter-spacing: 1px; color: #b3001b; }
+        .theme-horror .hero {
+            background: linear-gradient(180deg, #1a0306, #0a0203); border: 2px solid #2a0005;
+            box-shadow: inset 0 0 40px rgba(179,0,27,.25), 0 0 30px rgba(179,0,27,.15);
+        }
+        .theme-horror .hero::before { content: '🦇'; color: initial; opacity: .35; font-size: 4rem; top: 26%; animation: horrorFlap 3s ease-in-out infinite; }
+        .theme-horror .hero::after { content: '🕯️'; color: initial; opacity: .45; font-size: 4rem; animation: horrorFlicker 2.2s infinite; }
+        @keyframes horrorFlap { 50% { transform: translateY(-80%) rotate(-8deg); } }
+        @keyframes horrorFlicker { 0%,100% { opacity: .45; } 40% { opacity: .25; } 45% { opacity: .55; } 70% { opacity: .35; } }
+        .theme-horror .crown { display: none; }
+        .theme-horror .hero h1 {
+            font-family: 'Creepster', cursive; font-size: clamp(2.4rem, 8vw, 4.2rem); letter-spacing: 4px; font-weight: normal;
+            color: #c4001f; text-shadow: 0 0 12px rgba(196,0,31,.6), 0 4px 0 #3a0008;
+        }
+        .theme-horror .hero .sub { font-family: 'Special Elite', monospace; font-size: 1.15rem; color: #9fbf9a; text-shadow: 0 0 8px rgba(120,200,120,.35); }
+        .theme-horror .hero .motto { font-family: 'Special Elite', monospace; color: #8a7f76; font-style: italic; }
+        .theme-horror .ip { font-family: 'Special Elite', monospace; font-size: 1.05rem; color: #e8dccf; background: #120304; border: 1px solid #5a0010; box-shadow: 0 0 14px rgba(179,0,27,.3); }
+        .theme-horror .ip b { color: #c4001f; }
+        .theme-horror .wiki-switch a, .theme-horror .toc a, .theme-horror .subnav a {
+            font-family: 'Special Elite', monospace; font-size: .9rem; color: #d8cfc4; text-shadow: none;
+            background: #120304; border: 1px solid #3a0008; box-shadow: none;
+        }
+        .theme-horror .wiki-switch a:hover, .theme-horror .toc a:hover, .theme-horror .subnav a:hover, .theme-horror .wiki-switch a[aria-current="page"] { color: #ff3347; border-color: #b3001b; box-shadow: 0 0 12px rgba(179,0,27,.45); background: #1c0406; }
+        .theme-horror .search input { font-family: 'Special Elite', monospace; font-size: 1rem; color: #e8dccf; background: #0e0304; border: 1px solid #3a0008; box-shadow: none; }
+        .theme-horror .search input:focus { box-shadow: 0 0 12px rgba(179,0,27,.45); }
+        .theme-horror .results { background: #0e0304; border-color: #3a0008; }
+        .theme-horror .results a { font-family: 'Special Elite', monospace; color: #d8cfc4; }
+        .theme-horror .results a:hover, .theme-horror .results a.active { background: #2a0005; color: #ff3347; }
+        .theme-horror .wiki { font-family: 'Special Elite', 'Courier New', monospace; font-size: 1.02rem; }
+        .theme-horror .wiki section { background: linear-gradient(180deg, rgba(30,4,7,.85), rgba(10,6,7,.92) 160px); border: 1px solid #2a0005; box-shadow: inset 0 0 30px rgba(0,0,0,.6); }
+        .theme-horror .wiki h2 {
+            font-family: 'Creepster', cursive; font-size: clamp(1.5rem, 4vw, 2rem); letter-spacing: 2px; font-weight: normal;
+            color: #c4001f; text-shadow: 0 0 10px rgba(196,0,31,.5), 0 3px 0 #3a0008; border-bottom-width: 2px;
+            border-image: linear-gradient(90deg, #8a0015, transparent) 1; position: relative;
+        }
+        /* blood drips under each heading */
+        .theme-horror .wiki h2::after {
+            content: ''; position: absolute; left: 18px; bottom: -14px; width: 70px; height: 14px; pointer-events: none;
+            background: radial-gradient(circle at 8px 0, #8a0015 6px, transparent 7px), radial-gradient(circle at 30px 0, #8a0015 4px, transparent 5px), radial-gradient(circle at 55px 0, #8a0015 7px, transparent 8px);
+        }
+        .theme-horror .wiki h3 { font-family: 'Special Elite', monospace; font-size: 1.25rem; color: #9fbf9a; text-shadow: 0 0 6px rgba(120,200,120,.3); }
+        .theme-horror .wiki p, .theme-horror .wiki li, .theme-horror .wiki td { color: #d8cfc4; }
+        .theme-horror .wiki li::marker { color: #c4001f; }
+        .theme-horror .wiki strong { color: #ff4d5e; }
+        .theme-horror .wiki a { color: #9fbf9a; }
+        .theme-horror .wiki a:hover { color: #ff3347; }
+        .theme-horror .wiki code { font-family: 'Special Elite', monospace; font-size: 1em; color: #9fbf9a; background: #0e0304; border: 1px solid #3a0008; }
+        .theme-horror .wiki .table-wrap { border: 1px solid #3a0008; box-shadow: none; }
+        .theme-horror .wiki th { background: #2a0005; color: #ff4d5e; font-family: 'Special Elite', monospace; font-size: 1rem; }
+        .theme-horror .wiki th, .theme-horror .wiki td { border-color: #2a0005; }
+        .theme-horror .num { font-family: inherit; font-size: 1em; }
+        .theme-horror .wiki-foot { font-family: 'Special Elite', monospace; color: #8a7f76; }
+        .theme-horror .wiki-foot span { color: #c4001f; }
+        .theme-horror .to-top { font-family: 'Special Elite', monospace; color: #c4001f; background: #120304; border: 1px solid #3a0008; box-shadow: none; }
+        @media (prefers-reduced-motion: reduce) { .theme-horror .hero::before, .theme-horror .hero::after, body.theme-horror::before { animation: none; } }
     </style>
 </head>
 
@@ -393,12 +460,13 @@
         },
         // Hand-written (no publish script): wiki/house-of-horrors.md and wiki/mods.md.
         discord: {
+            horror: true,
             file: 'wiki/house-of-horrors.md',
             title: 'House of Horrors Wiki',
             description: "A member's guide to The House of Horrors, TheCoberto's Discord community",
             h1: 'HOUSE OF HORRORS',
-            sub: '💬 The Discord Community 💬',
-            motto: 'Game, connect and collaborate.',
+            sub: '🦇 The Discord Community 🦇',
+            motto: 'Game, connect and collaborate... if you dare.',
             link: 'https://discord.gg/XttGMkj', linkText: 'Join: discord.gg/XttGMkj',
             placeholder: '🔎 Search the House of Horrors wiki (rules, channels, commits...)',
             foot: '<span>The House of Horrors</span>. Join at <a href="https://discord.gg/XttGMkj" target="_blank" rel="noopener">discord.gg/XttGMkj</a>',
@@ -446,6 +514,7 @@
     }
     // Home and My Mods use the portfolio's purple look; the Crobus SMP pages keep the crown.
     if (W.portfolio) document.body.classList.add('theme-portfolio');
+    if (W.horror) document.body.classList.add('theme-horror');
     if (W.home) {
         // The home page: a card per wiki instead of a text file.
         document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#c892f9');
