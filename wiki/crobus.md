@@ -284,7 +284,7 @@ The Jobs shop offers the following rewards for points:
 **Selling fast:** `/sell` opens the sell menu (drop items in, see the price, sell). `/sell hand` sells everything like what you're holding, and `/sell all` sells your whole inventory. (`/sellgui` and `/sellall` work too.)
 
 #### Magic Shop
-A rotating shop with rare items that changes completely **every hour**. If you see something you want, grab it before it's gone.
+A rotating shop with rare items that changes completely **every hour**. If you see something you want, grab it before it's gone. Some finds: a 3-minute **Haste Potion** ($75), **Golden Apples** ($120), an **Enchanted Golden Apple** ($20,000), enchanted books like **Mending** ($6,000), and for the big savers, **spawners** and Notch's Head.
 
 #### Auction House
 `/ah`: sell to other players at your own price. Hold an item and type `/ah sell <price>`. Unsold items come back to you when the listing expires.
