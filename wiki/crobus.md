@@ -486,11 +486,11 @@ Something happens every week. Type `/event` any time to see what's on, the stand
 |---|---|---|
 | ⚔️ **Faction War** | All week: announced **Saturday 8 PM**, battle **Monday 8 PM to Saturday 8 PM** (Eastern) | The factions battle for the week. See below. |
 | 🎁 **Crate Drop** | Every **Saturday 8 PM** | Fresh crates are hidden around the world, up to about 1,500 blocks from The Oasis. Last week's unopened crates disappear. |
-| 🏆 **Minigame Tournament** | **Wednesday 8 PM**, 1 hour | One minigame, picked each week. Most wins in the hour. |
+| 🏆 **Minigame Tournament** | **Wednesday 8 PM**, 1 hour | One minigame or race, picked each week. Most wins, or fastest time for a race. |
 | 🏁 **Race Night** | **Friday 8 PM**, 1 hour | Ice Boat Racing, Elytra Rings or the Parkour Race. Fastest time wins. |
 
 The Tournament and Race Night pay the top 3 **$3,000, $1,500 and $750**. A win decided by the last opponent forfeiting doesn't count toward the Minigame Tournament, though it can still pay the normal minigame prize.
-The Minigame Tournament can also pick **Mob Arena, Prop Hunt, Death Tag or Turf Wars**.
+The Minigame Tournament can also pick **Mob Arena, Prop Hunt, Death Tag or Turf Wars**, or any of the Race Night races. Each event avoids repeating its previous game; an already-announced event keeps its selection.
 
 In game, every big moment shows **on your screen with a sound**: an event coming up, the 15-minute reminder, the start, the winner, and new crates. The Faction War gets a **raid horn**, and a **10-second countdown** right before the battle begins.
 
