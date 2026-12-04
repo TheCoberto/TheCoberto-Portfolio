@@ -828,6 +828,40 @@ Each faction has small perks and one drawback. They follow your faction, so swit
 | 🟢 Verdant Syndicate | 20% chance bone meal isn't used up; crops near you sometimes grow faster; 15% chance of an extra harvest from fully grown crops; 3s Regeneration after eating (every 30s) | 5% less melee damage |
 | 🔴 Crimson Dominion | Fire Resistance in the Nether; 3s Speed after a kill (every 10s) | 1 less hunger point from each meal |
 
+#### Faction Lore
+
+When the Broken Crown shattered, no one claimed the throne. Three powers rose from its ruins instead, and each remembers the war differently.
+
+**🔵 The Azure Order**
+*"No crown, no tyrant, ever again."*
+
+The Order began with the old kingdom's coast wardens: lighthouse keepers, harbor guards and the scribes who kept its laws. When the war burned the inland cities, they held the shoreline and the high cliffs, and they watched the throne fall from a distance. They swore that no single ruler would ever hold that much power again.
+
+Their headquarters stands on the **ocean coast**, where the tide guards the gates. Azure members swim like they were born in the sea (**Dolphin's Grace**) and land soft after a fall from the cliffs (**less fall damage**). But they are people of stone and salt water, not of the Nether: **fire hurts them more**, and the Crimson Dominion knows it.
+
+The Order keeps the peace of the kingdom, and it isn't shy about enforcing it. To the Verdant they are slow and stubborn. To the Crimson, they are the jailers of the new kingdom.
+
+**🟢 The Verdant Syndicate**
+*"Every harvest is a victory."*
+
+The war left the fields as ash. The Syndicate was the first to plant in them: farmers, traders and builders who decided the kingdom would be rebuilt one crop and one bargain at a time. They settled where no army wanted to go, deep in the **dark forest**, and quietly grew rich feeding the other two factions.
+
+The land answers them. **Crops grow faster** around them, **bone meal goes further**, harvests come in **heavier**, and a good meal **heals** them. They never had to win a battle to survive, and it shows: Verdant members **hit a little softer** than anyone else.
+
+The Syndicate sells to everyone. The Azure Order calls them neutral, the Crimson Dominion calls them cowards, and both still buy their bread.
+
+**🔴 The Crimson Dominion**
+*"The crown belongs to whoever can take it."*
+
+The Dominion are the soldiers who never went home. When the war ended, they refused to lay down their swords and marched into the Nether instead, where only the strong come back. They returned hardened, and they settled in the red **badlands**, the only land that looked like what they had left behind.
+
+The Nether's fire **no longer burns them** there, and every kill sends them forward **faster** for the next. But the march made them hungry, and no meal fills them like it used to: **each meal gives them 1 less hunger point**.
+
+The Dominion doesn't want the old king back. It wants a new one, crowned in battle. Every **Faction War** is, to them, a step toward the throne.
+
+**The War That Never Ended**
+The three powers agreed on one thing: the kingdom must never be destroyed again. So they fight by rules. Each week the **Faction War** decides who leads, the **Control Points** are fought over but never broken, and every HQ is a sanctuary no blade can cross. The Broken Crown still lies somewhere in the kingdom, and none of them has found it... yet.
+
 #### Clans
 Player-made groups for friends and allies. Type `/clan` (or pick **Clans** in the compass menu) for the clan menu. Make your own, invite members, pick a tag, and track kills, deaths and KDR. Clans can ally or become rivals, and clan battles are organized by players.
 
