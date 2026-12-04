@@ -917,9 +917,8 @@ Something lives in the dark. None of these creatures are announced, and most of 
 
 | Creature | Dangerous? |
 |---|---|
-| [Disguised Shifter](#disguised-shifter) | Not until it reveals itself |
+| [Disguised Shifter](#disguised-shifter): a [Shifted Mob](#shifted-mobs) or [Shifted Player](#shifted-players) | Not until it reveals itself |
 | [The Shifter](#the-shifter) | **Yes** |
-| [Shifted Players](#shifted-players) | **Yes**, it's the Shifter |
 | [Shifter Presence](#shifter-presence) | Mostly scary |
 | [Herobrine](#herobrine) | No |
 | [Eyes in the Dark](#eyes-in-the-dark) | No |
@@ -938,26 +937,34 @@ Each creature rolls separately for **every player** in the Overworld. Only one o
 | [Staring Animals](#staring-animals) | 20 seconds | 3% | ~11 minutes | Animals within 24 blocks | Any |
 | [Bosses](#bosses) | Each creeper or skeleton spawn | 0.05% (1 in 2,000) | - | Where the mob spawns | - |
 
-- **Disguised Shifters:** 3 in 5 are [Shifted Players](#shifted-players), and the rest are ordinary-looking mobs.
+- **Disguised Shifters:** 3 in 5 are [Shifted Players](#shifted-players), and the rest are [Shifted Mobs](#shifted-mobs).
 - **Staring Animals** only roll if you haven't slept in over a day and no other player is within 32 blocks. They can happen at most once every 2 days.
 - **Average waits** assume there's a valid spot to spawn. Bright areas, unloaded chunks or one already nearby make it take longer.
 
 #### Disguised Shifter
-The Shifter's hiding form: it looks exactly like an ordinary mob.
-- **What you'll see:** a sheep, pig, cow, chicken, wolf, villager, zombie, skeleton, spider or creeper that **keeps turning to look at you**. Even the hostile ones never attack.
-- **Danger: not yet.** It can't hurt you while disguised, but it turns into [the Shifter](#the-shifter) if you stay within 3 blocks of it for about 2 seconds, or hit it.
-- **What to do:** a mob that stares and never attacks is the giveaway. Back away and leave it alone: a disguise that nobody bothers disappears after about 3 minutes.
+The Shifter's hiding form. It comes in two kinds:
 
-#### The Shifter
-- **What you'll see:** a tall dark figure that appears where a [Disguised Shifter](#disguised-shifter) or [Shifted Player](#shifted-players) stood. It may stalk you from a distance, chase you down, or sniff you out. Sometimes it shows up on its own, far away, standing still and watching you: walk toward it and it's gone... usually.
-- **Danger: yes.** 250 hearts, its hits weaken you, and it blinds everyone nearby when it vanishes.
-- **What to do:** run, or fight it with a group and good gear. Sneaking can help.
+| Disguise | Looks like | How often |
+|---|---|---|
+| [Shifted Mob](#shifted-mobs) | An ordinary mob that stares at you | 2 in 5 |
+| [Shifted Player](#shifted-players) | A player in armor that walks up to you | 3 in 5 |
+
+Either way, it can't hurt you while disguised, but it turns into [the Shifter](#the-shifter) if you stay within 3 blocks of it for about 2 seconds, or hit it.
+
+#### Shifted Mobs
+- **What you'll see:** a sheep, pig, cow, chicken, wolf, villager, zombie, skeleton, spider or creeper that **keeps turning to look at you**. Even the hostile ones never attack.
+- **Danger: not yet.** It reveals itself as [the Shifter](#the-shifter) if you get close or hit it.
+- **What to do:** a mob that stares and never attacks is the giveaway. Back away and leave it alone: one that nobody bothers disappears after about 3 minutes.
 
 #### Shifted Players
 - **What you'll see:** a "player" in armor using a real player's name and skin (or one that's almost right), who walks up and stares.
-- **How often:** most Shifter disguises look like players rather than mobs.
-- **Danger: yes.** It's [the Shifter](#the-shifter).
-- **What to do:** check the name. Don't stand next to them.
+- **Danger: not yet.** It reveals itself as [the Shifter](#the-shifter) if you let it get close or hit it.
+- **What to do:** check the name. Don't let them stand next to you.
+
+#### The Shifter
+- **What you'll see:** a tall dark figure that appears where a [Shifted Mob](#shifted-mobs) or [Shifted Player](#shifted-players) stood. It may stalk you from a distance, chase you down, or sniff you out. Sometimes it shows up on its own, far away, standing still and watching you: walk toward it and it's gone... usually.
+- **Danger: yes.** 250 hearts, its hits weaken you, and it blinds everyone nearby when it vanishes.
+- **What to do:** run, or fight it with a group and good gear. Sneaking can help.
 
 #### Shifter Presence
 - **What you'll see:** nothing, at first. Whistles, knocks, footsteps and occasionally one torch going out, for 30-60 seconds in the dark.
