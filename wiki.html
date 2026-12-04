@@ -201,6 +201,35 @@
             .wiki section { padding: 2px 14px 12px; }
             .hero::before, .hero::after { font-size: 4rem; }
         }
+        /* Wiki home: the portfolio's CobertOS look (styles/main.css), not the Kingdom's crown */
+        body.theme-portfolio { background: none; color: rgb(200,146,249); font-family: 'Segoe UI', Arial, sans-serif; }
+        .theme-portfolio .top-nav a { font-family: 'Segoe UI', Arial, sans-serif; font-size: .95rem; color: rgb(200,146,249); }
+        .theme-portfolio .hero {
+            background: rgba(255,255,255,.02); border: 1px solid rgba(200,146,249,.2); border-radius: 12px; box-shadow: none; padding: 28px 20px;
+        }
+        .theme-portfolio .hero::before, .theme-portfolio .hero::after, .theme-portfolio .crown { display: none; }
+        .theme-portfolio .hero h1 {
+            font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: clamp(1.8rem, 5vw, 2.4rem); letter-spacing: 2px;
+            color: rgb(200,146,249); text-shadow: 0 0 12px rgba(200,146,249,.5); margin: 0 0 10px;
+        }
+        .theme-portfolio .hero .sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 1.05rem; color: rgb(200,146,249); text-shadow: none; opacity: .85; }
+        .theme-portfolio .hero .motto { font-family: 'Segoe UI', Arial, sans-serif; font-size: .95rem; color: rgb(200,146,249); opacity: .6; margin-bottom: 0; }
+        .theme-portfolio .wiki-switch a {
+            font-family: 'Segoe UI', Arial, sans-serif; font-size: .9rem; color: rgb(200,146,249); background: rgba(255,255,255,.02);
+            border: 1px solid rgba(200,146,249,.25); border-radius: 10px; box-shadow: none; padding: 8px 14px;
+        }
+        .theme-portfolio .wiki-switch a:hover, .theme-portfolio .wiki-switch a[aria-current="page"] { background: rgba(200,146,249,.08); box-shadow: 0 0 12px rgba(200,146,249,.35); color: #fff; }
+        .theme-portfolio .wiki-home { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+        .theme-portfolio .home-card, .theme-portfolio .home-card.crobus {
+            background: rgba(255,255,255,.02); border: 1px solid rgba(200,146,249,.25); border-radius: 12px; box-shadow: none;
+            transition: .25s ease; cursor: pointer;
+        }
+        .theme-portfolio .home-card:hover { transform: translateY(-3px); background: rgba(200,146,249,.08); box-shadow: 0 0 16px rgba(200,146,249,.4); }
+        .theme-portfolio .home-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 1.15rem; font-weight: 600; color: rgb(200,146,249); }
+        .theme-portfolio .home-title:hover { color: #fff; }
+        .theme-portfolio .home-card p { color: rgb(200,146,249); opacity: .6; font-size: .9rem; }
+        .theme-portfolio .wiki-foot { font-family: 'Segoe UI', Arial, sans-serif; color: rgb(200,146,249); opacity: .7; }
+        .theme-portfolio .wiki-foot span { color: #fff; }
     </style>
 </head>
 
@@ -383,7 +412,8 @@
             opts.className = 'home-links crobus-options';
             opts.innerHTML = `<a href="wiki.html?w=kingdom">👑 Kingdom of Crobus<small>The main server, Java &amp; Bedrock: guides, rules, commands</small></a>
                 <a href="wiki.html?w=legacy">📜 Legacy Worlds<small>Past seasons' worlds, Bedrock only</small></a>
-                <a href="wiki.html?w=seasons">🗓️ Seasons<small>The server's story, Season 1 to now</small></a>`;
+                <a href="wiki.html?w=seasons">🗓️ Seasons<small>The server's story, Season 1 to now</small></a>
+                <a href="https://discord.gg/sKKPrWjpAs" target="_blank" rel="noopener">💬 Crobus SMP Discord<small>The server's own Discord: news, events, chat</small></a>`;
             document.getElementById('crobusNav').after(opts);
         }
         document.querySelector('.wiki-switch a[data-family="crobus"]').setAttribute('aria-current', 'page');
@@ -391,6 +421,8 @@
     }
     if (W.home) {
         // The home page: a card per wiki instead of a text file.
+        document.body.classList.add('theme-portfolio');
+        document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#c892f9');
         document.querySelector('.search').remove();
         document.getElementById('toc').remove();
         document.getElementById('wiki').remove();
@@ -410,6 +442,8 @@
                 <a class="home-title" href="wiki.html?w=mods">⛏️ MY MODS</a>
                 <p>Recipes, commands and how-tos for every add-on.</p>
             </section>`;
+        // The whole card is the button, not just its title.
+        home.querySelectorAll('.home-card').forEach(c => c.addEventListener('click', ev => { if (!ev.target.closest('a')) location.href = c.querySelector('.home-title').href; }));
     }
     if (W.h1) {
         document.title = W.title;
@@ -417,7 +451,7 @@
         document.querySelector('.hero h1').textContent = W.h1;
         document.querySelector('.hero .sub').textContent = W.sub;
         document.querySelector('.hero .motto').textContent = W.motto;
-        document.querySelector('.banners').remove();
+        if (!W.factions) document.querySelector('.banners').remove(); // the Crobus SMP pages keep the faction banners
         if (W.address) document.querySelector('#ip b').nextSibling.textContent = ` ${W.address}${W.port ? ' port ' + W.port : ''} `;  // the text after ▶
         else if (!W.home) {
             // No server address to copy: the box becomes a plain link.
