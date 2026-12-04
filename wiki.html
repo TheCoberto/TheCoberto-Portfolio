@@ -181,6 +181,8 @@
         .wiki-switch a[aria-current="page"] { color: var(--gold); box-shadow: inset 0 0 0 2px var(--gold-lo); }
         .wiki-switch[hidden], .wiki-home[hidden] { display: none; }
         .wiki-sub { margin-top: -6px; }
+        .crobus-options { margin: 0 0 18px; }
+        .crobus-options a { font-size: 1.1rem; text-align: center; }
         .wiki-sub a { font-size: .5rem; }
         /* Wiki home: a card per wiki */
         .wiki-home { display: grid; gap: 14px; margin: 6px 0 20px; }
@@ -243,7 +245,6 @@
         <a href="wiki.html?w=mods" data-wiki="mods">⛏️ My Mods</a>
     </nav>
     <nav class="wiki-switch wiki-sub" id="crobusNav" aria-label="Crobus SMP" hidden>
-        <a href="wiki.html?w=crobus" data-wiki="crobus">🗓️ Seasons</a>
         <a href="wiki.html?w=kingdom" data-wiki="kingdom">👑 Kingdom</a>
         <a href="wiki.html?w=legacy" data-wiki="legacy">📜 Legacy Worlds</a>
     </nav>
@@ -297,9 +298,9 @@
         // The wiki home: links to every wiki, no text file.
         home: {
             home: true,
-            title: "TheCoberto's Wikis",
+            title: "Coberto Wiki",
             description: "TheCoberto's wikis: the Crobus SMP Minecraft server, the House of Horrors Discord and the mods",
-            h1: 'THE WIKI',
+            h1: 'COBERTO WIKI',
             sub: '📖 Pick a Wiki 📖',
             motto: 'The Crobus SMP, the House of Horrors and the mods.',
             foot: 'Made by <span>TheCoberto</span>.',
@@ -312,7 +313,7 @@
             title: 'Crobus SMP Wiki',
             description: "The Crobus SMP Minecraft server: the Kingdom of Crobus, the Legacy Worlds and every season so far",
             h1: 'CROBUS SMP',
-            sub: '⛏️ The Minecraft Server: Seasons ⛏️',
+            sub: '⛏️ The Minecraft Server ⛏️',
             motto: 'From a private Realm to a kingdom. Every season, one world.',
             address: 'crobus.minecraft.best',
             placeholder: '🔎 Search the seasons (bloom, burrito, founding...)',
@@ -360,8 +361,16 @@
     const inCrobus = ['crobus', 'kingdom', 'legacy'].includes(which);
     document.querySelectorAll(`.wiki-switch a[data-wiki="${which}"]`).forEach(a => a.setAttribute('aria-current', 'page'));
     if (inCrobus) {
+        if (which === 'crobus') {
+            // The Crobus SMP page: its two servers as big options above the seasons.
+            const opts = document.createElement('div');
+            opts.className = 'home-links crobus-options';
+            opts.innerHTML = `<a href="wiki.html?w=kingdom">👑 Kingdom of Crobus<small>The main server, Java &amp; Bedrock: guides, rules, commands</small></a>
+                <a href="wiki.html?w=legacy">📜 Legacy Worlds<small>Past seasons' worlds, Bedrock only</small></a>`;
+            document.getElementById('crobusNav').after(opts);
+        }
         document.querySelector('.wiki-switch a[data-family="crobus"]').setAttribute('aria-current', 'page');
-        document.getElementById('crobusNav').hidden = false;
+        document.getElementById('crobusNav').hidden = which === 'crobus'; // the Crobus SMP page has big options instead
     }
     if (W.home) {
         // The home page: a card per wiki instead of a text file.
@@ -374,12 +383,7 @@
         home.innerHTML = `
             <section class="home-card crobus">
                 <a class="home-title" href="wiki.html?w=crobus">🏰 CROBUS SMP</a>
-                <p>The Minecraft server, Java &amp; Bedrock: <b>crobus.minecraft.best</b></p>
-                <div class="home-links">
-                    <a href="wiki.html?w=crobus">🗓️ Seasons<small>The server's story, Season 1 to now</small></a>
-                    <a href="wiki.html?w=kingdom">👑 Kingdom<small>The main server: guides, rules, commands</small></a>
-                    <a href="wiki.html?w=legacy">📜 Legacy Worlds<small>Past seasons' worlds, Bedrock only</small></a>
-                </div>
+                <p>The Minecraft server, Java &amp; Bedrock: the Kingdom of Crobus, the Legacy Worlds and every season so far.</p>
             </section>
             <section class="home-card">
                 <a class="home-title" href="wiki.html?w=discord">💬 HOUSE OF HORRORS</a>
