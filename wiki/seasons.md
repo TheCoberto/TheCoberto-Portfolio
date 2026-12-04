@@ -4,14 +4,7 @@
   A season is a world (or a new era of one); chapters are the story inside a season.
 -->
 
-## Crobus SMP
-
-**Crobus SMP** is the whole server, from the first private Realm to today. It has two parts:
-
-- 👑 **[The Kingdom of Crobus](wiki.html?w=kingdom)**: the main server, Java and Bedrock. Season 7 is happening there now.
-- 📜 **[The Legacy Worlds](wiki.html?w=legacy)**: the worlds of past seasons, kept on their own Bedrock server so you can still visit them.
-
-The server has been running one **season** at a time. A season is a world, or a big new era of one. Some seasons tell a story in **chapters**, like Broken Crown's two.
+The **Crobus SMP** has been running one **season** at a time since its first private Realm. A season is a world, or a big new era of one. Some seasons tell a story in **chapters**, like Broken Crown's two. Past seasons' worlds are kept as [Legacy Worlds](wiki.html?w=legacy); Season 7 is the [Kingdom](wiki.html?w=kingdom).
 
 ## The Seasons
 

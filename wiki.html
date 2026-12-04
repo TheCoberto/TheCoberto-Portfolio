@@ -247,6 +247,7 @@
     <nav class="wiki-switch wiki-sub" id="crobusNav" aria-label="Crobus SMP" hidden>
         <a href="wiki.html?w=kingdom" data-wiki="kingdom">👑 Kingdom</a>
         <a href="wiki.html?w=legacy" data-wiki="legacy">📜 Legacy Worlds</a>
+        <a href="wiki.html?w=seasons" data-wiki="seasons">🗓️ Seasons</a>
     </nav>
     <div class="wiki-home" id="home" hidden></div>
 
@@ -309,16 +310,31 @@
         // Crobus SMP's own page (hand-written, no publish script): wiki/seasons.md, the server's
         // history. The Kingdom and Legacy Worlds wikis sit under it.
         crobus: {
-            file: 'wiki/seasons.md',
+            file: 'wiki/crobus-smp.md',
             title: 'Crobus SMP Wiki',
             description: "The Crobus SMP Minecraft server: the Kingdom of Crobus, the Legacy Worlds and every season so far",
             h1: 'CROBUS SMP',
             sub: '⛏️ The Minecraft Server ⛏️',
             motto: 'From a private Realm to a kingdom. Every season, one world.',
             address: 'crobus.minecraft.best',
-            placeholder: '🔎 Search the seasons (bloom, burrito, founding...)',
+            placeholder: '🔎 Search the Crobus SMP page',
             foot: 'The <span>Crobus SMP</span>. The Kingdom of Crobus and the Legacy Worlds.',
-            icons: { 'crobus-smp': '🏰', 'the-seasons': '🗓', 'seasons-1': '🧱', 'season-3': '🌯', 'seasons-4': '👑', 'seasons-6': '⚔' },
+            icons: { 'crobus-smp': '🏰' },
+            pvp: [],
+            factions: true
+        },
+        // Hand-written (no publish script): wiki/seasons.md, the Crobus SMP's history, one season at a time.
+        seasons: {
+            file: 'wiki/seasons.md',
+            title: 'Crobus SMP Seasons',
+            description: "The history of the Crobus SMP, season by season: from the first Realm to the Kingdom of Crobus",
+            h1: 'SEASONS',
+            sub: '🗓️ The Crobus SMP Story 🗓️',
+            motto: 'From a private Realm to a kingdom. Every season, one world.',
+            address: 'crobus.minecraft.best',
+            placeholder: '🔎 Search the seasons (bloom, burrito, founding...)',
+            foot: 'The <span>Crobus SMP</span>, season by season.',
+            icons: { 'the-seasons': '🗓', 'seasons-1': '🧱', 'season-3': '🌯', 'seasons-4': '👑', 'seasons-6': '⚔' },
             pvp: [],
             factions: true
         },
@@ -353,12 +369,12 @@
         }
     };
     // wiki.html alone is the home page. Old Kingdom links (wiki.html#faction-hqs) still open the
-    // Kingdom, and ?w=seasons (the first name of the Crobus SMP page) still works.
-    const wParam = { seasons: 'crobus' }[new URLSearchParams(location.search).get('w')] || new URLSearchParams(location.search).get('w');
+    // Kingdom.
+    const wParam = new URLSearchParams(location.search).get('w');
     const which = WIKIS[wParam] ? wParam : (location.hash ? 'kingdom' : 'home');
     const W = WIKIS[which];
     const ICONS = W.icons, PVP = W.pvp;
-    const inCrobus = ['crobus', 'kingdom', 'legacy'].includes(which);
+    const inCrobus = ['crobus', 'kingdom', 'legacy', 'seasons'].includes(which);
     document.querySelectorAll(`.wiki-switch a[data-wiki="${which}"]`).forEach(a => a.setAttribute('aria-current', 'page'));
     if (inCrobus) {
         if (which === 'crobus') {
@@ -366,7 +382,8 @@
             const opts = document.createElement('div');
             opts.className = 'home-links crobus-options';
             opts.innerHTML = `<a href="wiki.html?w=kingdom">👑 Kingdom of Crobus<small>The main server, Java &amp; Bedrock: guides, rules, commands</small></a>
-                <a href="wiki.html?w=legacy">📜 Legacy Worlds<small>Past seasons' worlds, Bedrock only</small></a>`;
+                <a href="wiki.html?w=legacy">📜 Legacy Worlds<small>Past seasons' worlds, Bedrock only</small></a>
+                <a href="wiki.html?w=seasons">🗓️ Seasons<small>The server's story, Season 1 to now</small></a>`;
             document.getElementById('crobusNav').after(opts);
         }
         document.querySelector('.wiki-switch a[data-family="crobus"]').setAttribute('aria-current', 'page');
