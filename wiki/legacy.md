@@ -9,7 +9,7 @@
 
 ## Seasons
 
-The Legacy Worlds are the past seasons of the **Crobus SMP**, kept so you can still visit them. The full history, Season 1 to Season 7, is on the [Seasons wiki](wiki.html?w=seasons).
+The Legacy Worlds are the past seasons of the **Crobus SMP**, kept so you can still visit them. Most of them can also be **downloaded** to play on your own: look for **Download** on each world's page. The full history, Season 1 to Season 7, is on the [Seasons wiki](wiki.html?w=seasons).
 
 ## The Worlds
 
@@ -439,6 +439,12 @@ Ranks show before your name. Everyone starts as a **Member**; staff are **Admins
 
 Special crates from events: the **Pig Pilot Crate**, **Winter Loot Crate 2024**, **Wicked Crate** and **Pixel Perfect Crate**.
 
+### Download
+
+**[⬇ Download Broken Crown: The Bloom Era (.mcworld, 945 MB)](https://github.com/TheCoberto/crobus-world-downloads/releases/download/worlds-2026-12-04/Broken-Crown-The-Bloom-Era.mcworld)**. Open the file and Minecraft (Bedrock) imports the world.
+
+Install the add-ons listed on this page first, or add-on blocks and mobs will be missing. Other creators' add-ons aren't in the download: get them from their own pages.
+
 ### Add-ons
 
 These were on when the old wiki was written. The **Broken Crown Update** (2026-11-24) changed some of them: Emerald Essentials replaced the old Essentials, and Whispers of the Void replaced From the Forest.
@@ -506,6 +512,12 @@ This is a **friendly** server. Respect your fellow players and keep the communit
 
 *Friendly survival multiplayer. Survive, thrive, build and explore!*
 
+### Download
+
+**[⬇ Download Jean's Bean Burrito (.mcworld, 1 GB)](https://github.com/TheCoberto/crobus-world-downloads/releases/download/worlds-2026-12-04/Jeans-Bean-Burrito.mcworld)**. Open the file and Minecraft (Bedrock) imports the world.
+
+Install the add-ons listed on this page first, or add-on blocks and mobs will be missing. Other creators' add-ons aren't in the download: get them from their own pages.
+
 ### Add-ons
 
 | Add-on | Kind |
@@ -547,6 +559,12 @@ Look at any block or mob and its name shows above your hotbar, with the add-on i
 
 The **What's New** menu shows what changed when you join. `/thecoberto:whatsnew` opens it any time.
 
+### Download
+
+**[⬇ Download The Blockiest SMP (.mcworld, 1.5 GB)](https://github.com/TheCoberto/crobus-world-downloads/releases/download/worlds-2026-12-04/The-Blockiest-SMP.mcworld)**. Open the file and Minecraft (Bedrock) imports the world.
+
+Install the add-ons listed on this page first, or add-on blocks and mobs will be missing. Other creators' add-ons aren't in the download: get them from their own pages.
+
 ### Add-ons
 
 - **Whispers of the Void** replaces From the Forest: the Shifter, Herobrine, Eyes in the Dark and two bosses.
@@ -577,6 +595,12 @@ Type `/kingdom`.
 
 Lock and load!
 
+### Download
+
+**[⬇ Download Outbreak: Ground Zero (.mcworld, 113 MB)](https://github.com/TheCoberto/crobus-world-downloads/releases/download/worlds-2026-12-04/Outbreak-Ground-Zero.mcworld)**. Open the file and Minecraft (Bedrock) imports the world.
+
+Install the add-ons listed on this page first, or add-on blocks and mobs will be missing. Other creators' add-ons aren't in the download: get them from their own pages.
+
 ### Add-ons
 
 | Add-on | What it adds |
@@ -598,6 +622,12 @@ Lock and load!
 ## Vanilla SMP
 
 **Looking for something simpler?** A pure survival world: no add-ons, no extras, just Minecraft. Perfect for nostalgia and achievement hunting.
+
+### Download
+
+**[⬇ Download Vanilla SMP (.mcworld, 58 MB)](https://github.com/TheCoberto/crobus-world-downloads/releases/download/worlds-2026-12-04/Vanilla-SMP.mcworld)**. Open the file and Minecraft (Bedrock) imports the world.
+
+No add-ons needed: it opens as it is.
 
 ## Jean's Jungle Jumble
 
