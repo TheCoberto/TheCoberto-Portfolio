@@ -964,6 +964,7 @@ Either way, it can't hurt you while disguised, but it turns into [the Shifter](#
 #### The Shifter
 - **What you'll see:** a tall dark figure that appears where a [Shifted Mob](#shifted-mobs) or [Shifted Player](#shifted-players) stood. It may stalk you from a distance, chase you down, or sniff you out. Sometimes it shows up on its own, far away, standing still and watching you: walk toward it and it's gone... usually.
 - **Danger: yes.** 250 hearts, its hits weaken you, and it blinds everyone nearby when it vanishes.
+- **Reward:** kill it and it drops **75 XP**, **2-4 ender pearls**, an **echo shard** and the **Shifter's Eye**, a glowing ender eye trophy you can't get any other way.
 - **What to do:** run, or fight it with a group and good gear. Sneaking can help.
 
 #### Shifter Presence
