@@ -179,6 +179,8 @@
         }
         .wiki-switch a:hover { color: var(--yellow); }
         .wiki-switch a[aria-current="page"] { color: var(--gold); box-shadow: inset 0 0 0 2px var(--gold-lo); }
+        .wiki-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; padding: 6px; border: 3px solid #000; box-shadow: inset 0 0 0 2px var(--gold-lo); background: #0b0a08; }
+        .wiki-group-label { font-family: 'Press Start 2P', monospace; font-size: .5rem; color: var(--gold); padding: 0 6px; }
 
         @media (max-width: 600px) {
             .container { padding: 24px 16px; }
@@ -221,8 +223,12 @@
     </header>
 
     <nav class="wiki-switch" aria-label="Wikis">
-        <a href="wiki.html" data-wiki="kingdom">👑 Kingdom</a>
-        <a href="wiki.html?w=legacy" data-wiki="legacy">📜 Legacy Worlds</a>
+        <span class="wiki-group" role="group" aria-label="Crobus SMP">
+            <span class="wiki-group-label">CROBUS SMP</span>
+            <a href="wiki.html?w=seasons" data-wiki="seasons">🗓️ Seasons</a>
+            <a href="wiki.html" data-wiki="kingdom">👑 Kingdom</a>
+            <a href="wiki.html?w=legacy" data-wiki="legacy">📜 Legacy Worlds</a>
+        </span>
         <a href="wiki.html?w=discord" data-wiki="discord">💬 House of Horrors</a>
         <a href="wiki.html?w=mods" data-wiki="mods">⛏️ My Mods</a>
     </nav>
@@ -239,7 +245,7 @@
 
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 <script>
-    // Four wikis share this page. The Kingdom's text is wiki/crobus.md (paper-server's
+    // Five wikis share this page (Seasons, Kingdom and Legacy Worlds are the Crobus SMP). The Kingdom's text is wiki/crobus.md (paper-server's
     // publish-wiki.ps1); wiki.html?w=legacy shows wiki/legacy.md (bds-server's publish-wiki.ps1).
     // Each ## heading becomes its own panel; combat sections get the red PvP look.
     const WIKIS = {
@@ -271,6 +277,21 @@
             },
             pvp: ['broken-crown', 'outbreak-ground-zero'],
             factions: false
+        },
+        // Hand-written (no publish script): wiki/seasons.md, the Crobus SMP's history (it covers the Kingdom and the Legacy Worlds).
+        seasons: {
+            file: 'wiki/seasons.md',
+            title: 'Crobus SMP Seasons',
+            description: "The history of the Crobus SMP, season by season: from the first Realm to the Kingdom of Crobus",
+            h1: 'CROBUS SMP',
+            sub: '🗓️ The Seasons 🗓️',
+            motto: 'From a private Realm to a kingdom. Every season, one world.',
+            address: 'crobus.minecraft.best',
+            placeholder: '🔎 Search the seasons (bloom, burrito, founding...)',
+            foot: 'The <span>Crobus SMP</span>. The Kingdom of Crobus and the Legacy Worlds.',
+            icons: { 'crobus-smp': '🏰', 'the-seasons': '🗓', 'seasons-1': '🧱', 'season-3': '🌯', 'seasons-4': '👑', 'seasons-6': '⚔' },
+            pvp: [],
+            factions: true
         },
         // Hand-written (no publish script): wiki/house-of-horrors.md and wiki/mods.md.
         discord: {
@@ -314,7 +335,7 @@
         document.querySelector('.hero .sub').textContent = W.sub;
         document.querySelector('.hero .motto').textContent = W.motto;
         document.querySelector('.banners').remove();
-        if (W.address) document.querySelector('#ip b').nextSibling.textContent = ` ${W.address} port ${W.port} `;  // the text after ▶
+        if (W.address) document.querySelector('#ip b').nextSibling.textContent = ` ${W.address}${W.port ? ' port ' + W.port : ''} `;  // the text after ▶
         else {
             // No server address to copy: the box becomes a plain link.
             const a = document.createElement('a');
