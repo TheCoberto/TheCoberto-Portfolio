@@ -23,7 +23,7 @@ From the ruins, three powers rose:
 
 The kingdom is whole again, but it is far from at peace. Which side will you stand with? See [Factions](#factions).
 
-**Season 7.** The Kingdom is the server's sixth and seventh seasons. Season 6 was the founding year: the kingdom was still being built, and it had its share of growing pains. Now, in Season 7, it's thriving: factions, weekly events, minigames and a busy market. The seasons before it (Blocky Playground, The Blockiest SMP, Jean's Bean Burrito and Broken Crown) are kept as [Legacy Worlds](wiki.html?w=legacy#seasons) you can still visit.
+**Season 7.** The Kingdom is the server's sixth and seventh seasons. Season 6 was the founding year: the kingdom was still being built, and it had its share of growing pains. Now, in Season 7, it's thriving: factions, weekly events, minigames and a busy market. The seasons before it (Blocky Playground, The Blockiest SMP, Jean's Bean Burrito and Broken Crown) are kept as [Legacy Worlds](wiki.html?w=legacy) you can still visit. The whole history is on the [Seasons wiki](wiki.html?w=seasons).
 
 ### Joining
 - **Java:** add `crobus.minecraft.best` under **Multiplayer → Add Server**.
