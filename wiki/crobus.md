@@ -420,14 +420,14 @@ Some goods you won't find in the [Server Shop](#server-shop). **Shady Pete** dea
 
 | Item | Price | What it does |
 |---|---|---|
-| **Moonshine** | $1,500 | Strength II and Speed II for 60 seconds. Then the hangover: nausea and slowness |
-| **Shiv** | $2,500 | An iron sword with **Sharpness VI** that breaks after about 20 hits. Can't be repaired |
-| **Smoke Bomb** | $800 | Throw it: everyone nearby is blinded and slowed in a cloud of smoke |
-| **Mystery Brew** | $500 | A random effect. Could be speed or regeneration... or poison or levitation |
-| **Fugitive's Tonic** | $3,000 | Speed II for 20 seconds and invisibility for 10. After 20 seconds, you glow for 10 seconds and are slowed for 5 |
+| **Moonshine** | $400 | Strength II and Speed II for 60 seconds. Then the hangover: nausea and slowness |
+| **Shiv** | $1,000 | An iron sword with **Sharpness VI** that breaks after about 20 hits. Can't be repaired |
+| **Smoke Bomb** | $300 | Throw it: everyone nearby is blinded and slowed in a cloud of smoke |
+| **Mystery Brew** | $150 | A random effect. Could be speed or regeneration... or poison or levitation |
+| **Fugitive's Tonic** | $750 | Speed II for 20 seconds and invisibility for 10. After 20 seconds, you glow for 10 seconds and are slowed for 5 |
 | **Counterfeit Money** | $100 | A crisp "$1,000 bill" that's worth nothing. Great for pranks |
 | **Bootleg Elytra** | $25,000 | Rare: only some nights, and only one. A quarter of the usual durability, and it can't be repaired or mended |
-| **Stolen Totem** | $35,000 | Rare: only some nights, and only one. Works like a normal Totem of Undying |
+| **Stolen Totem** | $7,000 | Rare: only some nights, and only one. Works like a normal Totem of Undying |
 
 ### VIP Perks
 VIP is a **permanent thank-you** for a qualifying server boost, Twitch subscription or staff-verified donation. Existing and new supporters follow the same policy; ending support does not remove VIP. All current perks stay the same.
