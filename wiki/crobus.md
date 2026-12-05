@@ -65,11 +65,17 @@ Pick what sounds fun; you don't have to do everything. `/spawn` brings you back 
 - [ ] **Get a fortune:** `/fortune` or visit Madame Zora by the Wishing Well. She sometimes grants Luck.
 - [ ] **Visit the Wandering Merchant:** find him walking around The Oasis for rotating wares and limited shared stock.
 - [ ] **Check Happy Harvest Farmer:** his crop and food offers rotate daily, with shared stock. He trades during Minecraft daytime.
+- [ ] **Visit Brann the Armorer:** next to Tarl's forge, he has new weapons and armor every day (sometimes a Trident!) and buys a few pieces too. He trades during Minecraft daytime. See [Brann's Armory](#branns-armory).
+- [ ] **Check today's stock from home:** the **🛒 Shop Updates** thread in Discord's #market posts what the Merchant, Brann and the Farmer are selling each day, plus any price changes.
+- [ ] **Grab a daily kit:** `/shop` → **Kit Shop**. The Farmer, Miner, Builder and Explorer kits can each be bought once a day. See [Kit Shop](#kit-shop).
 - [ ] **Sell spare XP:** `/xptrader` or `/sellxp` pays $10 per level, up to 50 levels a day. Keep enough for enchanting.
 - [ ] **Thank someone:** `/rep` lets you commend an online player once every 24 hours; the same person can be thanked once every 7 days.
 - [ ] **Check events:** `/event` shows what's on. During Faction War, completing bounties helps your faction.
+- [ ] **Win some minigames:** your first **5 minigame wins each day** pay $100 each. Talk to the Minigames NPC at The Oasis or type `/minigames`. See [Minigames](#minigames).
+- [ ] **Run a parkour course:** each course's prize can be won once an hour, up to $3,000 on Fred. See [Parkour](#parkour).
+- [ ] **Restock your stall:** if you have a [Market District](#market-district) stall, top up your chests; shoppers see your stock on the Market Board.
 
-Want more to do? Try [parkour](#parkour), play [minigames](#minigames), or use `/bm` to look for [Shady Pete](#black-market) at Minecraft night. Bounties and merchant stock reset at midnight server time; Jobs quests reset at 4:00 server time.
+Want more to do? Use `/bm` to look for [Shady Pete](#black-market) at Minecraft night. Bounties and NPC stock (Merchant, Brann and the Farmer) reset at midnight server time; Jobs quests reset at 4:00 server time.
 
 ### Rules
 1. Be respectful to other players.
