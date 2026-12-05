@@ -349,7 +349,7 @@ Player shop docks on the Oasis lake, at The Oasis. There are **10 stalls**, free
 Keep your stall stocked. A stall that sits empty for 2 weeks may be given to someone else.
 
 ### Things to Do at The Oasis
-- **Leaderboards** float over the north beach: the richest players, the top killers and who has played the most.
+- **Leaderboards** float over the north beach: the richest players, the top killers and who has played the most. Only players who've been on in the last 90 days are ranked, here and on the Discord Leaderboard.
 - **Faction War board**: behind the faction leaders on the spawn island, the current war's standings, when the battle starts or ends, and who won last time. After a battle it keeps the **final standings** up until the next one starts.
 - **Daily Bounties**: three tasks a day, like *Kill 20 Zombies* or *Mine 16 Iron Ore*, for $250 to $600 each. The board is on the beach; type `/bounties` for your progress. New ones every midnight.
 - **Wishing Well** on the west beach: click the water to toss in $10 and make a wish. Usually nothing happens... but sometimes you get a little money back, a snack or a golden apple, and once in a while **$150** (the whole server hears about it).
