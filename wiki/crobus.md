@@ -279,7 +279,7 @@ The Jobs shop offers the following rewards for points:
 ### Shops and Trading
 
 #### Server Shop
-`/shop`: buy and sell at server prices. Some items have limited stock that restocks over time. Prices move with supply and demand: selling lots of an item lowers its sell price by up to 20% (Ores hold their price longest; Farming, Mobs, iron and gold drop faster), and prices slowly drift back over a few hours.
+`/shop`: buy and sell at server prices. Some items have limited stock that restocks over time. Prices move with supply and demand: selling lots of an item lowers its sell price by up to 20% (Ores hold their price longest; Farming, Mobs, iron and gold drop faster), and prices slowly drift back over a few hours. Ores are sell-only: you can sell ingots, gems and raw ores, but not buy them, so mine them yourself.
 
 **Selling fast:** `/sell` opens the sell menu (drop items in, see the price, sell). `/sell hand` sells everything like what you're holding, and `/sell all` sells your whole inventory. (`/sellgui` and `/sellall` work too.)
 
