@@ -464,7 +464,6 @@ These were on when the old wiki was written. The **Broken Crown Update** (2026-1
 | Skeleton Variants | New skeletons |
 | More Simple Structures, Red's More Structures | New structures |
 | Feudal Furniture, Modern Furniture, Pet Furniture | Furniture |
-| Vanilla RTX Shaders | Shaders |
 
 ## Jean's Bean Burrito
 
@@ -536,7 +535,7 @@ Install the add-ons listed on this page first, or add-on blocks and mobs will be
 | Feudal Furniture | Furniture |
 | Modern Furniture | Furniture |
 | Pet Furniture | Furniture |
-| Vanilla RTX | Shaders |
+| Vanilla RTX | Ray-traced shaders for RTX graphics cards. No longer sent by the server: install it yourself as a global pack ([vanillartx.net](https://vanillartx.net/)) |
 | Sarcastic Messages | Sarcastic loading tips and menu splashes. Shows best installed yourself as a global pack ([download](https://github.com/TheCoberto/sarcastic-messages/releases/download/v1.0.0/Sarcastic-Messages-1.0.0.mcaddon)) |
 
 > Fake Blocks (from an old Marketplace version of the Essentials add-on) is retired, so blocks made with it are gone.
@@ -626,7 +625,6 @@ Install the add-ons listed on this page first, or add-on blocks and mobs will be
 | Skeleton Variants | New skeletons |
 | Beverages | Drinks |
 | Brewing Guide UI | A brewing guide |
-| Vanilla RTX Shaders | Shaders |
 
 ## Deadlight District
 
