@@ -133,6 +133,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Bo Billy** | An old friend from Jean's world. |
 | **Mr. Blub** | A swimmer you might spot around spawn. |
 | **Tarl** | The Oasis blacksmith. |
+| **Brann** | The armorer, next to Tarl. Buys and sells weapons and armor, sunrise to sunset. See [Brann's Armory](#branns-armory). |
 | **Mooshroom**, **Treehouse**, **Vamps** | Statues for the old clans of the same names. |
 | **Wandering Merchant** | Walks a loop around The Oasis: the plaza, the Warped Forest side, the huts and over the bridge to the Practice Area. Click him for his [shop](#things-to-do-at-the-oasis), with new wares every day. |
 | **Madame Zora** | By the Wishing Well. Reads your fortune once a day (`/fortune`), and sometimes grants Luck. |
@@ -300,6 +301,22 @@ The Jobs shop offers the following rewards for points:
 | **Champion** | Full netherite armor (Protection IV), netherite sword (Sharpness V), pickaxe, axe and shovel (Efficiency V); all Unbreaking III, no Mending | $250,000 | 7 days; only 2 sold server-wide each week |
 
 If your inventory is full, the rest of the kit drops at your feet.
+#### Brann's Armory
+**Brann** the armorer stands next to Tarl's forge at The Oasis. Click him to trade weapons and armor.
+
+- **Open from sunrise to sunset.** New stock every day at midnight: 6-9 items, only 1-4 of each, shared by everyone.
+- **His goods:** iron and diamond armor and weapons, chainmail (which you can't craft), bows, crossbows, shields, and now and then a **Trident**, a **Turtle Shell** or an enchanted piece (Honed Iron Sword, Hunter's Bow, Guardian Chestplate).
+- **Left-click** an item to buy it, **right-click** to sell him one of yours. He only buys what's in stock today, a few of each, and pays less than the materials are worth, so crafting gear to sell him isn't a money maker. Enchanted pieces are buy-only.
+
+| Example | He sells for | He pays |
+|---|---|---|
+| Iron Chestplate | $50 | $4 |
+| Chainmail Chestplate | $250 | $15 |
+| Diamond Chestplate | $500 | $33 |
+| Trident | $5,000 | $300 |
+
+Worn-out gear? Use the **Repair** sign next to Tarl.
+
 #### Magic Shop
 A rotating shop with rare items that changes completely **every hour**. If you see something you want, grab it before it's gone. Some finds: a 3-minute **Haste Potion** ($75), **Golden Apples** ($120), an **Enchanted Golden Apple** ($20,000), enchanted books like **Mending** ($6,000), and for the big savers, **spawners** and Notch's Head.
 
