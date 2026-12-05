@@ -39,6 +39,9 @@ The first time you join, you get a free **Starter Kit**:
 - Stone Axe
 - Stone Shovel
 - **Compass**: right-click it to open the server menu (Spawn, Home, Classes and more). See [Handy Commands](#handy-commands).
+- 16 Bread and 16 Torches
+
+**Lost it?** Buy another from the [Kit Shop](#kit-shop) for **$100** (once every 10 minutes).
 
 That's the whole kit. You start with **$0** and no armor or food, so earn your first money with [Jobs](#jobs) and claim your [Daily Rewards](#daily-rewards) for food and XP. You also start with an hour of [Newbie Protection](#newbie-protection) from other players.
 
@@ -283,6 +286,20 @@ The Jobs shop offers the following rewards for points:
 
 **Selling fast:** `/sell` opens the sell menu (drop items in, see the price, sell). `/sell hand` sells everything like what you're holding, and `/sell all` sells your whole inventory. (`/sellgui` and `/sellall` work too.)
 
+#### Kit Shop
+`/shop` → **Kit Shop**: ready-made kits, bought with money. Each kit has its own cooldown per player; buy one too soon and you get your money back. Hover a kit in the shop to see exactly what's inside. Kits can't be sold back.
+
+| Kit | What's inside | Price | Cooldown |
+|---|---|---|---|
+| **Starter** | Stone sword, pickaxe, axe and shovel, the Server Menu compass, 16 bread, 16 torches | $100 | 10 minutes |
+| **Farmer** | Iron hoe, water bucket, 32 wheat seeds, 32 bone meal, 32 bread | $1,000 | 1 day |
+| **Miner** | Iron pickaxe (Efficiency II, Unbreaking I), iron shovel, 64 torches, 32 cooked beef | $1,500 | 1 day |
+| **Builder** | 64 each of oak logs, stone bricks, glass, torches and scaffolding | $2,500 | 1 day |
+| **Explorer** | Iron sword, bow, 64 arrows, shield, 16 ender pearls, 5 golden carrots | $3,000 | 1 day |
+| **Diamond** | Full diamond armor (Protection II), diamond sword (Sharpness III), pickaxe, axe and shovel (Efficiency III); all Unbreaking II | $40,000 | 3 days |
+| **Champion** | Full netherite armor (Protection IV), netherite sword (Sharpness V), pickaxe, axe and shovel (Efficiency V); all Unbreaking III, no Mending | $250,000 | 7 days; only 2 sold server-wide each week |
+
+If your inventory is full, the rest of the kit drops at your feet.
 #### Magic Shop
 A rotating shop with rare items that changes completely **every hour**. If you see something you want, grab it before it's gone. Some finds: a 3-minute **Haste Potion** ($75), **Golden Apples** ($120), an **Enchanted Golden Apple** ($20,000), enchanted books like **Mending** ($6,000), and for the big savers, **spawners** and Notch's Head.
 
