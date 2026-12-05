@@ -259,6 +259,7 @@ Jobs pay you for normal play: mining, farming, chopping, hunting, fishing and mo
 - `/jobs points` shows your Jobs points and `/jobs shop` opens the Jobs shop. Points are separate from dollars.
 - `/jobs quests` shows daily challenges for your jobs. They reset at 4:00 server time; you can skip one quest for free per reset.
 - Tip: stick to one or two jobs to level faster, then sell what you gather.
+- **Hourly limit:** job pay is capped at **$1,000 an hour, plus $10 for every job level you have** (all your jobs added up). Quest bonuses don't count toward it.
 - Reach Miner level 25 to unlock [Vein Miner](#vein-miner).
 - Reach Woodcutter level 20 to unlock [Lumberjack](#lumberjack).
 
@@ -1075,7 +1076,7 @@ It can also show up out of nowhere. If chat says you're being **watched from abo
 Use `/map` or `/livemap` to open the BlueMap link. The map selector includes the Overworld, Nether, End, **Minigames**, **VIP Lounge**, **Hall of Fame** and **Winner's Club**.
 
 ### Discord
-In-game chat and the Discord chat channel are linked, so you can talk to players from your phone. Discord also has the Kingdom Board (factions and clans), the Market (a live market board, a **Shop Updates** thread for new items and price changes, and a **Transactions** thread with trades, drinks, songs, big slot wins and successful Portal Paws purchases), the Leaderboard, and the live map link. The same rules apply in both places.
+In-game chat and the Discord chat channel are linked, so you can talk to players from your phone. Discord also has the Kingdom Board (factions and clans), the Market (a live market board, a **Shop Updates** thread for new items, price changes and the daily stock of the Wandering Merchant, Brann and the Happy Harvest Farmer, and a **Transactions** thread with trades, drinks, songs, big slot wins and successful Portal Paws purchases), the Leaderboard, and the live map link. The same rules apply in both places.
 
 **Link your account:** type `/discord link` in game, then paste the code in **#link-your-account** on Discord. The code is deleted after a few seconds; you stay linked. You get **$1,000** once, and your faction's Discord role, which opens your faction's private channels. If you switch factions, your role switches too. Java and Bedrock players can both link.
 
