@@ -377,6 +377,9 @@ Reach **Woodcutter level 20** in [Jobs](#jobs) and you unlock Lumberjack: chop o
 - Every log costs durability, and it stops before your axe breaks.
 - Logs players placed never chain, so log builds are safe. Claims are respected.
 
+### Leather From Rotten Flesh
+Put **4 rotten flesh** anywhere in a crafting grid to get **1 leather**, handy for books, item frames and leather armor when cows are scarce. It's for using, not profit: leather sells for $0.50 in the Server Shop. Bedrock players may need to rejoin once to see the recipe.
+
 ### Special Items
 | Item | Where to get it | What it does |
 |---|---|---|
