@@ -301,6 +301,9 @@ The Jobs shop offers the following rewards for points:
 | **Champion** | Full netherite armor (Protection IV), netherite sword (Sharpness V), pickaxe, axe and shovel (Efficiency V); all Unbreaking III, no Mending | $250,000 | 7 days; only 2 sold server-wide each week |
 
 If your inventory is full, the rest of the kit drops at your feet.
+#### Mango the Parrot
+**Mango** is The Oasis's red parrot. By day she flies around the middle of The Oasis, and sometimes anywhere in spawn. At night she sleeps in the jungle trees in the southwest Oasis. She can't be hurt, tamed, fed or leashed.
+
 #### Brann's Armory
 **Brann** the armorer stands next to Tarl's forge at The Oasis. Click him to trade weapons and armor.
 
@@ -800,7 +803,7 @@ Don't want to brew? The Oasis sells them. Drinks that cost $1,000 or more ask yo
 New players can't be hurt by other players for their first hour (a boss bar shows the time left). Picking Fighter ends it early, and `/newbie disable` does too. Once it's gone, it's gone.
 
 #### Safe Zones
-The Oasis (spawn), the Ice Bridge and Nether spawn. No PvP there. The [Practice Area](#practice-area) (`/warp practice`) has PvP with no item or XP loss.
+The Oasis (spawn), the Ice Bridge and Nether spawn. No PvP there, and hostile mobs can't target you (any mob that wanders in ignores you; one already chasing you gives up within a couple of seconds). The [Practice Area](#practice-area) (`/warp practice`) has PvP with no item or XP loss.
 
 #### Who Can Hurt Who
 For one player to hurt another, **all** of these have to allow it. The first one that says no wins.
