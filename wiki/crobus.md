@@ -293,10 +293,10 @@ The Jobs shop offers the following rewards for points:
 | Kit | What's inside | Price | Cooldown |
 |---|---|---|---|
 | **Starter** | Stone sword, pickaxe, axe and shovel, the Server Menu compass, 16 bread, 16 torches | $100 | 10 minutes |
-| **Farmer** | Iron hoe, water bucket, 32 wheat seeds, 32 bone meal, 32 bread | $1,000 | 1 day |
-| **Miner** | Iron pickaxe (Efficiency II, Unbreaking I), iron shovel, 64 torches, 32 cooked beef | $1,500 | 1 day |
-| **Builder** | 64 each of oak logs, stone bricks, glass, torches and scaffolding | $2,500 | 1 day |
-| **Explorer** | Iron sword, bow, 64 arrows, shield, 16 ender pearls, 5 golden carrots | $3,000 | 1 day |
+| **Farmer** | Iron hoe, water bucket, 32 wheat seeds, 32 bone meal, 32 bread | $500 | 1 day |
+| **Miner** | Iron pickaxe (Efficiency II, Unbreaking I), iron shovel, 64 torches, 32 cooked beef | $500 | 1 day |
+| **Builder** | 64 each of oak logs, stone bricks, glass, torches and scaffolding | $600 | 1 day |
+| **Explorer** | Iron sword, bow, 64 arrows, shield, 16 ender pearls, 5 golden carrots | $750 | 1 day |
 | **Diamond** | Full diamond armor (Protection II), diamond sword (Sharpness III), pickaxe, axe and shovel (Efficiency III); all Unbreaking II | $40,000 | 3 days |
 | **Champion** | Full netherite armor (Protection IV), netherite sword (Sharpness V), pickaxe, axe and shovel (Efficiency V); all Unbreaking III, no Mending | $250,000 | 7 days; only 2 sold server-wide each week |
 
