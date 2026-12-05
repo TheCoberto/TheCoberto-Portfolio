@@ -462,6 +462,7 @@ Look at the table or its sign to see the floating Blackjack label.
 - An ordinary win returns **2×** your wager, a natural two-card Blackjack returns **2.5×**, and a tie returns your wager. A loss forfeits it.
 - There are no doubles, splits or insurance. Leaving during an active hand forfeits your wager.
 - `/blackjack` opens the table menu; `/blackjack hit`, `/blackjack stand` and `/blackjack leave` are also available while a hand is active.
+- `/blackjacktop` (or `/bjtop`, or the book in the bet menu) shows the leaderboard: the biggest winners and losers, and your own totals.
 
 ### Parkour
 Courses near The Oasis pay money when you reach the finish. Step on the start to begin; checkpoints save your progress, so a fall sends you back to the last one instead of the start. There's no fall damage on the courses.
@@ -1147,6 +1148,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/jobs leave <job>` | Quit a job |
 | `/sellxp <levels>` | Sell XP levels to the [XP Trader](#xp-trader) ($10 each, 50 a day). `/sellxp` alone shows what's left today |
 | `/slotstop` | [Slots](#mystical-slots) leaderboard |
+| `/blackjacktop`, `/bjtop` | [Oasis Blackjack](#oasis-blackjack) leaderboard |
 | `/blackjack`, `/blackjack hit`, `/blackjack stand`, `/blackjack leave` | [Oasis Blackjack](#oasis-blackjack): play the dealer at The Oasis |
 | `/blackmarket` (`/bm`) | Where the [Black Market](#black-market) dealer was last seen |
 
