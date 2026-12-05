@@ -143,7 +143,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Astrid the Stargazer** | Inside the observatory above the obsidian towers. Click her for a thought about the stars. |
 | **Professor Pippin** | On a hanging garden tower. Click him for a theory about the stars and the End portal. |
 | **Oasis Guard** | Keeps an eye on the plaza. |
-| **Splash** | A dolphin who swims around the lake. |
+| **Splash** | A dolphin who swims around the lake. Look at him up close to see his name. |
 
 #### Practice Area
 `/warp practice`
