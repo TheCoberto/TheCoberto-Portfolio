@@ -1092,7 +1092,7 @@ The server supports **proximity voice chat**: you hear players near you, and the
 Tamed wolves, cats, parrots and other pets get extra care here.
 - **Portal Paws pet shop:** visit the warped-wood shop beside the Oasis Nether garden, with its entrance facing east toward the Oasis. Ring its counter bell or use `/petshop` inside, in survival mode. Each purchase has a confirmation screen.
 - **Adopt a cat ($1,000) or wolf ($1,500)**, one adoption per player per 24 hours. Your pet arrives already tamed to you and sitting beside you; it is registered in `/pets`. Near the shop, right-click your own pet with an empty hand to make it sit or follow you. Take it home rather than leaving it in the shop.
-- **Care supplies:** 8 bones $40, 8 raw cod $40, 16 wheat seeds $20, one lead $150, or one name tag $350. Supplies require inventory space; the shop doesn't buy items back.
+- **Care supplies:** 8 bones $40, 8 raw cod $40, 16 wheat seeds $20, one lead $15, or one name tag $300. Supplies require inventory space; the shop doesn't buy items back.
 - Successful adoptions and supply purchases appear in the Kingdom Market Transactions thread; failed attempts are not logged.
 - **`/pets`** (or `/pet`, `/mypets`) opens a menu of **all your pets**, wherever they are.
 - **Sneak and double-click your pet** to open that pet's menu.
