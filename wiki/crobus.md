@@ -352,6 +352,11 @@ Player shop docks on the Oasis lake, at The Oasis. There are **10 stalls**, free
 
 Keep your stall stocked. A stall that sits empty for 2 weeks may be given to someone else.
 
+**Why sell at a stall:**
+- **No fees.** The Auction House takes 5% when you list and 5% when someone buys; stalls take nothing.
+- **Your shops are advertised.** Every stall and what it sells shows on the **Market Board** in Discord's #market, and new shops and price changes post in the **🛒 Shop Updates** thread.
+- **Sell what `/shop` doesn't.** The Server Shop doesn't sell diamonds, iron, gold, netherite, gear, enchanted books, elytra, totems or tridents, so players can only get them from other players. Price them under the Oasis NPCs and above what `/shop` pays, and both sides win.
+
 ### Things to Do at The Oasis
 - **Leaderboards** float over the north beach: the richest players, the top killers and who has played the most. Only players who've been on in the last 90 days are ranked, here and on the Discord Leaderboard.
 - **Faction War board**: behind the faction leaders on the spawn island, the current war's standings, when the battle starts or ends, and who won last time. After a battle it keeps the **final standings** up until the next one starts.
@@ -412,7 +417,7 @@ Fill a crafting table with **9 rotten flesh** to get **1 leather**, handy for bo
 ### Black Market
 Some goods you won't find in the [Server Shop](#server-shop). **Shady Pete** deals them, and he only comes out **at night**.
 
-- **At dusk** he appears in a puff of smoke at a secret spot somewhere in the world. Chat names the clue clearly (for example, *Shady Pete: near Hobo*); type `/bm` for details.
+- **At dusk** he appears in a puff of smoke at a secret spot somewhere in the world. He doesn't announce himself: stumble on him, hear about him from other players, or type `/bm` for the latest clue.
 - Admins can change a clue without moving its spot: `/blackmarket sethint <spot> <hint>`.
 - **At sunrise** he vanishes in smoke and turns up at a **different spot** the next night. Sleep through the night and he's gone too.
 - **Right-click** him to open his shop. Missed the hint? Type `/blackmarket` (`/bm`).
