@@ -496,7 +496,7 @@ In game, every big moment shows **on your screen with a sound**: an event coming
 
 #### Faction War
 1. **Prep (Saturday to Monday):** the war is announced. Gear up, and **switch factions now if you want**.
-2. **Battle (Monday to Saturday):** **faction switching is locked**, but players without a faction can still make their first choice. Four things count for your faction:
+2. **Battle (Monday to Saturday):** **switching, leaving and rejoining factions are locked**, but players who have never had a faction can still make their first choice. Four things count for your faction:
    - ⚔️ **Kills** of players from other factions
    - 💰 **Money earned** (jobs, selling, shops, Daily Bounties and Parkour prizes; DailyRewards, `/pay` transfers and Essentials `/eco give` or `/eco set` command grants don't count)
    - 🚩 **Control Point time**: every second your faction holds a [Control Point](#control-points)
@@ -823,9 +823,13 @@ After each swing, your weapon takes a moment to recharge (the little sword icon 
 You can be in a faction **and** a clan: the faction is the big picture, the clan is your crew. The Kingdom Board on [Discord](#discord) shows every faction and clan.
 
 #### Factions
-The three big powers of the kingdom, made and run by the server: 🔵 Azure Order, 🟢 Verdant Syndicate and 🔴 Crimson Dominion. Pick one in the faction menu (compass menu → **Factions**, or `/faction_select`) or by talking to a faction leader, and each has its own [traits](#faction-traits). Your first pick is free; after that, switching costs **$1000** and you wait **5 minutes** between changes. During a Faction War battle, you can make your first pick, but switching factions is locked. Faction wars, tournaments and events are run by the server.
+The three big powers of the kingdom, made and run by the server: 🔵 Azure Order, 🟢 Verdant Syndicate and 🔴 Crimson Dominion. Pick one in the faction menu (compass menu → **Factions**, or `/faction_select`) or by talking to a faction leader, and each has its own [traits](#faction-traits). Your first pick is free. Switching costs **$1000**, and you wait **24 hours** between changes. Your free first pick doesn't start that wait, so if you picked wrong you can switch right away. Faction wars, tournaments and events are run by the server.
 
 Joining or switching has a short cosmetic celebration themed to your new faction, including the lightning effect. It doesn't alter blocks or change faction rules.
+
+**Leaving your faction:** `/factionleave` (or the **Leave Your Faction** button in the faction menu), then `/factionleave confirm`. You become **factionless**: no faction perks, HQ or faction Discord role. Leaving is free, but you wait **24 hours** before joining again, and rejoining costs **$1000** (it isn't a free first pick). You can't leave in the middle of a fight.
+
+**During a Faction War battle**, switching, leaving and rejoining are all locked. Only players who have never had a faction can make their first pick.
 
 Faction-mates can't hurt each other (see [Who Can Hurt Who](#who-can-hurt-who)); `/factionspar` lets two of you spar.
 
@@ -1161,6 +1165,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/pa joinall` | Pick a [parkour](#parkour) course from a menu |
 | `/pa leave` | Leave a [parkour](#parkour) course |
 | `/factionmembers` | Who's in your [faction](#factions), online members first |
+| `/factionleave` | Leave your [faction](#factions) and become factionless (asks you to confirm) |
 | `/minigames` | The [Minigames](#minigames) menu: pick a game |
 | `/minigameshub` | Go to the central Minigames Hub (not during an active game) |
 | `/minigamesleave` | Leave the minigames world and return to where you entered from |
