@@ -143,7 +143,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Astrid the Stargazer** | Inside the observatory above the obsidian towers. Click her for a thought about the stars. |
 | **Professor Pippin** | On a hanging garden tower. Click him for a theory about the stars and the End portal. |
 | **Oasis Guard** | Keeps an eye on the plaza. |
-| **Splash** | A dolphin who swims around the lake. Look at him up close to see his name. |
+| **Splash** | A dolphin who swims all around the Oasis water and leaps out with a splash now and then. Look at him up close to see his name. |
 
 #### Practice Area
 `/warp practice`
@@ -358,7 +358,7 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
 - **Daily Bounties**: three tasks a day, like *Kill 20 Zombies* or *Mine 16 Iron Ore*, for $250 to $600 each. The board is on the beach; type `/bounties` for your progress. New ones every midnight.
 - **Wishing Well** on the west beach: click the water to toss in $10 and make a wish. Usually nothing happens... but sometimes you get a little money back, a snack or a golden apple, and once in a while **$150** (the whole server hears about it).
 - **Madame Zora**, by the well, reads your fortune once a day (`/fortune`). Sometimes the spirits grant you Luck.
-- **The Bard** plays a tune if you talk to him, **Pepper Pete** on the Market dock has fishing tips, and **Sleepy Pete** by the campfire has sleepy one-liners. Keep an eye out for **Splash** in the lake.
+- **The Bard** plays a tune if you talk to him, **Pepper Pete** on the Market dock has fishing tips, and **Sleepy Pete** by the campfire has sleepy one-liners. Keep an eye out for **Splash** the dolphin and the **tropical fish** all over the Oasis water.
 - At night, **fireflies** glow over the lake.
 - Three little **Oasis huts** sit at the south edge of The Oasis, each with a bed, a barrel, a crafting table and a furnace.
 - **Warped homes:** three fungus houses on the Warped Forest side of The Oasis (around 42 -202, 46 -224 and 41 -190), with warped wood walls, a wart-cap roof, shroomlights and a bed.
