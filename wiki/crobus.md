@@ -331,7 +331,7 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
   - a **campfire circle** with log benches on the west beach, by the Wishing Well
   - a **hammock and picnic corner** between the huts
   - **lantern posts** and a bench along the south path, and a **flower garden** with beehives
-  - a **reading deck** over the lake next to the sand causeway, with bookshelves and a lectern
+  - a **reading deck** over the lake next to the sand causeway, with bookshelves and a lectern (the Oasis's chiseled bookshelves are decoration: their books can't be taken)
   - a **hot spring** on the Warped Forest side: soul sand bubbles you up, and soul campfires steam beside it
   - the **Oasis Library** on the warped island north of the plaza: shelves, a loft, reading tables and lecterns
 
@@ -961,6 +961,7 @@ Each creature rolls separately for **every player** in the Overworld. Only one o
 
 - **Disguised Shifters:** 3 in 5 are [Shifted Players](#shifted-players), and the rest are [Shifted Mobs](#shifted-mobs).
 - **Staring Animals** only roll if you haven't slept in over a day and no other player is within 32 blocks. They can happen at most once every 2 days.
+- **Safe worlds** (Minigames, the VIP Lounge, Hall of Fame and Winner's Club): creatures only *watch* there, half as often. No disguises, Shifted Players or Presence. The Shifter just stares from far off and fades away; it can't chase you, blind you or be hurt (so no kill rewards). Herobrine and the Eyes behave as usual, since they only watch anyway.
 - **Average waits** assume there's a valid spot to spawn. Bright areas, unloaded chunks or one already nearby make it take longer.
 
 #### Disguised Shifter
