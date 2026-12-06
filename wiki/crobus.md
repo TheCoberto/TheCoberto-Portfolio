@@ -60,7 +60,7 @@ Right-click a **compass** any time for a menu of the most-used commands, or see 
 Pick what sounds fun; you don't have to do everything. `/spawn` brings you back to The Oasis.
 
 - [ ] **Claim rewards:** `/rewards` for money and items; check your weekly and monthly rewards too. Make room in your inventory first.
-- [ ] **Check the bounties:** `/bounties` shows three daily tasks and your progress. Each pays $250–$600.
+- [ ] **Check the bounties:** `/bounties` shows three daily tasks and your progress. Each pays $250–$600. Finish all three for a **Bounty Key**, then open the [Bounty Chest](#things-to-do-at-the-oasis) by the bounty board.
 - [ ] **Work on Jobs quests:** `/jobs quests` shows the challenge for each joined job. Completing one pays $250–$500 and 50–100 Jobs points on top of normal earnings. Use `/jobs points` and `/jobs shop` to check and spend points.
 - [ ] **Get a fortune:** `/fortune` or visit Madame Zora by the Wishing Well. She sometimes grants Luck.
 - [ ] **Visit the Wandering Merchant:** find him walking around The Oasis for rotating wares and limited shared stock.
@@ -367,6 +367,7 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
 - **Leaderboards** float over the north beach: the richest players, the top killers and who has played the most. Only players who've been on in the last 90 days are ranked, here and on the Discord Leaderboard.
 - **Faction War board**: behind the faction leaders on the spawn island, the current war's standings, when the battle starts or ends, and who won last time. After a battle it keeps the **final standings** up until the next one starts.
 - **Daily Bounties**: three tasks a day, like *Kill 20 Zombies* or *Mine 16 Iron Ore*, for $250 to $600 each. The board is on the beach; type `/bounties` for your progress. New ones every midnight.
+- **Bounty Chest**: next to the bounty board. Finish **all three** bounties in a day to earn a **Bounty Key** (kept on your account, so it can't be lost or traded; one a day). Right-click the chest to open it, left-click to see the prizes: $250, $400 or $600, 16 XP bottles, 16 golden carrots, 8 ender pearls, 3 diamonds, a name tag, and rarely an Unbreaking III book, the otherside music disc or a Trident.
 - **Wishing Well** on the west beach: click the water to toss in $10 and make a wish. Usually nothing happens... but sometimes you get a little money back, a snack or a golden apple, and once in a while **$150** (the whole server hears about it).
 - **Madame Zora**, by the well, reads your fortune once a day (`/fortune`). Sometimes the spirits grant you Luck.
 - **The Bard** plays a tune if you talk to him, **Pepper Pete** on the Market dock has fishing tips, and **Sleepy Pete** by the campfire has sleepy one-liners. Keep an eye out for **Splash** the dolphin and the **tropical fish** all over the Oasis water.
