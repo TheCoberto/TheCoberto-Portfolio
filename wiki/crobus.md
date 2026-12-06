@@ -366,8 +366,9 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
 ### Things to Do at The Oasis
 - **Leaderboards** float over the north beach: the richest players, the top killers and who has played the most. Only players who've been on in the last 90 days are ranked, here and on the Discord Leaderboard.
 - **Faction War board**: behind the faction leaders on the spawn island, the current war's standings, when the battle starts or ends, and who won last time. After a battle it keeps the **final standings** up until the next one starts.
+- **Faction War Records board**: next to the Faction War board. How many wars each faction has won, the players with the most wars won, and the all-time best in kills, money earned, Control Point time and service. `/event records` shows more.
 - **Daily Bounties**: three tasks a day, like *Kill 20 Zombies* or *Mine 16 Iron Ore*, for $250 to $600 each. The board is on the beach; type `/bounties` for your progress. New ones every midnight.
-- **Bounty Chest**: next to the bounty board. Finish **all three** bounties in a day to earn a **Bounty Key** (kept on your account, so it can't be lost or traded; one a day). Right-click the chest to open it, left-click to see the prizes: $250, $400 or $600, 16 XP bottles, 16 golden carrots, 8 ender pearls, 3 diamonds, a name tag, and rarely an Unbreaking III book, the otherside music disc or a Trident.
+- **Bounty Chest**: just north of the bounty board, under the tree. Finish **all three** bounties in a day to earn a **Bounty Key** (kept on your account, so it can't be lost or traded; one a day). Right-click the chest to open it, left-click to see the prizes: $250, $400 or $600, 16 XP bottles, 16 golden carrots, 8 ender pearls, 3 diamonds, a name tag, and rarely an Unbreaking III book, the otherside music disc or a Trident.
 - **Wishing Well** on the west beach: click the water to toss in $10 and make a wish. Usually nothing happens... but sometimes you get a little money back, a snack or a golden apple, and once in a while **$150** (the whole server hears about it).
 - **Madame Zora**, by the well, reads your fortune once a day (`/fortune`). Sometimes the spirits grant you Luck.
 - **The Bard** plays a tune if you talk to him, **Pepper Pete** on the Market dock has fishing tips, and **Sleepy Pete** by the campfire has sleepy one-liners. Keep an eye out for **Splash** the dolphin and the **tropical fish** all over the Oasis water.
@@ -442,6 +443,29 @@ Some goods you won't find in the [Server Shop](#server-shop). **Shady Pete** dea
 | **Bootleg Elytra** | $25,000 | Rare: only some nights, and only one. A quarter of the usual durability, and it can't be repaired or mended |
 | **Stolen Totem** | $7,000 | Rare: only some nights, and only one. Works like a normal Totem of Undying |
 
+#### Shady Pete's Lockbox
+On about 4 nights in 10, Pete brings a battered **lockbox** and sets it down 3-4 blocks away, where you can see it from him. Walk up to Pete and he mutters which way it is. It leaves when he does.
+
+- It opens with a **Stolen Key**. Pete sells them for **$1,500** on nights the lockbox is out: right-click him and the key is in his menu, in its own slot under his usual goods (it never takes the place of one). He has **5 keys a night** for the whole server, and sells each player at most **2**. No refunds.
+- **Right-click** the lockbox to open it with your key; **left-click** to see what could be inside. Keys are kept on your account, and one you don't use keeps until the next time the lockbox is out.
+- `/keys` lists the Bounty, Champion's and Stolen Keys you hold and where each is used.
+- It's a gamble, and on average you get back less than you pay:
+
+| Prize | Chance |
+|---|---|
+| 8 rotten flesh | 18% |
+| A lumpy sack of dirt | 10% |
+| $500 | 16% |
+| $1,000 | 14% |
+| $2,000 | 12% |
+| $5,000 | 4% |
+| 4 diamonds | 8% |
+| 8 TNT | 6% |
+| 2 golden apples | 6% |
+| Netherite scrap | 4% |
+| Enchanted Golden Apple | 1% |
+| Totem of Undying | 1% |
+
 ### VIP Perks
 VIP is a **permanent thank-you** for a qualifying server boost, Twitch subscription or staff-verified donation. Existing and new supporters follow the same policy; ending support does not remove VIP. All current perks stay the same.
 
@@ -470,6 +494,25 @@ A private lounge in its own world, only for VIPs (and staff). It has a full ench
 `/halloffame` · `/hof` (or **Hall of Fame** in the Warps menu)
 
 Open to everyone. A trophy hall in its own world with every event champion on the wall: the newest winners, who has the most wins, the current Faction War champions, a **Legends** wall of past build contests and quests, and how to get into the Winner's Club. It has its own **Music Selector** too. `/halloffame leave` takes you back.
+
+#### The Champion's Vault
+A golden vault on the centre aisle of the Hall of Fame. It opens with a **Champion's Key**, which you earn by winning a weekly event: 1st place in the **Minigame Tournament** or **Race Night**, the week's top **Crate Drop** hunter, or helping the winning faction in the **Faction War**. Keys are kept on your account (they can't be lost or traded), and if you were offline when you won you're told the next time you join. **Right-click** the vault to open it, **left-click** to see the prizes.
+
+| Prize | Chance |
+|---|---|
+| $1,000 | 20% |
+| $2,500 | 12% |
+| $5,000 | 5% |
+| 5 diamonds | 12% |
+| 32 XP bottles | 10% |
+| 4 golden apples | 8% |
+| **Champion's Crown** (a golden helmet only the vault gives) | 8% |
+| Netherite scrap | 6% |
+| Pigstep music disc | 5% |
+| Mending book | 4% |
+| Totem of Undying | 4% |
+| Enchanted Golden Apple | 3% |
+| Trident | 3% |
 
 ### Winner's Club
 `/winnersclub` · `/club` (or **Winner's Club** in the Warps menu)
@@ -534,7 +577,7 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 - Finishing a course is announced to everyone, with your time.
 
 ### Weekly Events
-Something happens every week. Type `/event` any time to see what's on, the standings and what's next. During the Faction War, `/event me` shows your own score, `/event top` the top players and `/event points` who holds each Control Point. **#events** on [Discord](#discord) has the **schedule board**: what's on, what's coming up and past winners. Every announcement, reminder, start, result, daily standing and crate drop goes in its **Event Updates** thread: follow it to get them. The @Events ping can be turned off in Channels & Roles.
+Something happens every week. Type `/event` any time to see what's on, the standings and what's next. During the Faction War, `/event me` shows your own score, `/event top` the top players and `/event points` who holds each Control Point. `/event records` shows the all-time Faction War records any time. **#events** on [Discord](#discord) has the **schedule board**: what's on, what's coming up and past winners. Every announcement, reminder, start, result, daily standing and crate drop goes in its **Event Updates** thread: follow it to get them. The @Events ping can be turned off in Channels & Roles.
 
 | Event | When | What |
 |---|---|---|
@@ -555,7 +598,11 @@ In game, every big moment shows **on your screen with a sound**: an event coming
    - 💰 **Money earned** (jobs, selling, shops, Daily Bounties and Parkour prizes; DailyRewards, `/pay` transfers and Essentials `/eco give` or `/eco set` command grants don't count)
    - 🚩 **Control Point time**: every second your faction holds a [Control Point](#control-points)
    - 🛠️ **Service**: **10** for each [Daily Bounty](#things-to-do-at-the-oasis) you finish, and **1** for each hostile mob you kill (up to 100 a day; mobs from spawners don't count). **Peaceful players can help here too.**
-3. **Results (Saturday):** each category ranks the factions (3, 2 and 1 points). **The most points wins.** Everyone who helped is paid by their faction's place: **$2,000 / $1,000 / $500**. The top player in each category (top killer, top earner, top point-holder, top servant) gets **$1,500** more. Then the next war is announced.
+3. **Results (Saturday):** each category ranks the factions (3, 2 and 1 points). **The most points wins.** Everyone who helped is paid by their faction's place: **$2,000 / $1,000 / $500**. The top player in each category (top killer, top earner, top point-holder, top servant) gets **$1,500** more. Everyone who helped the **winning faction** also gets into the [Winner's Club](#winners-club) until the next war's winners take over. Then the next war is announced.
+
+**How do I know what I got?** The results are announced to everyone in chat and in the **Event Updates** thread in #events. You also get **your own message** listing exactly what you received (your place prize, any category bonus, Winner's Club access) and the total added to your balance. If you were offline when the war ended, it shows the next time you log in. `/event results` shows who got what in the last war, and the same list is posted in the **Event Updates** thread.
+
+**Records:** every war counts toward the all-time records: wars won by each faction, the players with the most wars won, and the best in each category. See them with `/event records`, on the **Faction War Records** board at [The Oasis](#things-to-do-at-the-oasis), and on the board in #events on Discord.
 
 Points stay with the faction you earned them for.
 
@@ -1157,8 +1204,11 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/stat` | [Stats](#stats) for you, other players or the server |
 | `/event` | What the [Weekly Event](#weekly-events) is, when, and the live standings |
 | `/event me`, `/event top`, `/event points` | Your own [Faction War](#faction-war) score, the top 5 players in each category, and who holds each [Control Point](#control-points) (with distance) |
+| `/event results` | The last [Faction War](#faction-war): who got what, by faction (prize money, bonuses, Winner's Club) |
+| `/event records` | The all-time [Faction War](#faction-war) records: wars won by each faction, the players with the most wars won, the best of each category, and your own totals |
 | `/fart` | 💨 Exactly what it sounds like (30-second cooldown) |
 | `/bounties` | Today's [Daily Bounties](#things-to-do-at-the-oasis) and your progress |
+| `/keys` | The crate keys you hold (Bounty, Champion's, Stolen), where each one opens and how to earn it |
 | `/fortune` | Madame Zora reads your fortune (once a day) |
 | `/links` | Links to the wiki, the live map and Discord (or `/wiki`, `/map`, `/discord`). Clickable on Java; on Bedrock you get the address to type plus a pop-up |
 
