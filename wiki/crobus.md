@@ -380,7 +380,7 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
 - Three little **Oasis huts** sit at the south edge of The Oasis, each with a bed, a barrel, a crafting table and a furnace.
 - **Warped homes:** three fungus houses on the Warped Forest side of The Oasis (around 42 -202, 46 -224 and 41 -190), with warped wood walls, a wart-cap roof, shroomlights and a bed.
 - **Wandering Merchant:** he walks a loop around The Oasis (the plaza, the Warped Forest side, the huts and over the bridge to the Practice Area), so you'll run into him all over. Click him for his shop: 6 to 10 wares a day (ender pearls, name tags, saddles, XP bottles and now and then rare finds like a Totem, Heart of the Sea or a Trident). Stock is limited, shared by everyone, sometimes sold out, and restocks every day at midnight.
-- **Disposal and Repair signs:** floating labels point out the Disposal sign near the Wandering Merchant and the Repair sign near Tarl. Click either sign to use it.
+- **Disposal and Repair signs:** floating labels point out the Disposal sign near the Wandering Merchant and the Repair sign near Tarl. Click either sign to use it. `/disposal` opens the same bin from anywhere.
 - **Happy Harvest Farmer:** just east of the harvest corner. His DeluxeMenus market has 6 to 10 rotating crops and foods, with shared stock and demand that restock at midnight. Trade 16 items at a time; he only buys and sells from sunrise to sunset. Player sales pay the Server Shop's listed sell rates.
 - **Cozy spots** to hang out:
   - a **campfire circle** with log benches on the west beach, by the Wishing Well
@@ -1202,6 +1202,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/msg <player> <message>` | Private message (`/r` replies) |
 | `/chattoggle` (or `/deafen`) | Hide other players' chat messages, or show them again. Private messages, announcements and events still show, and it stays on until you turn it back |
 | `/itemname <name>` | Rename the item in your hand without XP; use color and formatting codes such as `/itemname &b&lOcean Sword`, including `&k` for obfuscated text. `/itemname` clears its custom name |
+| `/disposal` | Open a bin to throw away items you don't want, from anywhere (same as the Disposal sign at the Oasis) |
 | `/sit`, `/lay`, `/crawl` | Sit, lie down or crawl anywhere |
 | `/reportmenu` | Pick an online player to report to staff (or `/report <player>`) |
 | `/suggest [<idea>]`, `/suggest status` | Open the Suggestion Box menu, or preview an idea before posting it; check your latest submission |
