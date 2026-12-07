@@ -153,6 +153,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Bubblegum** and **Blueberry** | Two axolotls, one pink and one blue, in the Oasis water. They swim around at night and sleep on the bottom by day, like real axolotls. Look at them up close to see their names. |
 | **Barnaby** | A villager who strolls around The Oasis by day and sleeps in one of the Oasis huts on the south edge at night. He has nothing to trade. |
 | **Shelly**, **Sheldon**, **Tank**, **Pebble**, **Mossy** and **Squirt** | The six Oasis turtles, in and around the lily pad lake. Look at one up close to see which it is. |
+| **Glow squids** | Four of them, in the deep water by the lily pad lake. Dive down to see them glow. |
 
 #### Practice Area
 `/warp practice`
