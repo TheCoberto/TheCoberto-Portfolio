@@ -597,7 +597,7 @@ In game, every big moment shows **on your screen with a sound**: an event coming
 2. **Battle (Monday to Saturday):** **switching, leaving and rejoining factions are locked**, but players who have never had a faction can still make their first choice. Four things count for your faction:
    - ⚔️ **Kills** of players from other factions
    - 💰 **Money earned** (jobs, selling, shops, Daily Bounties and Parkour prizes; DailyRewards, `/pay` transfers and Essentials `/eco give` or `/eco set` command grants don't count)
-   - 🚩 **Control Point time**: every second your faction holds a [Control Point](#control-points)
+   - 🚩 **Control Point time**: every second your faction holds a [Control Point](#control-points). For your own score, the Fighters who capture a point earn its time for as long as the faction holds it, and standing in a held point's ring counts too
    - 🛠️ **Service**: **10** for each [Daily Bounty](#things-to-do-at-the-oasis) you finish, and **1** for each hostile mob you kill (up to 100 a day; mobs from spawners don't count). **Peaceful players can help here too.**
 3. **Results (Saturday):** each category ranks the factions (3, 2 and 1 points). **The most points wins.** Everyone who helped is paid by their faction's place: **$2,000 / $1,000 / $500**. The top player in each category (top killer, top earner, top point-holder, top servant) gets **$1,500** more. Everyone who helped the **winning faction** also gets into the [Winner's Club](#winners-club) until the next war's winners take over. Then the next war is announced.
 
