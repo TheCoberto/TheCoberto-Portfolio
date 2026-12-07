@@ -1005,7 +1005,7 @@ When you die, your items go into a **grave** where you died instead of spilling 
 ## Dangers of the Wild
 
 ### Out in the World
-- **Loot Crates** are hidden around the map. Open one for random loot; finding an Elytra or Heavy Core is announced to everyone. They sparkle, so watch for it. **Holiday Crates** show up for the holidays, and **Spooky Crates** too.
+- **Loot Crates** are hidden around the map. Open one for random loot; finding an Elytra or Heavy Core is announced to everyone. They sparkle, so watch for it, and looking at one from up close shows its name. **Holiday Crates** show up for the holidays, and **Spooky Crates** too.
 - **Prank Buttons** are out in the wild. Push one at your own risk. They can't be broken or taken.
 - **Skeletons** aren't always just skeletons. See [Skeleton Variants](#skeleton-variants).
 - **Something watches you in the dark.** See [Whispers of the Void](#whispers-of-the-void).
