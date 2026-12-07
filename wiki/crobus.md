@@ -252,6 +252,7 @@ Not sure? Start with the lower trust level. Giving `/trust` to the wrong player 
 - They **can't leash or unleash** mobs standing in your claim.
 - **Books on lecterns** can be read by anyone but taken by nobody but you.
 - **Every block is logged.** If something in your claim gets broken anyway, tell staff: they can see who did it and roll it back.
+- **TNT can't damage a claim.** TNT explodes on this server, but it only breaks blocks **underground and outside claims**, so it's a mining tool, not a griefing one. It doesn't break anything above sea level, in a claim, at The Oasis, the faction HQs, the Control Points or the arenas, and it **doesn't hurt players**. TNT minecarts and creepers still don't explode.
 
 **Building in someone else's claim:** you can't place blocks in a claim you're not trusted in. You keep the block, and a message above your hotbar says whose land it is. Ask the owner to `/trust` you.
 
