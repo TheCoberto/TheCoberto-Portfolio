@@ -573,6 +573,7 @@ Courses near The Oasis pay money when you reach the finish. Step on the start to
 #### Parkour Rules
 - **Prize cooldown**: you can win each course's prize once every **hour**. You can still run it as often as you like.
 - **On a course**: no flying ([Flight Tokens](#special-items) don't work, and starting a course turns token flight off), most commands are blocked, and mobs can't hurt you.
+- **Course tools**: on a course your hotbar holds tools to go back to the last checkpoint, hide other players, leave and restart. Hold one and press use (right-click, left trigger, or touch and hold).
 - `/pa leave` quits the course you're on.
 - Finishing a course is announced to everyone, with your time.
 
