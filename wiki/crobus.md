@@ -328,7 +328,7 @@ If your inventory is full, the rest of the kit drops at your feet.
 | Diamond Chestplate | $500 | $33 |
 | Trident | $5,000 | $300 |
 
-Worn-out gear? Use the **Repair** sign next to Tarl.
+Worn-out gear? Use the **Repair** sign next to Tarl: hold the item and click the sign. It costs **$2,000** and fully repairs it, enchantments and all. (The Shiv and the Bootleg Elytra can't be repaired, there or anywhere.)
 
 #### Magic Shop
 A rotating shop with rare items that changes completely **every hour**. If you see something you want, grab it before it's gone. Some finds: a 3-minute **Haste Potion** ($75), **Golden Apples** ($120), an **Enchanted Golden Apple** ($20,000), enchanted books like **Mending** ($6,000), and for the big savers, **spawners** and Notch's Head.
