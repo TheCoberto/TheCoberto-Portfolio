@@ -150,6 +150,8 @@ Click an NPC to talk to it. Some open a menu.
 | **Professor Pippin** | On a hanging garden tower. Click him for a theory about the stars and the End portal. |
 | **Oasis Guard** | Keeps an eye on the plaza. |
 | **Splash** | A dolphin who swims all around the Oasis water and leaps out with a splash now and then. Look at him up close to see his name. |
+| **Bubblegum** and **Blueberry** | Two axolotls, one pink and one blue, in the Oasis water. They swim around at night and sleep on the bottom by day, like real axolotls. Look at them up close to see their names. |
+| **Barnaby** | A villager who strolls around The Oasis by day and sleeps in one of the Oasis huts on the south edge at night. He has nothing to trade. |
 
 #### Practice Area
 `/warp practice`
@@ -371,7 +373,7 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
 - **Bounty Chest**: just north of the bounty board, under the tree. Finish **all three** bounties in a day to earn a **Bounty Key** (kept on your account, so it can't be lost or traded; one a day). Right-click the chest to open it, left-click to see the prizes: $250, $400 or $600, 16 XP bottles, 16 golden carrots, 8 ender pearls, 3 diamonds, a name tag, and rarely an Unbreaking III book, the otherside music disc or a Trident.
 - **Wishing Well** on the west beach: click the water to toss in $10 and make a wish. Usually nothing happens... but sometimes you get a little money back, a snack or a golden apple, and once in a while **$150** (the whole server hears about it).
 - **Madame Zora**, by the well, reads your fortune once a day (`/fortune`). Sometimes the spirits grant you Luck.
-- **The Bard** plays a tune if you talk to him, **Pepper Pete** on the Market dock has fishing tips, and **Sleepy Pete** by the campfire has sleepy one-liners. Keep an eye out for **Splash** the dolphin and the **tropical fish** all over the Oasis water.
+- **The Bard** plays a tune if you talk to him, **Pepper Pete** on the Market dock has fishing tips, and **Sleepy Pete** by the campfire has sleepy one-liners. Keep an eye out for **Splash** the dolphin, the axolotls **Bubblegum** and **Blueberry**, and the **tropical fish** all over the Oasis water, and for **Barnaby** the villager out on a stroll.
 - At night, **fireflies** glow over the lake.
 - Three little **Oasis huts** sit at the south edge of The Oasis, each with a bed, a barrel, a crafting table and a furnace.
 - **Warped homes:** three fungus houses on the Warped Forest side of The Oasis (around 42 -202, 46 -224 and 41 -190), with warped wood walls, a wart-cap roof, shroomlights and a bed.
