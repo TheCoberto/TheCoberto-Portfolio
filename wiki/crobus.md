@@ -66,7 +66,7 @@ Pick what sounds fun; you don't have to do everything. `/spawn` brings you back 
 - [ ] **Visit the Wandering Merchant:** find him walking around The Oasis for rotating wares and limited shared stock.
 - [ ] **Check Happy Harvest Farmer:** his crop and food offers rotate daily, with shared stock. He trades during Minecraft daytime.
 - [ ] **Visit Brann the Armorer:** next to Tarl's forge, he has new weapons and armor every day (sometimes a Trident!) and buys a few pieces too. He trades during Minecraft daytime. See [Brann's Armory](#branns-armory).
-- [ ] **Check today's stock from home:** the **🛒 Shop Updates** thread in Discord's #market posts what the Merchant, Brann and the Farmer are selling each day, plus any price changes.
+- [ ] **Check today's stock from home:** Discord's #market has one message each for the Merchant, Brann and the Farmer that always shows what they're selling today. Price changes post in the **🛒 Shop Updates** thread.
 - [ ] **Grab a daily kit:** `/shop` → **Kit Shop**. The Farmer, Miner, Builder and Explorer kits can each be bought once a day. See [Kit Shop](#kit-shop).
 - [ ] **Sell spare XP:** `/xptrader` or `/sellxp` pays $10 per level, up to 50 levels a day. Keep enough for enchanting.
 - [ ] **Thank someone:** `/rep` lets you commend an online player once every 24 hours; the same person can be thanked once every 7 days.
@@ -1141,7 +1141,7 @@ It can also show up out of nowhere. If chat says you're being **watched from abo
 Use `/map` or `/livemap` to open the BlueMap link. The map selector includes the Overworld, Nether, End, **Minigames**, **VIP Lounge**, **Hall of Fame** and **Winner's Club**.
 
 ### Discord
-In-game chat and the Discord chat channel are linked, so you can talk to players from your phone. Discord also has the Kingdom Board (factions and clans), the Market (a live market board, a **Shop Updates** thread for new items, price changes and the daily stock of the Wandering Merchant, Brann and the Happy Harvest Farmer, and a **Transactions** thread with trades, drinks, songs, big slot wins and successful Portal Paws purchases), the Leaderboard, and the live map link. The same rules apply in both places.
+In-game chat and the Discord chat channel are linked, so you can talk to players from your phone. Discord also has the Kingdom Board (factions and clans), the Market (a live market board, one message each for the Wandering Merchant, Brann and the Happy Harvest Farmer showing today's stock, a **Shop Updates** thread for new items and price changes, and a **Transactions** thread with trades, drinks, songs, big slot wins and successful Portal Paws purchases), the Leaderboard, and the live map link. The same rules apply in both places.
 
 **Link your account:** type `/discord link` in game, then paste the code in **#link-your-account** on Discord. The code is deleted after a few seconds; you stay linked. You get **$1,000** once, and your faction's Discord role, which opens your faction's private channels. If you switch factions, your role switches too. Java and Bedrock players can both link.
 
