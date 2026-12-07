@@ -626,7 +626,7 @@ Three permanent arenas around the world, each with its own look and a beacon in 
 - **Peaceful players and newbies can't capture.**
 
 #### Crate Drop
-Every Saturday a new set of crates is hidden on solid ground around the world (never in anyone's claim). In **October** some are **Spooky Crates** (pumpkins), in **November** a mix of Spooky and **Holiday Crates**, and in **December and January** Holiday Crates. Holiday Crates are full-size red and gold wrapped presents with a soft sparkle around them (on Java, accept the server resource pack to see the present; without it they are a sparkling red block). Holiday and Spooky Crates count double for the week's top crate hunter, posted in #events.
+Every Saturday a new set of crates is hidden on solid ground around the world (never in anyone's claim). In **October** some are **Spooky Crates** (pumpkins), in **November** a mix of Spooky and **Holiday Crates**, and in **December and January** Holiday Crates. Every crate has a soft sparkle around it so you can spot it. Holiday Crates are full-size red and gold wrapped presents, ordinary Crates are wooden loot crates and Spooky Crates are haunted ones (on Java, accept the server resource pack to see these looks; without it they are a red block, a barrel and a carved pumpkin, still sparkling). Holiday and Spooky Crates count double for the week's top crate hunter, posted in #events.
 
 ### Minigames
 All the minigames are in their own world, with their own inventory: you arrive empty-handed and get your survival gear back when you leave. Talk to the **Minigames** NPC at The Oasis (on the sand island next to Warps), or use `/minigameshub`, to visit the central hub. Use the game selector sign, the Game Menu compass, or `/minigames` to pick a game; direct game commands still take you straight to that game's lobby. After a round you stay at the game lobby for a rematch. Leaving a game takes you to the hub; `/minigamesleave`, the hub's exit sign or **Leave Minigames** in the Game Menu compass at the hub returns you to where you entered from, or spawn if no return location was saved. Falling into the void sends you back to the hub. Winners get **$100**, for the first **5 minigame wins a day** (all games together).
@@ -1000,7 +1000,7 @@ When you die, your items go into a **grave** where you died instead of spilling 
 ## Dangers of the Wild
 
 ### Out in the World
-- **Loot Crates** are hidden around the map. Open one for random loot; finding an Elytra or Heavy Core is announced to everyone. **Holiday Crates** show up for the holidays, and **Spooky Crates** too.
+- **Loot Crates** are hidden around the map. Open one for random loot; finding an Elytra or Heavy Core is announced to everyone. They sparkle, so watch for it. **Holiday Crates** show up for the holidays, and **Spooky Crates** too.
 - **Prank Buttons** are out in the wild. Push one at your own risk. They can't be broken or taken.
 - **Skeletons** aren't always just skeletons. See [Skeleton Variants](#skeleton-variants).
 - **Something watches you in the dark.** See [Whispers of the Void](#whispers-of-the-void).
