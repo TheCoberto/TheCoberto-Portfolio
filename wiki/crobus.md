@@ -109,7 +109,7 @@ The heart of the server, where everyone starts.
 - **Parkour**: the Puddle, Deep End and Fred courses pay money when you finish. See [Parkour](#parkour).
 - **Beverage Stand**: the bartender sells Mugs ($25), Milk, Honey and Strength, and the fountain pours any drink into an empty Mug. See [Drinks](#drinks).
 - **Soda Machine**: Soda, Strong Soda and Extended Soda.
-- **The Hungry Camel**: on the lake shore just north of the [Market District](#market-district) (around 174 64 -274). 80 seats, a serving bar, a working kitchen (smokers, furnaces, crafting tables), and a lakeside patio with umbrella tables and a fire pit. The **Bartender** and **Waiter** sell drinks; see [Drinks](#drinks).
+- **The Hungry Camel** (`/warp restaurant`): on the lake shore just north of the [Market District](#market-district) (around 174 64 -274). 80 seats, a serving bar, a working kitchen (smokers, furnaces, crafting tables), and a lakeside patio with umbrella tables and a fire pit. The **Bartender** and **Waiter** sell drinks; see [Drinks](#drinks).
 - **Music Selector**: pay to queue a song for everyone nearby: any music disc, or one of 70 tracks from the game's own soundtrack (Sweden, Aria Math, Wet Hands and more). The soundtrack ones need the server resource pack, which the server offers when you join. Chat tells everyone nearby what was queued and what's playing, and where ("Now playing Sweden in The Oasis"). There's another one in the [VIP Lounge](#vip-lounge).
 - **XP Trader**: sell your XP levels for $10 each, up to 50 a day. See [XP Trader](#xp-trader).
 - **Community Chests**: shared chests anyone can open. Take what you need and leave spare items for other players. Please don't empty them or fill them with junk.
@@ -239,6 +239,16 @@ Claims cost **claim blocks**: one per block of ground, so a 10×10 claim uses 10
 You can drag a corner inward the same way to shrink a claim, and you get those blocks back. To protect a second spot, just make a new claim there. Deleting a claim with `/abandonclaim` refunds all of its blocks.
 
 **Tip:** right-click the ground with a **stick** to see the borders of any claim near you, and whose it is.
+
+#### Naming Your Claim
+Give your claim a name and everyone who walks into it sees the name in big letters across their screen, with "*your name*'s claim" underneath.
+
+- Stand in your claim and type **`/claimname <name>`**, like `/claimname The Compound`. It's free.
+- Names can be up to **24 characters**. Colour codes work and don't count towards the limit: `/claimname &bThe &cCompound`.
+- **`/claimname clear`** removes the name, and `/claimname` on its own shows the current one.
+- Only the claim's owner can name it. A claim with no name shows nothing.
+
+Keep names friendly: the [rules](#rules) apply, and staff can remove a name.
 
 #### Trusting Players
 | Command | What they can do |
@@ -1280,6 +1290,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/trustlist` | Who's trusted in the claim you're standing in |
 | `/claimslist` | Your claims and how many claim blocks you have left |
 | `/abandonclaim` | Delete the claim you're standing in |
+| `/claimname <name>`, `/claimname clear` | [Name the claim](#naming-your-claim) you're standing in, shown to everyone who walks in |
 | `/buyclaimblocks <amount>` | Buy claim blocks at $25 each (see [Expanding Your Claim](#expanding-your-claim)) |
 | `/clan` | [Clan](#clans) menu: make, join and manage clans |
 | `/clan home`, `/clan home set` | Go to your [clan](#clans) home; leaders set or move it (once a week) |
