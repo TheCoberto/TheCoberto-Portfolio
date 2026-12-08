@@ -103,12 +103,13 @@ The heart of the server, where everyone starts.
 - **End portal**: the main end-stone area around it has a Soul Sand Valley biome, while remaining in the Overworld.
 - **Oasis Kitchen and Pantry**: an open kitchen beside the Oasis Library, with two furnaces, a smoker, a campfire and a crafting table. Bring food and fuel; the two pantry chests are shared, not private, and don't restock automatically.
 - **Portal Paws**: the warped-wood pet shop beside the Oasis Nether garden; its entrance faces east toward the Oasis. Ring the counter bell for [pet adoptions and supplies](#pets).
-- **Happy Harvest barn**: a red-timber barn beside the Farmer, with hay stacks, a crafting table, composter and an empty shared barrel. Its entrance faces east toward the jungle. The barrel is not private storage and doesn't restock. The Farmer's original trading spot and daytime opening hours are unchanged.
+- **Happy Harvest barn**: a red-timber barn beside the Farmer, with hay stacks, a crafting table, composter and an empty shared barrel. Its entrance faces east toward the jungle. The barrel is not private storage and doesn't restock. Three small farm plots sit around it: a veggie patch with a little pond, a fenced pumpkin patch and a raised bed (decoration, not for harvesting). The Farmer's original trading spot and daytime opening hours are unchanged.
 - **Mystical Slots**: Slot Machines with Low Risk ($100) and High Roller ($10,000) bets. See [Mystical Slots](#mystical-slots).
 - **Blackjack Table**: beside Mystical Slots. Choose a $150 or $15,000 wager; see [Oasis Blackjack](#oasis-blackjack).
 - **Parkour**: the Puddle, Deep End and Fred courses pay money when you finish. See [Parkour](#parkour).
 - **Beverage Stand**: the bartender sells Mugs ($25), Milk, Honey and Strength, and the fountain pours any drink into an empty Mug. See [Drinks](#drinks).
 - **Soda Machine**: Soda, Strong Soda and Extended Soda.
+- **The Hungry Camel**: on the lake shore just north of the [Market District](#market-district) (around 174 64 -274). 80 seats, a serving bar, a working kitchen (smokers, furnaces, crafting tables), and a lakeside patio with umbrella tables and a fire pit. The **Bartender** and **Waiter** sell drinks; see [Drinks](#drinks).
 - **Music Selector**: pay to queue a song for everyone nearby: any music disc, or one of 70 tracks from the game's own soundtrack (Sweden, Aria Math, Wet Hands and more). The soundtrack ones need the server resource pack, which the server offers when you join. Chat tells everyone nearby what was queued and what's playing, and where ("Now playing Sweden in The Oasis"). There's another one in the [VIP Lounge](#vip-lounge).
 - **XP Trader**: sell your XP levels for $10 each, up to 50 a day. See [XP Trader](#xp-trader).
 - **Community Chests**: shared chests anyone can open. Take what you need and leave spare items for other players. Please don't empty them or fill them with junk.
@@ -131,6 +132,9 @@ Click an NPC to talk to it. Some open a menu.
 | **XP Trader** | Opens the [XP Trader](#xp-trader): sell XP levels for money. |
 | **Farmer** | By the Happy Harvest stand. Opens a DeluxeMenus market for rotating crops and food; trades are open from sunrise to sunset. |
 | **Barkeep** and **Waiter** | Open the Beverage Stand menu. See [Drinks](#drinks). |
+| **Bartender** and **Waiter** (The Hungry Camel) | Open the same Beverage Stand menu, at the restaurant's bar and in its dining hall. |
+| **Chef** and **Cook** | Run The Hungry Camel's kitchen. They only talk. |
+| **Restaurant customers** | Villagers who eat at The Hungry Camel's tables by day; at night the regulars sit at the bar and by the fire pit. Click one for a line. |
 | **Azure**, **Verdant**, **Crimson** | The faction leaders. Each greets you with their faction's motto. Click one to see that faction and its members, or to join it. See [Factions](#factions). |
 | **Royal Guards** | Guard The Oasis. One points the way to the Treehouse Clan. |
 | **Judy** | Hangs out by the parkour and heckles your jumps. |
@@ -385,6 +389,7 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
 - **Happy Harvest Farmer:** just east of the harvest corner. His DeluxeMenus market has 6 to 10 rotating crops and foods, with shared stock and demand that restock at midnight. Trade 16 items at a time; he only buys and sells from sunrise to sunset. Player sales pay the Server Shop's listed sell rates.
 - **Cozy spots** to hang out:
   - a **campfire circle** with log benches on the west beach, by the Wishing Well
+  - the **fire pit and patio** at The Hungry Camel, on the lake shore north of the Market District
   - **Mittens' memorial** on the sand at the north-west edge, near the Treehouse entrance: an oak tree with three benches around it, a small pond with a lily pad, and a sign that reads "RIP Mittens". Mittens was the cat of **The Compound**, one of the three factions of the Broken Crown war: [read the story](wiki.html?w=legacy#the-compound-and-mittens)
   - a **hammock and picnic corner** between the huts
   - **lantern posts** and a bench along the south path, and a **flower garden** with beehives
