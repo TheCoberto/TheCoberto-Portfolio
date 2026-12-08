@@ -1170,6 +1170,7 @@ Tamed wolves, cats, parrots and other pets get extra care here.
 - **`/pets`** (or `/pet`, `/mypets`) opens a menu of **all your pets**, wherever they are.
 - **Sneak and double-click your pet** to open that pet's menu.
 - **Give a pet away:** type **`/givepet <player>`**, then right-click your pet. It now belongs to them. Changed your mind? **`/givepet cancel`**.
+- **Lost a pet?** Type **`/petrevive`** to see your dead pets, then **`/petrevive <number>`** to bring one back beside you for **$2,500**. It returns with its name, look and settings, at full health, and you only pay once it's back. Stand in a clear spot first. (The `/pets` menu can also revive a pet for a Nether Star.)
 
 - **Wolves stay out of creeper fights**: they won't attack creepers, so they won't get blown up next to you.
 - Cats don't chase monsters, so they stay put in your base.
@@ -1236,6 +1237,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/viplounge` | The [VIP Lounge](#vip-lounge) (VIPs only; `/viplounge leave` to go back) |
 | `/pets` | Menu of all your [pets](#pets) |
 | `/petshop` | Open [Portal Paws](#pets) while inside the Oasis pet shop |
+| `/petrevive`, `/petrevive <number>` | List your dead [pets](#pets), or bring one back for $2,500 |
 | `/givepet <player>`, `/givepet cancel` | Give a [pet](#pets) away: type it, then right-click the pet |
 | `/halloffame` | The [Hall of Fame](#hall-of-fame) (everyone) |
 | `/winnersclub` | The [Winner's Club](#winners-club) (event winners only) |
