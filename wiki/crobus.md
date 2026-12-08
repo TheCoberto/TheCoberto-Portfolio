@@ -249,8 +249,11 @@ Give your claim a name and everyone who walks into it sees the name in big lette
 - **`/claimname color <colour>`** colours the whole name: `/claimname color red`, `dark blue`, `pink`, `aqua` and so on (16 colours; `/claimname color clear` goes back to gold).
 - **`/claimname subcolor <colour>`** does the same for the line underneath, which is grey otherwise.
 - **`/claimname size <big|small|tiny>`** picks how loud it is. **Big** fills the screen. **Small** shows the name in the smaller line below, with your subtitle above the hotbar. **Tiny** only shows a line above the hotbar.
+- **`/claimname subsize <small|tiny|off>`** moves the line underneath: **small** is right under the name, **tiny** is above the hotbar, **off** hides it.
 - **`/claimname clear`** removes the name and everything set on it, and `/claimname` on its own shows the current settings.
 - Only the claim's owner can name it. A claim with no name shows nothing.
+
+Rather not see them? **`/claimtitles`** turns claim titles off for you, and on again.
 
 Keep names friendly: the [rules](#rules) apply, and staff can remove a name.
 
@@ -1294,7 +1297,8 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/trustlist` | Who's trusted in the claim you're standing in |
 | `/claimslist` | Your claims and how many claim blocks you have left |
 | `/abandonclaim` | Delete the claim you're standing in |
-| `/claimname <name>`, `/claimname subtitle <text>`, `/claimname color <colour>`, `/claimname subcolor <colour>`, `/claimname size <size>`, `/claimname clear` | [Name the claim](#naming-your-claim) you're standing in, shown to everyone who walks in |
+| `/claimname <name>`, `/claimname subtitle <text>`, `/claimname color <colour>`, `/claimname subcolor <colour>`, `/claimname size <size>`, `/claimname subsize <size>`, `/claimname clear` | [Name the claim](#naming-your-claim) you're standing in, shown to everyone who walks in |
+| `/claimtitles` | Turn [claim name](#naming-your-claim) titles off or on for yourself |
 | `/buyclaimblocks <amount>` | Buy claim blocks at $25 each (see [Expanding Your Claim](#expanding-your-claim)) |
 | `/clan` | [Clan](#clans) menu: make, join and manage clans |
 | `/clan home`, `/clan home set` | Go to your [clan](#clans) home; leaders set or move it (once a week) |
