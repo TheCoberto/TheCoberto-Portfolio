@@ -393,6 +393,14 @@ Factions earn rewards for joining, winning battles and being the wealthiest:
 
 Follow the war in the **war-ledger** and **scoreboards** Discord channels.
 
+#### The Compound and Mittens
+
+**The Compound** was three strong: **Kin**, **Nicko** and their third member, **Mittens**, a cat. Their base was **The Compound tower**.
+
+Mittens was lost in the war. During a pillage of the tower, **Navy** of Cobertica killed Mittens, and then blew the whole tower up.
+
+Mittens is not forgotten. In the [Kingdom of Crobus](wiki.html#things-to-do-at-the-oasis), the kingdom that rose after the war, a memorial stands at The Oasis: an oak tree, three benches, a small pond with a lily pad, and a sign that reads "RIP Mittens".
+
 ### Bounties
 
 Justice, revenge and coin are all part of the game.

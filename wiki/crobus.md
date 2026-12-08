@@ -385,7 +385,7 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
 - **Happy Harvest Farmer:** just east of the harvest corner. His DeluxeMenus market has 6 to 10 rotating crops and foods, with shared stock and demand that restock at midnight. Trade 16 items at a time; he only buys and sells from sunrise to sunset. Player sales pay the Server Shop's listed sell rates.
 - **Cozy spots** to hang out:
   - a **campfire circle** with log benches on the west beach, by the Wishing Well
-  - **Mittens' memorial** on the sand at the north-west edge, near the Treehouse entrance: an oak tree with three benches around it, a small pond with a lily pad, and a sign that reads "RIP Mittens"
+  - **Mittens' memorial** on the sand at the north-west edge, near the Treehouse entrance: an oak tree with three benches around it, a small pond with a lily pad, and a sign that reads "RIP Mittens". Mittens was the cat of **The Compound**, one of the three factions of the Broken Crown war: [read the story](wiki.html?w=legacy#the-compound-and-mittens)
   - a **hammock and picnic corner** between the huts
   - **lantern posts** and a bench along the south path, and a **flower garden** with beehives
   - a **reading deck** over the lake next to the sand causeway, with bookshelves and a lectern (the Oasis's chiseled bookshelves are decoration: their books can't be taken)
