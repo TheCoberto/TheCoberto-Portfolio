@@ -134,7 +134,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Barkeep** and **Waiter** | Open the Beverage Stand menu. See [Drinks](#drinks). |
 | **Bartender** and **Waiter** (The Hungry Camel) | Open the same Beverage Stand menu, at the restaurant's bar and in its dining hall. |
 | **Chef** and **Cook** | Run The Hungry Camel's kitchen. They only talk. |
-| **Restaurant customers** | Villagers who eat at The Hungry Camel's tables by day; at night the regulars sit at the bar and by the fire pit. Click one for a line. |
+| **Restaurant customers** | Six townsfolk who sit and eat at The Hungry Camel's tables by day; at night six villager regulars gather at the bar and by the fire pit. Click one for a line. |
 | **Azure**, **Verdant**, **Crimson** | The faction leaders. Each greets you with their faction's motto. Click one to see that faction and its members, or to join it. See [Factions](#factions). |
 | **Royal Guards** | Guard The Oasis. One points the way to the Treehouse Clan. |
 | **Judy** | Hangs out by the parkour and heckles your jumps. |
@@ -245,7 +245,8 @@ Give your claim a name and everyone who walks into it sees the name in big lette
 
 - Stand in your claim and type **`/claimname <name>`**, like `/claimname The Compound`. It's free.
 - Names can be up to **24 characters**. Colour codes work and don't count towards the limit: `/claimname &bThe &cCompound`.
-- **`/claimname clear`** removes the name, and `/claimname` on its own shows the current one.
+- **`/claimname subtitle <text>`** swaps the line underneath for your own words, up to **40 characters**: `/claimname subtitle Trespassers will be fed`. `/claimname subtitle clear` puts "*your name*'s claim" back.
+- **`/claimname clear`** removes the name and its subtitle, and `/claimname` on its own shows the current ones.
 - Only the claim's owner can name it. A claim with no name shows nothing.
 
 Keep names friendly: the [rules](#rules) apply, and staff can remove a name.
@@ -1290,7 +1291,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/trustlist` | Who's trusted in the claim you're standing in |
 | `/claimslist` | Your claims and how many claim blocks you have left |
 | `/abandonclaim` | Delete the claim you're standing in |
-| `/claimname <name>`, `/claimname clear` | [Name the claim](#naming-your-claim) you're standing in, shown to everyone who walks in |
+| `/claimname <name>`, `/claimname subtitle <text>`, `/claimname clear` | [Name the claim](#naming-your-claim) you're standing in, shown to everyone who walks in |
 | `/buyclaimblocks <amount>` | Buy claim blocks at $25 each (see [Expanding Your Claim](#expanding-your-claim)) |
 | `/clan` | [Clan](#clans) menu: make, join and manage clans |
 | `/clan home`, `/clan home set` | Go to your [clan](#clans) home; leaders set or move it (once a week) |
