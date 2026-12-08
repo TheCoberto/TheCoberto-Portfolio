@@ -190,7 +190,7 @@ Home of the server's top player.
 ### Getting Around
 
 #### Warps and Spawn
-- `/warp <name>`: the [Locations](#locations) above. The Warps NPC at The Oasis (or `/warpmenu`) opens the **Warp Menu**: Oasis, Nether, The End, Practice Area, Shroomlands, Ice Bridge, Treehouse Clan Base, Market District, **Faction HQ** (your own faction's) and **VIP Lounge** (VIPs only).
+- `/warp <name>`: the [Locations](#locations) above. The Warps NPC at The Oasis (or `/warpmenu`) opens the **Warp Menu**: Oasis, Nether, The End, Practice Area, Shroomlands, Ice Bridge, Treehouse Clan Base, Market District, The Hungry Camel, **Faction HQ** (your own faction's), **Hall of Fame**, **VIP Lounge** (VIPs only) and **Winner's Club** (event winners only). Every place with a `/warp` name is in the menu; the last four have their own commands, not a `/warp` name.
 - `/spawn`: back to The Oasis.
 
 #### Homes
