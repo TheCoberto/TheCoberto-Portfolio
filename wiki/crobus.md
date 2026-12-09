@@ -134,7 +134,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Barkeep** and **Waiter** | Open the Beverage Stand menu. See [Drinks](#drinks). |
 | **Bartender** and **Waiter** (The Hungry Camel) | Open the same Beverage Stand menu, at the restaurant's bar and in its dining hall. |
 | **Chef** and **Cook** | Run The Hungry Camel's kitchen. They only talk. |
-| **Restaurant customers** | Six townsfolk who sit and eat at The Hungry Camel's tables by day; at night six villager regulars gather at the bar and by the fire pit. Click one for a line. |
+| **Restaurant customers** | Six townsfolk who sit and eat at The Hungry Camel's tables by day. At night a mixed crowd takes over: villager regulars on the bar stools and by the fire pit, with three townsfolk sitting among them. Click one for a line. |
 | **Azure**, **Verdant**, **Crimson** | The faction leaders. Each greets you with their faction's motto. Click one to see that faction and its members, or to join it. See [Factions](#factions). |
 | **Royal Guards** | Guard The Oasis. One points the way to the Treehouse Clan. |
 | **Judy** | Hangs out by the parkour and heckles your jumps. |
@@ -612,7 +612,7 @@ Something happens every week. Type `/event` any time to see what's on, the stand
 | Event | When | What |
 |---|---|---|
 | ⚔️ **Faction War** | All week: announced **Saturday 8 PM**, battle **Monday 8 PM to Saturday 8 PM** (Eastern) | The factions battle for the week. See below. |
-| 🎁 **Crate Drop** | Every **Saturday 8 PM** | Fresh crates are hidden around the world, up to about 1,500 blocks from The Oasis. Last week's unopened crates disappear. |
+| 🎁 **Crate Drop** | Every **Saturday 8 PM** | Fresh crates are hidden around the world, 150 to 600 blocks from The Oasis, never in or near anyone's claim, a faction HQ or the Market. Last week's unopened crates disappear. |
 | 🏆 **Minigame Tournament** | **Wednesday 8 PM**, 1 hour | One minigame or race, picked each week. Most wins, or fastest time for a race. |
 | 🏁 **Race Night** | **Friday 8 PM**, 1 hour | Ice Boat Racing, Elytra Rings or the Parkour Race. Fastest time wins. |
 
