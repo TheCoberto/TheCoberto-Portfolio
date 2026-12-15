@@ -1039,7 +1039,7 @@ When you die, your items go into a **grave** where you died instead of spilling 
 
 ### Winter Snowfall
 When the season comes, staff turn on **Snowfall** and the Kingdom gets a real winter.
-- **Where:** plains, sunflower plains, meadows, cherry groves, forests (flower, birch, dark, pale garden), taigas, windswept hills, swamps, mangrove swamps, rivers, beaches and stony shores. Deserts, savannas, jungles, badlands and oceans stay as they are.
+- **Where:** all of The Oasis, plus plains, sunflower plains, meadows, cherry groves, forests (flower, birch, dark, pale garden), taigas, windswept hills, windswept savannas, jungles, swamps, mangrove swamps, rivers, beaches, stony shores and lukewarm oceans. Deserts, regular savannas, badlands and the other oceans stay as they are.
 - **Snow piles up** when it storms, up to 3 layers deep. Grass and leaves look frosty.
 - **No ice mess:** water never freezes over in these biomes, so rivers, ponds and farms stay open. Ice you place yourself is fine.
 - **On Bedrock** the sky may still show rain, but the snow piles up for you all the same.
