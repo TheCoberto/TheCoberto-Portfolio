@@ -1035,6 +1035,15 @@ When you die, your items go into a **grave** where you died instead of spilling 
 - **Something watches you in the dark.** See [Whispers of the Void](#whispers-of-the-void).
 - **Some nights, so does the moon.** See [The Moon](#the-moon).
 - **Bosses**: very rarely, a creeper or skeleton in the overworld turns out to be the **Mutant Creeper** or the **Skeleton King**. See [Bosses](#bosses).
+- **Winter Snowfall**: in winter, snow falls in the plains, forests, taigas, hills, swamps and along rivers and beaches. See [Winter Snowfall](#winter-snowfall).
+
+### Winter Snowfall
+When the season comes, staff turn on **Snowfall** and the Kingdom gets a real winter.
+- **Where:** plains, sunflower plains, meadows, cherry groves, forests (flower, birch, dark, pale garden), taigas, windswept hills, swamps, mangrove swamps, rivers, beaches and stony shores. Deserts, savannas, jungles, badlands and oceans stay as they are.
+- **Snow piles up** when it storms, up to 3 layers deep. Grass and leaves look frosty.
+- **No ice mess:** water never freezes over in these biomes, so rivers, ponds and farms stay open. Ice you place yourself is fine.
+- **On Bedrock** the sky may still show rain, but the snow piles up for you all the same.
+- **When winter ends**, the snow left out in the open melts away over a few days near players. Snow under a roof and full snow blocks stay.
 
 ### Skeleton Variants
 About **1 in 3 skeletons** that spawns is a variant. Each one wears colored leather armor (which it doesn't drop) and shows its name when you look at it. Variants only drop their bonus loot and XP when a player kills them, and **Looting** boosts every variant drop. Their explosions don't break blocks, so your base is safe from Creeper Archers.
