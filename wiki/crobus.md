@@ -613,11 +613,17 @@ Something happens every week. Type `/event` any time to see what's on, the stand
 |---|---|---|
 | ⚔️ **Faction War** | All week: announced **Saturday 8 PM**, battle **Monday 8 PM to Saturday 8 PM** (Eastern) | The factions battle for the week. See below. |
 | 🎁 **Crate Drop** | Every **Saturday 8 PM** | Fresh crates are hidden around the world, 150 to 600 blocks from The Oasis, never in or near anyone's claim, a faction HQ or the Market. Last week's unopened crates disappear. |
-| 🏆 **Minigame Tournament** | **Wednesday 8 PM**, 1 hour | One minigame or race, picked each week. Most wins, or fastest time for a race. |
+| 🏆 **Minigame Tournament** | **Wednesday 8 PM**, 1 hour | One minigame or race, picked each week. Best score, fastest time or most wins, depending on the game. Playing alone works for most of them. |
 | 🏁 **Race Night** | **Friday 8 PM**, 1 hour | Ice Boat Racing, Elytra Rings or the Parkour Race. Fastest time wins. |
 
-The Tournament and Race Night pay the top 3 **$3,000, $1,500 and $750**. A win decided by the last opponent forfeiting doesn't count toward the Minigame Tournament, though it can still pay the normal minigame prize.
-The Minigame Tournament can also pick **Mob Arena, Prop Hunt, Death Tag or Turf Wars**, or any of the Race Night races. Each event avoids repeating its previous game; an already-announced event keeps its selection.
+The Tournament and Race Night pay the top 3 **$3,000, $1,500 and $750**. 
+
+**How the Minigame Tournament is scored:**
+- **Best score in the hour:** Thimble (points), Archery (points), Snake (apples), Block Party (rounds), TNT Run (seconds) and Mob Arena (wave). **Playing alone counts**, and so do rounds with others. You need at least 5 points in Thimble, 50 points in Archery, 5 apples in Snake, 3 rounds in Block Party, 20 seconds in TNT Run or wave 3 in Mob Arena.
+- **Fastest time:** Ice Boat Racing, Elytra Rings and the Parkour Race.
+- **Most wins:** Spleef, Sumo, Boxing, King of the Hill, PvP Arena, Prop Hunt, Death Tag and Turf Wars. These need an opponent, so they're only picked when at least 4 players were online at once during the last tournament. A win decided by the last opponent forfeiting doesn't count, though it can still pay the normal minigame prize.
+
+Each event avoids repeating its previous game; an already-announced event keeps its selection.
 
 In game, every big moment shows **on your screen with a sound**: an event coming up, the 15-minute reminder, the start, the winner, and new crates. The Faction War gets a **raid horn**, and a **10-second countdown** right before the battle begins.
 
@@ -632,7 +638,7 @@ In game, every big moment shows **on your screen with a sound**: an event coming
 
 **How do I know what I got?** The results are announced to everyone in chat and in the **Event Updates** thread in #events. You also get **your own message** listing exactly what you received (your place prize, any category bonus, Winner's Club access) and the total added to your balance. If you were offline when the war ended, it shows the next time you log in. `/event results` shows who got what in the last war, and the same list is posted in the **Event Updates** thread.
 
-**Records:** every war counts toward the all-time records: wars won by each faction, the players with the most wars won, and the best in each category. See them with `/event records`, on the **Faction War Records** board at [The Oasis](#things-to-do-at-the-oasis), and on the board in #events on Discord.
+**Records:** every war counts toward the all-time records: wars won by each faction, the players with the most wars won, and the best in each category. (The money earned record started over on December 23, 2026, when gambling and Parkour money stopped counting.) See them with `/event records`, on the **Faction War Records** board at [The Oasis](#things-to-do-at-the-oasis), and on the board in #events on Discord.
 
 Points stay with the faction you earned them for.
 
