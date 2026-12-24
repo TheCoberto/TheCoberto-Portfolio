@@ -625,7 +625,7 @@ In game, every big moment shows **on your screen with a sound**: an event coming
 1. **Prep (Saturday to Monday):** the war is announced. Gear up, and **switch factions now if you want**.
 2. **Battle (Monday to Saturday):** **switching, leaving and rejoining factions are locked**, but players who have never had a faction can still make their first choice. Four things count for your faction:
    - ⚔️ **Kills** of players from other factions
-   - 💰 **Money earned** (jobs, selling, shops, Daily Bounties and Parkour prizes; DailyRewards, `/pay` transfers and Essentials `/eco give` or `/eco set` command grants don't count)
+   - 💰 **Money earned** (jobs, selling, shops and Daily Bounties; slots and Blackjack winnings, Parkour prizes, DailyRewards, `/pay` transfers and Essentials `/eco give` or `/eco set` command grants don't count)
    - 🚩 **Control Point time**: every second your faction holds a [Control Point](#control-points). For your own score, the Fighters who capture a point earn its time for as long as the faction holds it, and standing in a held point's ring counts too
    - 🛠️ **Service**: **10** for each [Daily Bounty](#things-to-do-at-the-oasis) you finish, and **1** for each hostile mob you kill (up to 100 a day; mobs from spawners don't count). **Peaceful players can help here too.**
 3. **Results (Saturday):** each category ranks the factions (3, 2 and 1 points). **The most points wins.** Everyone who helped is paid by their faction's place: **$2,000 / $1,000 / $500**. The top player in each category (top killer, top earner, top point-holder, top servant) gets **$1,500** more. Everyone who helped the **winning faction** also gets into the [Winner's Club](#winners-club) until the next war's winners take over. Then the next war is announced.
@@ -696,7 +696,7 @@ Next to Spleef in the minigames world. Talk to the **Minigames** NPC at The Oasi
 - `/thimble join` puts you in line. The round starts 10 seconds later; anyone who joins before then plays too.
 - Take turns jumping off the diving board at the top of the tower into the pool below.
 - **Land in water**: that spot turns into your color of wool and you get **1 point**. Land in a one-block hole with no water next to it (a **thimble**) for **3 points**.
-- **Land on wool or miss the pool** (or wait more than 20 seconds) and you're out.
+- **Land on wool (even just the edge), land on the glass around the pool or miss the pool** (or wait more than 20 seconds) and you're out.
 - **Playing alone?** Keep jumping until you miss and try to beat your best score.
 - **With 2 players**: the player with the longest run of successful jumps wins. If the pool fills first, the player with more successful jumps wins; a tie is a draw. Thimble bonus points don't affect this duel.
 - **With 3 or more players**: the last one left wins **$100**. If the pool fills, the most points wins.
