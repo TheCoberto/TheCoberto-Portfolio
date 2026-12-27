@@ -29,7 +29,7 @@ Discord asks three questions when you join. All of them are optional, and you ca
 
 **2. What games do you like to play?**
 
-Survival, Shooters, Horror, Strategy, Simulation, Action/Adventure or RPG. Each one unlocks its [game channels](#channels).
+Survival, Shooters, Horror, Strategy, Simulation, Action/Adventure or RPG. Each one gives you a role that shows what you play. The [games forum](#channels) is open to everyone, whatever you pick.
 
 **3. What do you want notifications for?**
 
@@ -129,17 +129,11 @@ Most channels are open to everyone. The rest unlock when you pick a matching ans
 
 **Games**
 
-| Channels | Unlock them with |
-| --- | --- |
-| #grounded, #minecraft, #subnautica | Survival |
-| #call-of-duty, #deadlock, #overwatch | Shooters |
-| #dead-by-daylight, #phasmophobia | Horror |
-| #magic-the-gathering | Strategy |
-| #the-sims | Simulation |
-| #spyro | Action/Adventure |
-| #bethesda, #pokemon | RPG |
+| Channel | What it's for | Unlock it with |
+| --- | --- | --- |
+| #games | A forum with one post per game | Open |
 
-Minecraft, Dead by Daylight, Pokémon, Overwatch, Bethesda, Subnautica, Magic and Phasmophobia can also be picked one at a time.
+**Games with a post:** Bethesda Games, Call of Duty, Dead by Daylight, Deadlock, Grounded, Magic: The Gathering, Minecraft, Overwatch, Phasmophobia, Pokémon, Spyro, Subnautica and The Sims. Reply in any of them. Don't see your game? Ask a moderator to add it.
 
 **Voice**
 
@@ -183,6 +177,7 @@ Retired, but not forgotten.
 | #glitch-in-the-game | Game glitches |
 | #minecraft-server, #minecraft-support | The Minecraft server, before it got [its own Discord](wiki.html?w=crobus) |
 | #tatsu | Tatsu bot commands |
+| #minecraft, #overwatch, #pokemon and 10 more game channels | One channel per game (now posts in #games) |
 | Interesting Room | Voice channel |
 
 **From the Realm days:** #join-the-realm, #realm-chats, #realm-quest, #realm-level, #economy, #lore, #survival, #diplomacy, #player-council, #build-contest, #bean-buddies, #events, #mods and #chunes.
