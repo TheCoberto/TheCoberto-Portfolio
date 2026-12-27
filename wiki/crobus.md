@@ -901,7 +901,7 @@ Don't want to brew? The Oasis sells them. Drinks that cost $1,000 or more ask yo
 ### PvP: Peaceful or Fighter
 
 #### Choosing a Side
-- You choose when you first join. Change it any time with `/pvpmenu` or the shield in the faction menu.
+- You choose when you first join. Change it any time with `/pvpmenu` or the shield in the faction menu, or type `/pvp` to switch right away.
 - **Peaceful**: nobody can hurt you, and you can't hurt anyone. Costs a **$100 Civilian fee** every hour. If you can't pay it, you're switched to Fighter.
 - **Fighter**: you can fight other Fighters anywhere outside safe zones. No tax.
 - 1-minute cooldown between switches, and you can't switch mid-fight.
@@ -1247,7 +1247,8 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/whatsnew` | What's in the latest update |
 | `/sellxp` | Sell XP levels to the [XP Trader](#xp-trader) |
 | `/class` | Pick a [class](#classes) (you can change again after 5 minutes) |
-| `/pvpmenu` | [Peaceful or Fighter](#pvp-peaceful-or-fighter) |
+| `/pvp` | Switch between [Peaceful and Fighter](#pvp-peaceful-or-fighter) right away |
+| `/pvpmenu` | The [Peaceful or Fighter](#pvp-peaceful-or-fighter) menu |
 | `/servers` | Travel to our other servers. Bedrock players can go to the **Legacy Worlds**, our classic modded Bedrock worlds (`/legacy`); Java can't join them |
 | `/newbie disable` | Ends your [Newbie Protection](#newbie-protection) early (can't be undone) |
 | `/msg <player> <message>` | Private message (`/r` replies) |
