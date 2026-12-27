@@ -40,8 +40,8 @@ Survival, Shooters, Horror, Strategy, Simulation, Action/Adventure or RPG. Each 
 | Events/Giveaways | Eventee |
 | Vids | Maniac |
 | Trivia and Polls | Brainiac |
-| Music | Fancier |
-| Mod Updates | Modish |
+| Music Updates | Fancier |
+| Software Updates | Modish |
 | Stream Updates | Watch Party |
 | Chat Revive | Chat Revive |
 
@@ -78,7 +78,7 @@ Open a ticket in the [support channel](https://discord.com/channels/392590356895
 
 ### Channels
 
-Most channels are open to everyone. #this-just-in unlocks when you pick **World Affairs** in **Channels & Roles**, and the Dungeon is for supporters. 🔞 marks age-restricted channels.
+Most channels are open to everyone as soon as you join. #this-just-in unlocks when you pick **World Affairs** in **Channels & Roles**, and the Dungeon is for supporters. 🔞 marks age-restricted channels: Discord only shows them to adults.
 
 **Welcome and announcements**
 
@@ -96,7 +96,7 @@ Most channels are open to everyone. #this-just-in unlocks when you pick **World 
 | --- | --- |
 | #chatroom | General chat |
 | #media-share | Screenshots, memes, clips and artwork |
-| #would-you-rather 🔞 | The game of tough decisions |
+| #would-you-rather 🔞 | The game of tough decisions, with a new poll every Friday |
 | #arcade | Bot games |
 | #top-posts | Messages that got enough stars |
 
@@ -127,17 +127,16 @@ Most channels are open to everyone. #this-just-in unlocks when you pick **World 
 | Channel | What it's for | Unlock it with |
 | --- | --- | --- |
 | #video-gaming | Video games | Open |
-| #games | A forum with one post per game | Open |
+| #games | A forum with one post per game. Moderators add the posts, anyone can reply | Open |
 
-**Games with a post:** Bethesda Games, Call of Duty, Dead by Daylight, Deadlock, Grounded, Magic: The Gathering, Minecraft, Overwatch, Phasmophobia, Pokémon, Spyro, Subnautica and The Sims. Reply in any of them. Don't see your game? Ask a moderator to add it.
+**Games with a post:** Age of Empires, Bethesda Games, Bloons, Call of Duty, Dead by Daylight, Deadlock, Fortnite, Grounded, Left 4 Dead, Magic: The Gathering, Minecraft, Overwatch, Palworld, Phasmophobia, Pokémon, Spyro, Subnautica and The Sims. Reply in any of them. Don't see your game? Ask a moderator to add it.
 
 **Voice**
 
 | Channel | What it's for | Unlock it with |
 | --- | --- | --- |
 | Hangin' Oat | Hang out | Open |
-| Game Chat | Talk while you play | Open |
-| Loony Bin | Hang out | Open |
+| Loony Bin | A private voice channel. Everyone can see it, but only the Loony can join | Loony role |
 | Silent Disco | Listen together. You can join, but not talk | Open |
 | Toilet | Where idle people get moved. You can join, but not talk | Open |
 
@@ -145,16 +144,26 @@ Most channels are open to everyone. #this-just-in unlocks when you pick **World 
 
 | Channel | What it's for | Unlock it with |
 | --- | --- | --- |
-| #links | TheCoberto's links and forms | Open |
-| #coberto-feed | New videos and streams from TheCoberto | Open |
-| #commits | Updates to TheCoberto's projects | Open |
+| #links | TheCoberto's links and forms | Open, unless you picked *Hide Coberto's Content* |
+| #coberto-feed | New videos and streams from TheCoberto | Open, unless you picked *Hide Coberto's Content* |
+| #commits | Updates to TheCoberto's projects | Open, unless you picked *Hide Coberto's Content* |
 
 **Dungeon**
 
 | Channel | What it's for | Unlock it with |
 | --- | --- | --- |
-| #the-cursed | Supporters' chat | Supporter roles |
-| #wicked-media | Early looks and behind the scenes | Supporter roles |
+| #the-cursed | Supporters' chat | Any [supporter role](#roles) |
+| #wicked-media | Early looks and behind the scenes | Any [supporter role](#roles) |
+
+Supporter roles are Wicked, Cursed, Soulbinder, Subject and Gremlin I, II and III.
+
+**Team**
+
+| Channel | What it's for | Who has access |
+| --- | --- | --- |
+| #hall-monitors | The moderators' chat | Moderators |
+| #logs | Ticket transcripts and bot logs | Moderators |
+| #test-shit | Testing bots and posts | The Owner |
 
 ### Past Channels
 
@@ -162,10 +171,14 @@ Retired, but not forgotten.
 
 | Channel | What it's for |
 | --- | --- |
-| #check-in | React with ✅ to agree to the rules and get in |
+| #check-in | React with ✅ to agree to the rules and get in (now Discord asks when you join) |
+| #role-selection | Pick roles by reacting (now in Channels & Roles) |
 | #form-hub | Applications, ban appeals and suggestions (now in #links) |
 | #hellposting | Memes from Hell |
 | #casino | Bot casino games |
+| #motivation-n-tips | Advice and best practices |
+| #hidden-secrets | Hidden secrets |
+| #team-chat | Private chat for the whole team |
 | #feedback | Constructive feedback for learners |
 | #code-review | Share and review code |
 | #programming-general | General programmer talk |
@@ -178,31 +191,80 @@ Retired, but not forgotten.
 | #logic | Arguments, reasoning and fallacies |
 | #creepy-gaming | Creepy gaming moments |
 | #glitch-in-the-game | Game glitches |
-| #minecraft-server, #minecraft-support | The Minecraft server, before it got [its own Discord](wiki.html?w=crobus) |
+| #minecraft-server, #minecraft-server-feed, #minecraft-support | The Minecraft server, before it got [its own Discord](wiki.html?w=crobus) |
 | #tatsu | Tatsu bot commands |
 | #advertising | Promoting your own content and projects |
 | #politics | Politics and policy (now in #this-just-in) |
 | #wubs-n-womps | Bass music and EDM (now in #music) |
 | #rigs-n-gear | PC builds and gear (now in #tech) |
-| #minecraft, #overwatch, #pokemon and 10 more game channels | One channel per game (now posts in #games) |
+| #age-of-empires, #bethesda, #bloons, #call-of-duty, #dead-by-daylight, #deadlock, #fortnite, #grounded, #left-4-dead, #magic-the-gathering, #minecraft, #overwatch, #palworld, #phasmophobia, #pokemon, #spyro, #subnautica, #the-sims | One channel per game (now posts in #games) |
+| Game Chat | Voice channel for playing together |
 | Interesting Room | Voice channel |
 
 **From the Realm days:** #join-the-realm, #realm-chats, #realm-quest, #realm-level, #economy, #lore, #survival, #diplomacy, #player-council, #build-contest, #bean-buddies, #events, #mods and #chunes.
 
 ### Roles
 
-| Role | Type | How to get it |
-| --- | --- | --- |
-| Gamer | Primary | Pick *Gamer* in Channels & Roles |
-| Interesting | Primary | Pick *Interesting* in Channels & Roles |
-| Creative | Primary | Pick *Creative* in Channels & Roles |
-| Programming, Tinkerer, Viral, Devil's Advocate and more | Secondary | Picked in [the onboarding questions](#onboarding-questions) |
-| Wicked | Supporter | Support the server in any way |
-| Cursed | Supporter | Subscribe through the Server Shop |
-| Soulbinder | Supporter | Boost the server with Discord Nitro |
-| Moderator | Staff | Become a Discord moderator |
-| Owner | Owner | Owns the House of Horrors |
-| Loony, Queen | Special | ? |
+**Everyone**
+
+| Role | How to get it |
+| --- | --- |
+| Houseguest | Given to you automatically when you join |
+
+**Picked by you**
+
+Pick these in **Channels & Roles**, and take them off again any time.
+
+| Role | How to get it |
+| --- | --- |
+| Gamer, Interesting, Creative | Pick your primary role |
+| Programming, Tinkerer, Modder, Viral, Audiophile, Funnybones, Silent Groover, Basshead, Creepy Crawler, Critter Keeper | Pick [what you're into](#onboarding-questions) |
+| Devil's Advocate | Pick *World Affairs*. Unlocks #this-just-in |
+| Survivalist, Shooters, Horror, Strategist, Simulator, Adventurer, RPG | Pick the games you play |
+| Eventee, Maniac, Brainiac, Fancier, Modish, Watch Party, Chat Revive | Pick what you want to be pinged for |
+| Lurker | Pick *Hide Coberto's Content*. Hides #links, #coberto-feed and #commits |
+
+**Supporters**
+
+All of these unlock the Dungeon.
+
+| Role | How to get it |
+| --- | --- |
+| Wicked | Support the server in any way |
+| Cursed | Subscribe through the Server Shop |
+| Soulbinder | Boost the server with Discord Nitro |
+| Subject | Subscribe to [crobuslive on Twitch](https://www.twitch.tv/crobuslive), with Twitch connected to your Discord account |
+| Gremlin I, II, III | Your Twitch subscription's tier: 1, 2 or 3 |
+
+**Team and special**
+
+| Role | How to get it |
+| --- | --- |
+| Owner | Owns the House of Horrors |
+| Moderator | Apply with the Discord Moderator form in #links |
+| Content Creator | Given by staff |
+| Loony | Invite only, given by Coberto. Unlocks the Loony Bin voice channel |
+| Queen | Already taken. There is only one Queen |
+| Hexed | Not one you want. It hides most channels |
+| Utility Bots | Bots only |
+
+**Retired**
+
+You keep these if you have them, but they can't be picked any more.
+
+| Role | What it was for |
+| --- | --- |
+| Minecrafter | Minecraft |
+| Fog Wanderer | Dead by Daylight |
+| Payload Pusher | Overwatch |
+| Pokemaniac | Pokémon |
+| Subnaut | Subnautica |
+| Planeswalker | Magic: The Gathering |
+| Just Works | Bethesda games |
+| Phasmo | Phasmophobia |
+| Elite Horror | An old Server Shop subscription |
+
+**Removed:** Kingdom Updates and Commits, plus the roles for region, age, time zone, platform and programming language.
 
 ### Event Roles
 
@@ -220,10 +282,14 @@ Won in contests and quests. Once they're gone, they're gone.
 
 | Bot | What it does |
 | --- | --- |
-| Tatsu | Levels, XP and fun commands (in #tatsu) |
-| Carl | Moderation and self-roles |
-| Ticket Tool | Support tickets |
-| Jockie Music | Plays music in voice channels |
+| Lil Cobert | The server's own bot: the weekly would-you-rather poll, the odd comment in #chatroom and `/cobert` |
+| Tatsu | Levels, XP and fun commands |
+| Carl | Moderation and the Houseguest role |
+| Ticket Tool (Support Agent) | Support tickets |
+| Jockie Music (Disc Jockey) | Plays music in voice channels |
+| UnbelievaBoat (Banker/Dealer) | Money and casino games |
+| WordleBot (Word Wizard) | Wordle |
+| Lurkr | Levels |
 | IFTTT | Automatic posts from other sites |
 
 ### Commit Feeds
@@ -237,6 +303,7 @@ Some of the server's own emojis: `:merrrr:`, `:weirdweird:`, `:deeznuts:`, `:thr
 ## Sister Communities
 
 - **[Kingdom of Crobus](wiki.html?w=kingdom)**: the Minecraft server (Java & Bedrock), with its own Discord: [discord.gg/sKKPrWjpAs](https://discord.gg/sKKPrWjpAs).
+- **[Deadlockers](wiki.html?w=deadlockers)**: the Discord for Deadlock players.
 - **[Legacy Worlds](wiki.html?w=legacy)**: the classic modded Bedrock worlds.
 - **[My Mods](wiki.html?w=mods)**: TheCoberto's Minecraft add-ons.
 

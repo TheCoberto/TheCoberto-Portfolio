@@ -356,12 +356,13 @@
         </div>
     </header>
 
-    <!-- Wiki home (wiki.html) is the parent of three: Crobus SMP (Minecraft: Seasons, Kingdom,
-         Legacy Worlds), House of Horrors and My Mods. The second row only shows inside Crobus SMP. -->
+    <!-- Wiki home (wiki.html) is the parent of four: Crobus SMP (Minecraft: Seasons, Kingdom,
+         Legacy Worlds), House of Horrors, Deadlockers and My Mods. The second row only shows inside Crobus SMP. -->
     <nav class="wiki-switch" aria-label="Wikis">
         <a href="wiki.html" data-wiki="home">🏠 Wiki Home</a>
         <a href="wiki.html?w=crobus" data-wiki="crobus" data-family="crobus">🏰 Crobus SMP</a>
         <a href="wiki.html?w=discord" data-wiki="discord">💬 House of Horrors</a>
+        <a href="wiki.html?w=deadlockers" data-wiki="deadlockers">🔮 Deadlockers</a>
         <a href="wiki.html?w=mods" data-wiki="mods">⛏️ My Mods</a>
     </nav>
     <nav class="wiki-switch wiki-sub" id="crobusNav" aria-label="Crobus SMP" hidden>
@@ -439,7 +440,7 @@
             address: 'crobus.minecraft.best',
             placeholder: '🔎 Search the Crobus SMP page',
             foot: 'The <span>Crobus SMP</span>. The Kingdom of Crobus and the Legacy Worlds.',
-            icons: { 'crobus-smp': '🏰', 'discord-channels': '💬' },
+            icons: { 'crobus-smp': '🏰', 'discord-channels': '💬', 'discord-roles': '🎭' },
             pvp: [],
             factions: true
         },
@@ -458,7 +459,7 @@
             pvp: [],
             factions: true
         },
-        // Hand-written (no publish script): wiki/house-of-horrors.md and wiki/mods.md.
+        // Hand-written (no publish script): wiki/house-of-horrors.md, wiki/deadlockers.md and wiki/mods.md.
         discord: {
             horror: true,
             file: 'wiki/house-of-horrors.md',
@@ -471,6 +472,20 @@
             placeholder: '🔎 Search the House of Horrors wiki (rules, channels, commits...)',
             foot: '<span>The House of Horrors</span>. Join at <a href="https://discord.gg/XttGMkj" target="_blank" rel="noopener">discord.gg/XttGMkj</a>',
             icons: { 'joining': '🚪', 'rules': '📜', 'whats-inside': '🏚', 'sister-communities': '👑', 'faq': '❓' },
+            pvp: [],
+            factions: false
+        },
+        deadlockers: {
+            portfolio: true,
+            file: 'wiki/deadlockers.md',
+            title: 'Deadlockers Wiki',
+            description: "A member's guide to Deadlockers, TheCoberto's Discord for Deadlock players",
+            h1: 'DEADLOCKERS',
+            sub: '🔮 The Deadlock Discord 🔮',
+            motto: 'Pick a side. Share a build. Prove your rank.',
+            placeholder: '🔎 Search the Deadlockers wiki (ranks, channels, roles...)',
+            foot: '<span>Deadlockers</span>, by TheCoberto.',
+            icons: { 'joining': '🚪', 'channels': '💬', 'roles': '🎭', 'bots': '🤖' },
             pvp: [],
             factions: false
         },
@@ -534,6 +549,10 @@
                 <p>The Discord community: rules, channels and how to join.</p>
             </section>
             <section class="home-card">
+                <a class="home-title" href="wiki.html?w=deadlockers">🔮 DEADLOCKERS</a>
+                <p>The Discord for Deadlock players: channels, roles and how to get your rank.</p>
+            </section>
+            <section class="home-card">
                 <a class="home-title" href="wiki.html?w=mods">⛏️ MY MODS</a>
                 <p>Recipes, commands and how-tos for every add-on.</p>
             </section>`;
@@ -548,6 +567,7 @@
         document.querySelector('.hero .motto').textContent = W.motto;
         if (!W.factions) document.querySelector('.banners').remove(); // the Crobus SMP pages keep the faction banners
         if (W.address) document.querySelector('#ip b').nextSibling.textContent = ` ${W.address}${W.port ? ' port ' + W.port : ''} `;  // the text after ▶
+        else if (!W.home && !W.link) document.getElementById('ip').remove(); // nothing to link to
         else if (!W.home) {
             // No server address to copy: the box becomes a plain link.
             const a = document.createElement('a');
