@@ -973,7 +973,7 @@ You can be in a faction **and** a clan: the faction is the big picture, the clan
 #### Factions
 The three big powers of the kingdom, made and run by the server: 🔵 Azure Order, 🟢 Verdant Syndicate and 🔴 Crimson Dominion. Pick one in the faction menu (compass menu → **Factions**, or `/faction_select`) or by talking to a faction leader, and each has its own [traits](#faction-traits). Your first pick is free. Switching costs **$1000**, and you wait **24 hours** between changes. Your free first pick doesn't start that wait, so if you picked wrong you can switch right away. Faction wars, tournaments and events are run by the server.
 
-Joining or switching has a short cosmetic celebration themed to your new faction, including the lightning effect. It doesn't alter blocks or change faction rules.
+Joining or switching has a short cosmetic celebration themed to your new faction, and everyone online hears a clap of thunder. It doesn't alter blocks or change faction rules.
 
 **Leaving your faction:** `/factionleave` (or the **Leave Your Faction** button in the faction menu), then `/factionleave confirm`. You become **factionless**: no faction perks, HQ or faction Discord role. Leaving is free, but you wait **24 hours** before joining again, and rejoining costs **$1000** (it isn't a free first pick). You can't leave in the middle of a fight.
 
