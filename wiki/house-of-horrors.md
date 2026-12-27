@@ -24,7 +24,7 @@ Discord asks three questions when you join. All of them are optional, and you ca
 | Silent Disco | Silent Groover | The Silent Disco voice channel |
 | Electronic Music | Basshead | #wubs-n-womps |
 | Creepy Content | Creepy Crawler | |
-| World Affairs | Devil's Advocate | #this-just-in and #politics |
+| World Affairs | Devil's Advocate | #this-just-in |
 | Pets & Plants | Critter Keeper | |
 
 **2. What games do you like to play?**
@@ -61,7 +61,7 @@ Survival, Shooters, Horror, Strategy, Simulation, Action/Adventure or RPG. Each 
 2. **Post adult content.** No pornographic content or discussion anywhere in the Discord.
 3. **Be disruptive.** No screeching in voice channels and no spamming chats.
 4. **Advertise outside #advertising.** And never advertise anything that breaks the other rules, anywhere.
-5. **Discuss politics outside #politics.** Pick **World Affairs** in Channels & Roles to get access.
+5. **Discuss politics outside #this-just-in.** Pick **World Affairs** in Channels & Roles to get access.
 6. **Break Discord's rules.** Follow the [Community Guidelines](https://discord.com/guidelines) and [Terms of Service](https://discord.com/terms).
 
 ### Getting Help
@@ -115,8 +115,7 @@ Most channels are open to everyone. The rest unlock when you pick a matching ans
 | #irl | Real life | Open |
 | #rigs-n-gear | PC builds and gear | Open |
 | #dev-n-code | Programming and development | Programming or Modding |
-| #this-just-in 🔞 | News and current events | World Affairs |
-| #politics 🔞 | Politics and policy | World Affairs |
+| #this-just-in 🔞 | News, politics and current events | World Affairs |
 
 **Oddities**
 
@@ -177,6 +176,7 @@ Retired, but not forgotten.
 | #glitch-in-the-game | Game glitches |
 | #minecraft-server, #minecraft-support | The Minecraft server, before it got [its own Discord](wiki.html?w=crobus) |
 | #tatsu | Tatsu bot commands |
+| #politics | Politics and policy (now in #this-just-in) |
 | #minecraft, #overwatch, #pokemon and 10 more game channels | One channel per game (now posts in #games) |
 | Interesting Room | Voice channel |
 
