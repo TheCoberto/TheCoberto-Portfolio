@@ -131,10 +131,10 @@ Most channels are open to everyone. The rest unlock when you pick a matching ans
 
 | Channels | Unlock them with |
 | --- | --- |
-| #grounded, #minecraft, #palworld, #subnautica | Survival |
-| #call-of-duty, #deadlock, #fortnite, #left-4-dead, #overwatch | Shooters |
+| #grounded, #minecraft, #subnautica | Survival |
+| #call-of-duty, #deadlock, #overwatch | Shooters |
 | #dead-by-daylight, #phasmophobia | Horror |
-| #age-of-empires, #bloons, #magic-the-gathering | Strategy |
+| #magic-the-gathering | Strategy |
 | #the-sims | Simulation |
 | #spyro | Action/Adventure |
 | #bethesda, #pokemon | RPG |
