@@ -266,17 +266,9 @@ You keep these if you have them, but they can't be picked any more.
 
 **Removed:** Kingdom Updates and Commits, plus the roles for region, age, time zone, platform and programming language.
 
-### Event Roles
+### Contest Winners
 
-Won in contests and quests. Once they're gone, they're gone.
-
-| Role | How it was won |
-| --- | --- |
-| Architect of Nightmares | Won the Spooky Build Contest 2024 |
-| Artisan of Winter Warmth | Won the Frozen Hearth Build Contest |
-| Pixel Prodigy | Won the Pixel Perfect contest |
-| Sky Swine Engineer | Completed the *When Pigs Fly!* Realm Quest |
-| Oinkonaut | Voted Most Creative in the *When Pigs Fly!* Realm Quest |
+Contest and quest winners from the Realm days used to get their own role. Now they're all in the [Hall of Fame](wiki.html?w=kingdom#legends) instead.
 
 ### Bots
 

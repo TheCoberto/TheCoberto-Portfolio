@@ -160,15 +160,9 @@ Discord asks when you join. Change your answers any time in **Channels & Roles**
 | Twitch Subscriber | Subscribe to [crobuslive on Twitch](https://www.twitch.tv/crobuslive), with Twitch connected to your Discord account |
 | Gremlin I, II, III | Your Twitch subscription's tier: 1, 2 or 3 |
 
-**Won in events**
+**Contest and quest winners**
 
-Once they're gone, they're gone.
-
-| Role | How it was won |
-| --- | --- |
-| Architect of Nightmares | Won the Spooky Build Contest 2024 |
-| Artisan of Winter Warmth | Won the Frozen Hearth Build Contest |
-| Oinkonaut | Voted Most Creative in the *When Pigs Fly!* quest |
+Winners used to get their own role. Now they're all in the [Hall of Fame](wiki.html?w=kingdom#legends) instead.
 
 **Team and special**
 
