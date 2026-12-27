@@ -22,7 +22,7 @@ Discord asks three questions when you join. All of them are optional, and you ca
 | Music | Audiophile | |
 | Memes & Funny Stuff | Funnybones | |
 | Silent Disco | Silent Groover | The Silent Disco voice channel |
-| Electronic Music | Basshead | #wubs-n-womps |
+| Electronic Music | Basshead | |
 | Creepy Content | Creepy Crawler | |
 | World Affairs | Devil's Advocate | #this-just-in |
 | Pets & Plants | Critter Keeper | |
@@ -124,7 +124,6 @@ Most channels are open to everyone. The rest unlock when you pick a matching ans
 | #creepy | All things creepy | Open |
 | #cursed-pixels 🔞 | Cursed and creepy images | Open |
 | #coffee-n-chaos 🔞 | Unfiltered chat and hot takes | Open |
-| #wubs-n-womps | Bass music and EDM | Electronic Music |
 
 **Games**
 
@@ -177,6 +176,7 @@ Retired, but not forgotten.
 | #minecraft-server, #minecraft-support | The Minecraft server, before it got [its own Discord](wiki.html?w=crobus) |
 | #tatsu | Tatsu bot commands |
 | #politics | Politics and policy (now in #this-just-in) |
+| #wubs-n-womps | Bass music and EDM (now in #music) |
 | #minecraft, #overwatch, #pokemon and 10 more game channels | One channel per game (now posts in #games) |
 | Interesting Room | Voice channel |
 
