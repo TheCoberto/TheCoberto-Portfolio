@@ -66,7 +66,7 @@ Survival, Shooters, Horror, Strategy, Simulation, Action/Adventure or RPG. Each 
 
 ### Getting Help
 
-Open a ticket in the [support channel](https://discord.com/channels/392590356895760384/1304081026070478899), or ping **@Admin**, **@Moderator** or **@Helper**.
+Open a ticket in the [support channel](https://discord.com/channels/392590356895760384/1304081026070478899), or ping **@Moderator**.
 
 ### Giveaway Rules
 
@@ -194,14 +194,9 @@ Retired, but not forgotten.
 | Creative | Primary | Pick *Creative* in Channels & Roles |
 | Programming, Tinkerer, Viral, Devil's Advocate and more | Secondary | Picked in [the onboarding questions](#onboarding-questions) |
 | Wicked | Supporter | Support the server in any way |
-| The Cursed One | Supporter | Subscribe through the Server Shop |
+| Cursed | Supporter | Subscribe through the Server Shop |
 | Soulbinder | Supporter | Boost the server with Discord Nitro |
-| Altruist | Supporter | Donate to the server |
-| Helper | Staff | Become a community Helper |
-| Modling | Staff | Moderator in training: helps with small tasks and guides members |
 | Moderator | Staff | Become a Discord moderator |
-| Operator | Staff | Earn trust and become an Operator on the Minecraft servers |
-| Admin | Staff | Full administrative access |
 | Owner | Owner | Owns the House of Horrors |
 | Loony, Queen | Special | ? |
 
@@ -249,4 +244,4 @@ Click **Channels & Roles** and pick the answer that unlocks it. Some channels ar
 
 ### How do I report someone?
 
-Open a ticket in the [support channel](https://discord.com/channels/392590356895760384/1304081026070478899), or ping a Helper, Moderator or Admin.
+Open a ticket in the [support channel](https://discord.com/channels/392590356895760384/1304081026070478899), or ping **@Moderator**.
