@@ -1195,7 +1195,7 @@ In-game chat and the Discord chat channel are linked, so you can talk to players
 
 **Link your account:** type `/discord link` in game, then paste the code in **#link-your-account** on Discord. The code is deleted after a few seconds; you stay linked. You get **$1,000** once, and your faction's Discord role, which opens your faction's private channels. If you switch factions, your role switches too. Java and Bedrock players can both link.
 
-**Prepared, not deployed:** linking will also deliver an eligible supporter's [permanent VIP](#vip-perks). Your faction and other ranks stay in place; VIP does not expire when a boost or subscription ends.
+Linking also delivers an eligible supporter's [permanent VIP](#vip-perks). Your faction and other ranks stay in place; VIP does not expire when a boost or subscription ends.
 
 ### Voice Chat
 The server supports **proximity voice chat**: you hear players near you, and they get quieter the farther away they are. It's optional.
