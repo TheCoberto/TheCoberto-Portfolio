@@ -15,7 +15,7 @@ Discord asks three questions when you join. All of them are optional, and you ca
 
 | Answer | Role | Unlocks |
 | --- | --- | --- |
-| Programming | Programming | #dev-n-code and #commits |
+| Programming | Programming | #dev-n-code |
 | PC & Hardware | Tinkerer | |
 | Modding | Modder | #dev-n-code |
 | Content Creation | Viral | |
@@ -39,11 +39,11 @@ Survival, Shooters, Horror, Strategy, Simulation, Action/Adventure or RPG. Each 
 | Vids | Maniac |
 | Trivia and Polls | Brainiac |
 | Music | Fancier |
-| Mod Updates | Modish (also unlocks #commits) |
+| Mod Updates | Modish |
 | Stream Updates | Watch Party |
 | Chat Revive | Chat Revive |
 
-**More in Channels & Roles:** single games (like Minecraft or Pokémon), your main role in the server, the tech you use, your region, time zone and age group, Commit History, and hiding Coberto's content.
+**More in Channels & Roles:** single games (like Minecraft or Pokémon), your main role in the server, the tech you use, your region, time zone and age group, and hiding Coberto's content (this also hides #commits).
 
 ### Changing Your Roles
 
@@ -153,7 +153,7 @@ Minecraft, Dead by Daylight, Pokémon, Overwatch, Bethesda, Subnautica, Magic an
 
 | Channel | What it's for | Unlock it with |
 | --- | --- | --- |
-| #commits | Updates to TheCoberto's projects | Programming, Mod Updates or Commit History |
+| #commits | Updates to TheCoberto's projects | Open |
 | #the-cursed | Supporters' chat | Supporter roles |
 | #wicked-media | Early looks and behind the scenes | Supporter roles |
 
