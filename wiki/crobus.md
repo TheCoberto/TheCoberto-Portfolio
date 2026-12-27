@@ -523,6 +523,17 @@ A private lounge in its own world, only for VIPs (and staff). It has a full ench
 
 Open to everyone. A trophy hall in its own world with every event champion on the wall: the newest winners, who has the most wins, the current Faction War champions, a **Legends** wall of past build contests and quests, and how to get into the Winner's Club. It has its own **Music Selector** too. `/halloffame leave` takes you back.
 
+#### Legends
+The winners of past build contests and quests, from before the weekly events:
+
+| Award | Winners |
+|---|---|
+| **Spooky Build Contest 2024** (Architect of Nightmares) | .BOBYKENMARE |
+| **Frozen Hearth Build Contest** (Artisans of Winter Warmth) | .BOBYKENMARE and .NAHHA80 |
+| **Quest: When Pigs Fly!** (Sky Swine Engineers) | First and most creative: ZeroLuck. Also completed by .BOBYKENMARE and .NAHHA80 |
+| **Quest: Pixel Perfect!** (Pixel Participants) | First and most creative: .the.tall.one. Also completed by .BOBYKENMARE and .NAHHA80 |
+| **Quest: Ghast Whisperer** (November 2025) | ZeroLuck |
+
 #### The Champion's Vault
 A golden vault on the centre aisle of the Hall of Fame. It opens with a **Champion's Key**, which you earn by winning a weekly event: 1st place in the **Minigame Tournament** or **Race Night**, the week's top **Crate Drop** hunter, or helping the winning faction in the **Faction War**. Keys are kept on your account (they can't be lost or traded), and if you were offline when you won you're told the next time you join. **Right-click** the vault to open it, **left-click** to see the prizes.
 
