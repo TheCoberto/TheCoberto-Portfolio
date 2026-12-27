@@ -15,9 +15,9 @@ Discord asks three questions when you join. All of them are optional, and you ca
 
 | Answer | Role | Unlocks |
 | --- | --- | --- |
-| Programming | Programming | #dev-n-code |
+| Programming | Programming | |
 | PC & Hardware | Tinkerer | |
-| Modding | Modder | #dev-n-code |
+| Modding | Modder | |
 | Content Creation | Viral | |
 | Music | Audiophile | |
 | Memes & Funny Stuff | Funnybones | |
@@ -43,7 +43,7 @@ Survival, Shooters, Horror, Strategy, Simulation, Action/Adventure or RPG. Each 
 | Stream Updates | Watch Party |
 | Chat Revive | Chat Revive |
 
-**More in Channels & Roles:** your main role in the server, the tech you use, your time zone, and hiding Coberto's content (this also hides #commits).
+**More in Channels & Roles:** your main role in the server, the tech you use, your time zone, and hiding Coberto's content (#links, #coberto-feed and #commits).
 
 ### Changing Your Roles
 
@@ -78,16 +78,14 @@ Open a ticket in the [support channel](https://discord.com/channels/392590356895
 
 Most channels are open to everyone. The rest unlock when you pick a matching answer in **Channels & Roles**. 🔞 marks age-restricted channels.
 
-**Welcome and help**
+**Welcome and announcements**
 
 | Channel | What it's for |
 | --- | --- |
 | #house-rules | The red rule book |
 | #the-passage | Welcomes, goodbyes and boosts |
 | #create-a-ticket | Get help from the team |
-| #links | TheCoberto's links and forms |
 | #news | Server news |
-| #coberto-feed | New videos and streams from TheCoberto |
 | #polls-n-trivia | Polls and trivia |
 
 **Community**
@@ -104,7 +102,6 @@ Most channels are open to everyone. The rest unlock when you pick a matching ans
 
 | Channel | What it's for | Unlock it with |
 | --- | --- | --- |
-| #video-gaming | Video games | Open |
 | #music | Bops, bangers and slapperz | Open |
 | #petz-n-plantz | Pets and plants | Open |
 | #food-n-drink | Food and drink | Open |
@@ -112,8 +109,7 @@ Most channels are open to everyone. The rest unlock when you pick a matching ans
 | #art-n-aesthetics | Art and aesthetic things | Open |
 | #memeposting | Memes | Open |
 | #irl | Real life | Open |
-| #rigs-n-gear | PC builds and gear | Open |
-| #dev-n-code | Programming and development | Programming or Modding |
+| #tech | Programming, modding, PC builds and gear | Open |
 | #this-just-in 🔞 | News, politics and current events | World Affairs |
 
 **Oddities**
@@ -128,6 +124,7 @@ Most channels are open to everyone. The rest unlock when you pick a matching ans
 
 | Channel | What it's for | Unlock it with |
 | --- | --- | --- |
+| #video-gaming | Video games | Open |
 | #games | A forum with one post per game | Open |
 
 **Games with a post:** Bethesda Games, Call of Duty, Dead by Daylight, Deadlock, Grounded, Magic: The Gathering, Minecraft, Overwatch, Phasmophobia, Pokémon, Spyro, Subnautica and The Sims. Reply in any of them. Don't see your game? Ask a moderator to add it.
@@ -142,11 +139,18 @@ Most channels are open to everyone. The rest unlock when you pick a matching ans
 | Silent Disco | Listen together | Silent Disco |
 | Toilet | Where idle people get moved. You can join, but not talk | Open |
 
-**Extras**
+**Coberto**
 
 | Channel | What it's for | Unlock it with |
 | --- | --- | --- |
+| #links | TheCoberto's links and forms | Open |
+| #coberto-feed | New videos and streams from TheCoberto | Open |
 | #commits | Updates to TheCoberto's projects | Open |
+
+**Dungeon**
+
+| Channel | What it's for | Unlock it with |
+| --- | --- | --- |
 | #the-cursed | Supporters' chat | Supporter roles |
 | #wicked-media | Early looks and behind the scenes | Supporter roles |
 
@@ -177,6 +181,7 @@ Retired, but not forgotten.
 | #advertising | Promoting your own content and projects |
 | #politics | Politics and policy (now in #this-just-in) |
 | #wubs-n-womps | Bass music and EDM (now in #music) |
+| #rigs-n-gear | PC builds and gear (now in #tech) |
 | #minecraft, #overwatch, #pokemon and 10 more game channels | One channel per game (now posts in #games) |
 | Interesting Room | Voice channel |
 
