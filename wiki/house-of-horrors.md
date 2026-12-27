@@ -21,7 +21,7 @@ Discord asks three questions when you join. All of them are optional, and you ca
 | Content Creation | Viral | |
 | Music | Audiophile | |
 | Memes & Funny Stuff | Funnybones | |
-| Silent Disco | Silent Groover | The Silent Disco voice channel |
+| Silent Disco | Silent Groover | |
 | Electronic Music | Basshead | |
 | Creepy Content | Creepy Crawler | |
 | World Affairs | Devil's Advocate | #this-just-in |
@@ -136,7 +136,7 @@ Most channels are open to everyone. The rest unlock when you pick a matching ans
 | Hangin' Oat | Hang out | Open |
 | Game Chat | Talk while you play | Open |
 | Loony Bin | Hang out | Open |
-| Silent Disco | Listen together | Silent Disco |
+| Silent Disco | Listen together. You can join, but not talk | Open |
 | Toilet | Where idle people get moved. You can join, but not talk | Open |
 
 **Coberto**
