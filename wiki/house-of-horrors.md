@@ -60,7 +60,7 @@ Survival, Shooters, Horror, Strategy, Simulation, Action/Adventure or RPG. Each 
 1. **Share or promote bad things.** No content celebrating, glorifying or promoting self-harm, suicide, murder, violence, discrimination of any kind, gore, animal cruelty, hate groups, piracy, etc.
 2. **Post adult content.** No pornographic content or discussion anywhere in the Discord.
 3. **Be disruptive.** No screeching in voice channels and no spamming chats.
-4. **Advertise outside #advertising.** And never advertise anything that breaks the other rules, anywhere.
+4. **Advertise excessively.** And never advertise anything that breaks the other rules.
 5. **Discuss politics outside #this-just-in.** Pick **World Affairs** in Channels & Roles to get access.
 6. **Break Discord's rules.** Follow the [Community Guidelines](https://discord.com/guidelines) and [Terms of Service](https://discord.com/terms).
 
@@ -97,7 +97,6 @@ Most channels are open to everyone. The rest unlock when you pick a matching ans
 | #chatroom | General chat |
 | #media-share | Screenshots, memes, clips and artwork |
 | #would-you-rather 🔞 | The game of tough decisions |
-| #advertising | Promote your own content and projects |
 | #arcade | Bot games |
 | #top-posts | Messages that got enough stars |
 
@@ -175,6 +174,7 @@ Retired, but not forgotten.
 | #glitch-in-the-game | Game glitches |
 | #minecraft-server, #minecraft-support | The Minecraft server, before it got [its own Discord](wiki.html?w=crobus) |
 | #tatsu | Tatsu bot commands |
+| #advertising | Promoting your own content and projects |
 | #politics | Politics and policy (now in #this-just-in) |
 | #wubs-n-womps | Bass music and EDM (now in #music) |
 | #minecraft, #overwatch, #pokemon and 10 more game channels | One channel per game (now posts in #games) |
