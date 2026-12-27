@@ -5,27 +5,29 @@
 **The House of Horrors** is a Discord community for gaming, chatting and making things together.
 
 - **Invite:** [discord.gg/XttGMkj](https://discord.gg/XttGMkj)
-- When you join, Discord asks a few [onboarding questions](#onboarding-questions). Your answers unlock extra channels.
+- When you join, Discord asks a few [onboarding questions](#onboarding-questions). Your answers give you roles that show what you're into and what you want to be pinged for.
 
 ### Onboarding Questions
 
 Discord asks three questions when you join. All of them are optional, and you can pick as many answers as you like.
 
-**1. Pick the subjects you'd like to discuss or learn more about.**
+**1. What are you into?**
 
-| Answer | Role | Unlocks |
-| --- | --- | --- |
-| Programming | Programming | |
-| PC & Hardware | Tinkerer | |
-| Modding | Modder | |
-| Content Creation | Viral | |
-| Music | Audiophile | |
-| Memes & Funny Stuff | Funnybones | |
-| Silent Disco | Silent Groover | |
-| Electronic Music | Basshead | |
-| Creepy Content | Creepy Crawler | |
-| World Affairs | Devil's Advocate | #this-just-in |
-| Pets & Plants | Critter Keeper | |
+Your picks show as roles on your profile. Only **World Affairs** unlocks a channel: #this-just-in 🔞, for news and politics.
+
+| Answer | Role |
+| --- | --- |
+| Programming | Programming |
+| PC & Hardware | Tinkerer |
+| Modding | Modder |
+| Content Creation | Viral |
+| Music | Audiophile |
+| Memes & Funny Stuff | Funnybones |
+| Silent Disco | Silent Groover |
+| Electronic Music | Basshead |
+| Creepy Content | Creepy Crawler |
+| World Affairs | Devil's Advocate |
+| Pets & Plants | Critter Keeper |
 
 **2. What games do you like to play?**
 
@@ -76,7 +78,7 @@ Open a ticket in the [support channel](https://discord.com/channels/392590356895
 
 ### Channels
 
-Most channels are open to everyone. The rest unlock when you pick a matching answer in **Channels & Roles**. 🔞 marks age-restricted channels.
+Most channels are open to everyone. #this-just-in unlocks when you pick **World Affairs** in **Channels & Roles**, and the Dungeon is for supporters. 🔞 marks age-restricted channels.
 
 **Welcome and announcements**
 
@@ -242,7 +244,7 @@ Some of the server's own emojis: `:merrrr:`, `:weirdweird:`, `:deeznuts:`, `:thr
 
 ### I can't see a channel my friend can.
 
-Click **Channels & Roles** and pick the answer that unlocks it. Some channels are 16+.
+If it's #this-just-in, click **Channels & Roles** and pick **World Affairs**. Channels marked 🔞 in [the channel list](#channels) are 18+, and the Dungeon is for supporters.
 
 ### How do I report someone?
 
