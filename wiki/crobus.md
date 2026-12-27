@@ -530,8 +530,8 @@ The winners of past build contests and quests, from before the weekly events:
 |---|---|
 | **Spooky Build Contest 2024** (Architect of Nightmares) | .BOBYKENMARE |
 | **Frozen Hearth Build Contest** (Artisans of Winter Warmth) | .BOBYKENMARE and .NAHHA80 |
-| **Quest: When Pigs Fly!** (Sky Swine Engineers) | First and most creative: ZeroLuck. Also completed by .BOBYKENMARE and .NAHHA80 |
-| **Quest: Pixel Perfect!** (Pixel Participants) | First and most creative: .the.tall.one. Also completed by .BOBYKENMARE and .NAHHA80 |
+| **Quest: When Pigs Fly!** (Sky Swine Engineers) | First and most creative: ZeroLuck (Oinkonaut). Also completed by .BOBYKENMARE and .NAHHA80 |
+| **Quest: Pixel Perfect!** (Pixel Participants) | First and most creative: .the.tall.one (Pixel Prodigy). Also completed by .BOBYKENMARE and .NAHHA80 |
 | **Quest: Ghast Whisperer** (November 2025) | ZeroLuck |
 
 #### The Champion's Vault
