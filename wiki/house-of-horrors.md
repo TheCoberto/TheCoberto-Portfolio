@@ -43,7 +43,7 @@ Survival, Shooters, Horror, Strategy, Simulation, Action/Adventure or RPG. Each 
 | Stream Updates | Watch Party |
 | Chat Revive | Chat Revive |
 
-**More in Channels & Roles:** your main role in the server, the tech you use, your time zone, and hiding Coberto's content (#links, #coberto-feed and #commits).
+**More in Channels & Roles:** your main role in the server, and hiding Coberto's content (#links, #coberto-feed and #commits).
 
 ### Changing Your Roles
 
