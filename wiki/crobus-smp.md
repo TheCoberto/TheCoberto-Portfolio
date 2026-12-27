@@ -176,8 +176,9 @@ Once they're gone, they're gone.
 | --- | --- |
 | Owner | Owns the server |
 | Admin, Moderator | Apply with the forms in #my-links |
-| Staff, Artisan | Given by the Owner. Both are part of the team |
-| OG | Given by staff |
+| Staff | Everyone on the Minecraft server's team has it |
+| Artisan | For team members with special creative and building privileges on the server |
+| OG | For members who've been here since the beginning |
 | Queen | Already taken. There is only one Queen |
 
 **Bots:** The Messenger (links Discord with the game), BedrockBridge (Overseer), Carl-bot (Royal Turtle), Ticket Tool (Support Agent), Jockie Music (Disc Jockey), Tatsu and Lurkr. The Utility Bots role is for bots only.

@@ -242,7 +242,7 @@ All of these unlock the Dungeon.
 | --- | --- |
 | Owner | Owns the House of Horrors |
 | Moderator | Apply with the Discord Moderator form in #links |
-| Content Creator | Given by staff |
+| Content Creator | For established content creators with a following. Chosen by Coberto |
 | Loony | Invite only, given by Coberto. Unlocks the Loony Bin voice channel |
 | Queen | Already taken. There is only one Queen |
 | Hexed | Not one you want. It hides most channels |

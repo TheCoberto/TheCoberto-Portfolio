@@ -4,6 +4,8 @@
 
 **Deadlockers** is TheCoberto's Discord for people who play Deadlock. Find a team, share builds and check your stats.
 
+- **Invite:** [discord.gg/WSMSJWWPq7](https://discord.gg/WSMSJWWPq7)
+
 ### Onboarding Questions
 
 Discord asks these when you join. Only the first one is required. Change your answers any time in **Channels & Roles** at the top of the channel list.

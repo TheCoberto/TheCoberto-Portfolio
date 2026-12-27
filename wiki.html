@@ -483,8 +483,9 @@
             h1: 'DEADLOCKERS',
             sub: '🔮 The Deadlock Discord 🔮',
             motto: 'Pick a side. Share a build. Prove your rank.',
+            link: 'https://discord.gg/WSMSJWWPq7', linkText: 'Join: discord.gg/WSMSJWWPq7',
             placeholder: '🔎 Search the Deadlockers wiki (ranks, channels, roles...)',
-            foot: '<span>Deadlockers</span>, by TheCoberto.',
+            foot: '<span>Deadlockers</span>. Join at <a href="https://discord.gg/WSMSJWWPq7" target="_blank" rel="noopener">discord.gg/WSMSJWWPq7</a>',
             icons: { 'joining': '🚪', 'channels': '💬', 'roles': '🎭', 'bots': '🤖' },
             pvp: [],
             factions: false
@@ -567,7 +568,6 @@
         document.querySelector('.hero .motto').textContent = W.motto;
         if (!W.factions) document.querySelector('.banners').remove(); // the Crobus SMP pages keep the faction banners
         if (W.address) document.querySelector('#ip b').nextSibling.textContent = ` ${W.address}${W.port ? ' port ' + W.port : ''} `;  // the text after ▶
-        else if (!W.home && !W.link) document.getElementById('ip').remove(); // nothing to link to
         else if (!W.home) {
             // No server address to copy: the box becomes a plain link.
             const a = document.createElement('a');
