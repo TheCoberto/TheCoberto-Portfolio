@@ -5,34 +5,49 @@
 **The House of Horrors** is a Discord community for gaming, chatting and making things together.
 
 - **Invite:** [discord.gg/XttGMkj](https://discord.gg/XttGMkj)
-- When you join, Discord asks a few [onboarding questions](#onboarding-questions). Your answers decide which sections you can see.
+- When you join, Discord asks a few [onboarding questions](#onboarding-questions). Your answers unlock extra channels.
 
 ### Onboarding Questions
 
-**1. What do you want to do in this community?** *(required, pick at least one)*
+Discord asks three questions when you join. All of them are optional, and you can pick as many answers as you like.
 
-| Answer | Unlocks | Role |
+**1. Pick the subjects you'd like to discuss or learn more about.**
+
+| Answer | Role | Unlocks |
 | --- | --- | --- |
-| Play or discuss games | The gaming section | Gamer |
-| Discuss interests or be social | The interests section: chatting, hobbies, connecting | Interesting |
-| Create, collaborate, or learn | The creative channels, for creators of any skill level | Creator |
+| Programming | Programming | #dev-n-code and #commits |
+| PC & Hardware | Tinkerer | |
+| Modding | Modder | #dev-n-code |
+| Content Creation | Viral | |
+| Music | Audiophile | |
+| Memes & Funny Stuff | Funnybones | |
+| Silent Disco | Silent Groover | The Silent Disco voice channel |
+| Electronic Music | Basshead | #wubs-n-womps |
+| Creepy Content | Creepy Crawler | |
+| World Affairs | Devil's Advocate | #this-just-in and #politics |
+| Pets & Plants | Critter Keeper | |
 
-**2. What skills or topics do you want to discuss or learn?** *(optional)*
+**2. What games do you like to play?**
 
-| Answer | Unlocks |
+Survival, Shooters, Horror, Strategy, Simulation, Action/Adventure or RPG. Each one unlocks its [game channels](#channels).
+
+**3. What do you want notifications for?**
+
+| Answer | Role |
 | --- | --- |
-| Programming | Programming section |
-| Content Creation | Content Creation section |
-| PC & Hardware | Tech Workshop section |
-| World Affairs | World Affairs section (including #politics) |
+| Events/Giveaways | Eventee |
+| Vids | Maniac |
+| Trivia and Polls | Brainiac |
+| Music | Fancier |
+| Mod Updates | Modish (also unlocks #commits) |
+| Stream Updates | Watch Party |
+| Chat Revive | Chat Revive |
 
-**3. What games do you want to play or discuss?** *(optional)*
-
-Minecraft, Dead by Daylight, Overwatch, Pokémon, Subnautica, Magic: The Gathering, Bethesda Games. Each one unlocks its own section.
+**More in Channels & Roles:** single games (like Minecraft or Pokémon), your main role in the server, the tech you use, your region, time zone and age group, Commit History, and hiding Coberto's content.
 
 ### Changing Your Roles
 
-- Click **Channels & Roles** at the top of the channel list to answer the questions again. Unselect an answer at any time to remove that section.
+- Click **Channels & Roles** at the top of the channel list to answer the questions again. Unselect an answer at any time to remove it.
 - You can also hide channels you don't want to see.
 - New roles get added over time, so check back now and then.
 
@@ -61,33 +76,123 @@ Open a ticket in the [support channel](https://discord.com/channels/392590356895
 
 ### Channels
 
-Which ones you see depends on your [onboarding answers](#onboarding-questions).
+Most channels are open to everyone. The rest unlock when you pick a matching answer in **Channels & Roles**. 🔞 marks age-restricted channels.
 
-| Channel | Type | Category | Ages |
-| --- | --- | --- | --- |
-| #chatroom | Text | Community | All ages |
-| #media-share | Text | Community | All ages |
-| #tatsu | Text | Community | All ages |
-| #advertising | Text | Community | All ages |
-| Hangin' Oat | Voice | Community | All ages |
-| #music | Text | Interests | 16+ |
-| #petz-n-plantz | Text | Interests | 16+ |
-| #food-n-drink | Text | Interests | 16+ |
-| #art-n-aesthetics | Text | Interests | 16+ |
-| #memeposting | Text | Interests | 16+ |
-| #irl | Text | Interests | 16+ |
-| Interesting Room | Text | Interests | 16+ |
+**Welcome and help**
 
-Plus the gaming, creative, programming, tech and game sections you pick in onboarding.
+| Channel | What it's for |
+| --- | --- |
+| #house-rules | The red rule book |
+| #the-passage | Welcomes, goodbyes and boosts |
+| #create-a-ticket | Get help from the team |
+| #links | TheCoberto's links and forms |
+| #news | Server news |
+| #coberto-feed | New videos and streams from TheCoberto |
+| #polls-n-trivia | Polls and trivia |
+
+**Community**
+
+| Channel | What it's for |
+| --- | --- |
+| #chatroom | General chat |
+| #media-share | Screenshots, memes, clips and artwork |
+| #would-you-rather 🔞 | The game of tough decisions |
+| #advertising | Promote your own content and projects |
+| #arcade | Bot games |
+| #top-posts | Messages that got enough stars |
+
+**Interests**
+
+| Channel | What it's for | Unlock it with |
+| --- | --- | --- |
+| #video-gaming | Video games | Open |
+| #music | Bops, bangers and slapperz | Open |
+| #petz-n-plantz | Pets and plants | Open |
+| #food-n-drink | Food and drink | Open |
+| #films-n-flix | Movies, film and TV | Open |
+| #art-n-aesthetics | Art and aesthetic things | Open |
+| #memeposting | Memes | Open |
+| #irl | Real life | Open |
+| #rigs-n-gear | PC builds and gear | Open |
+| #dev-n-code | Programming and development | Programming or Modding |
+| #this-just-in 🔞 | News and current events | World Affairs |
+| #politics 🔞 | Politics and policy | World Affairs |
+
+**Oddities**
+
+| Channel | What it's for | Unlock it with |
+| --- | --- | --- |
+| #creepy | All things creepy | Open |
+| #cursed-pixels 🔞 | Cursed and creepy images | Open |
+| #coffee-n-chaos 🔞 | Unfiltered chat and hot takes | Open |
+| #wubs-n-womps | Bass music and EDM | Electronic Music |
+
+**Games**
+
+| Channels | Unlock them with |
+| --- | --- |
+| #grounded, #minecraft, #palworld, #subnautica | Survival |
+| #call-of-duty, #deadlock, #fortnite, #left-4-dead, #overwatch | Shooters |
+| #dead-by-daylight, #phasmophobia | Horror |
+| #age-of-empires, #bloons, #magic-the-gathering | Strategy |
+| #the-sims | Simulation |
+| #spyro | Action/Adventure |
+| #bethesda, #pokemon | RPG |
+
+Minecraft, Dead by Daylight, Pokémon, Overwatch, Bethesda, Subnautica, Magic and Phasmophobia can also be picked one at a time.
+
+**Voice**
+
+| Channel | What it's for | Unlock it with |
+| --- | --- | --- |
+| Hangin' Oat | Hang out | Open |
+| Loony Bin | Hang out | Open |
+| Silent Disco | Listen together | Silent Disco |
+
+**Extras**
+
+| Channel | What it's for | Unlock it with |
+| --- | --- | --- |
+| #commits | Updates to TheCoberto's projects | Programming, Mod Updates or Commit History |
+| #the-cursed | Supporters' chat | Supporter roles |
+| #wicked-media | Early looks and behind the scenes | Supporter roles |
+
+### Past Channels
+
+Retired, but not forgotten.
+
+| Channel | What it's for |
+| --- | --- |
+| #check-in | React with ✅ to agree to the rules and get in |
+| #form-hub | Applications, ban appeals and suggestions (now in #links) |
+| #hellposting | Memes from Hell |
+| #casino | Bot casino games |
+| #feedback | Constructive feedback for learners |
+| #code-review | Share and review code |
+| #programming-general | General programmer talk |
+| #modding-n-scripting | Game mods and scripting |
+| #art-of-the-tube | The craft of making videos |
+| #collab | Find other creators |
+| #illustration | Illustration |
+| #audio | Making audio |
+| #echo-chamber | Mysterious music and eerie sounds |
+| #logic | Arguments, reasoning and fallacies |
+| #creepy-gaming | Creepy gaming moments |
+| #glitch-in-the-game | Game glitches |
+| #minecraft-server, #minecraft-support | The Minecraft server, before it got [its own Discord](wiki.html?w=crobus) |
+| #tatsu | Tatsu bot commands |
+| Game Chat, Interesting Room | Voice channels |
+
+**From the Realm days:** #join-the-realm, #realm-chats, #realm-quest, #realm-level, #economy, #lore, #survival, #diplomacy, #player-council, #build-contest, #bean-buddies, #events, #mods and #chunes.
 
 ### Roles
 
 | Role | Type | How to get it |
 | --- | --- | --- |
-| Gamer | Primary | Pick *Play or discuss games* in Channels & Roles |
-| Interesting | Primary | Pick *Discuss interests or be social* in Channels & Roles |
-| Creator | Primary | Pick *Create, collaborate, or learn* in Channels & Roles |
-| Programming, Tinkerer, Viral, Devil's Advocate | Secondary | Picked in Channels & Roles |
+| Gamer | Primary | Pick *Gamer* in Channels & Roles |
+| Interesting | Primary | Pick *Interesting* in Channels & Roles |
+| Creative | Primary | Pick *Creative* in Channels & Roles |
+| Programming, Tinkerer, Viral, Devil's Advocate and more | Secondary | Picked in [the onboarding questions](#onboarding-questions) |
 | Wicked | Supporter | Support the server in any way |
 | The Cursed One | Supporter | Subscribe through the Server Shop |
 | Soulbinder | Supporter | Boost the server with Discord Nitro |
