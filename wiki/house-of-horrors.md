@@ -146,8 +146,10 @@ Minecraft, Dead by Daylight, Pokémon, Overwatch, Bethesda, Subnautica, Magic an
 | Channel | What it's for | Unlock it with |
 | --- | --- | --- |
 | Hangin' Oat | Hang out | Open |
+| Game Chat | Talk while you play | Open |
 | Loony Bin | Hang out | Open |
 | Silent Disco | Listen together | Silent Disco |
+| Toilet | Where idle people get moved. You can join, but not talk | Open |
 
 **Extras**
 
@@ -181,7 +183,7 @@ Retired, but not forgotten.
 | #glitch-in-the-game | Game glitches |
 | #minecraft-server, #minecraft-support | The Minecraft server, before it got [its own Discord](wiki.html?w=crobus) |
 | #tatsu | Tatsu bot commands |
-| Game Chat, Interesting Room | Voice channels |
+| Interesting Room | Voice channel |
 
 **From the Realm days:** #join-the-realm, #realm-chats, #realm-quest, #realm-level, #economy, #lore, #survival, #diplomacy, #player-council, #build-contest, #bean-buddies, #events, #mods and #chunes.
 
