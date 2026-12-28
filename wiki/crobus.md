@@ -1197,6 +1197,9 @@ In-game chat and the Discord chat channel are linked, so you can talk to players
 
 Linking also delivers an eligible supporter's [permanent VIP](#vip-perks). Your faction and other ranks stay in place; VIP does not expire when a boost or subscription ends.
 
+### Crobus Live
+Crobus streams on Twitch at [twitch.tv/crobuslive](https://www.twitch.tv/crobuslive). When a stream starts, everyone in game gets a chat message with a chime, then a reminder every 10 minutes until it ends. On Java, click the address to open it; on Bedrock, type it into your browser.
+
 ### Voice Chat
 The server supports **proximity voice chat**: you hear players near you, and they get quieter the farther away they are. It's optional.
 - **Java only.** Install the **Simple Voice Chat** mod (Fabric, Forge, NeoForge or Quilt, from Modrinth or CurseForge) for your Minecraft version, then join as normal.
