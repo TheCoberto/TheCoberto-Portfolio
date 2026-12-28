@@ -938,6 +938,21 @@ For one player to hurt another, **all** of these have to allow it. The first one
 
 The [PvP Arena](#pvp-arena) and the [Practice Area](#practice-area) are different: anyone who's in them can fight.
 
+#### Wanted
+`/wanted`
+
+Put your own money on someone's head. Whoever kills them in the wild gets all of it, and the whole server hears about it.
+
+- `/wanted` shows everyone who's wanted, highest reward first. Click someone to add to their reward, or the gold ingot to pick another player.
+- `/wanted <player> <amount>` does the same by typing. They have to be online, and the smallest amount is **$500**. For **$5,000** or more, send the command twice to confirm.
+- **Not collected in 7 days?** Everyone who paid gets their money back.
+- **Who can't be targeted:** yourself, Peaceful players and anyone with [Newbie Protection](#newbie-protection). Going Peaceful later doesn't clear a reward; it waits until you're a Fighter again.
+- **Who can't collect:** anyone who paid into the reward, and the target's clanmates.
+- **What counts:** kills in the main world, the Nether and the End. The PvP Arena, the Practice Area and minigames don't count. Logging out in the middle of a fight does: your opponent collects.
+- Rewards don't count toward the [Faction War](#faction-war)'s money earned.
+
+Not the same as [Daily Bounties](#things-to-do-at-the-oasis) (`/bounties`), which are daily tasks.
+
 #### Staying Alive
 The wilderness is dangerous: travel with gear you can afford to lose, bring food, and go in groups. Every death costs the [Death Tax](#death-tax), and your items wait in a [grave](#graves).
 
@@ -1253,6 +1268,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/pvp` | Switch between [Peaceful and Fighter](#pvp-peaceful-or-fighter) right away |
 | `/pvpmenu` | The [Peaceful or Fighter](#pvp-peaceful-or-fighter) menu |
 | `/servers` | Travel to our other servers. Bedrock players can go to the **Legacy Worlds**, our classic modded Bedrock worlds (`/legacy`); Java can't join them |
+| `/wanted`, `/wanted <player> <amount>` | Who has a [price on their head](#wanted), or put money on someone |
 | `/newbie disable` | Ends your [Newbie Protection](#newbie-protection) early (can't be undone) |
 | `/msg <player> <message>` | Private message (`/r` replies) |
 | `/chattoggle` (or `/deafen`) | Hide other players' chat messages, or show them again. Private messages, announcements and events still show, and it stays on until you turn it back |
