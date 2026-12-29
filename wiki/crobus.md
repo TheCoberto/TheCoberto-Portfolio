@@ -176,7 +176,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Splash** | A dolphin who swims all around the Oasis water and leaps out with a splash now and then. Look at him up close to see his name. |
 | **Bubblegum** and **Blueberry** | Two axolotls, one pink and one blue, in the Oasis water. They swim around at night and sleep on the bottom by day, like real axolotls. Look at them up close to see their names. |
 | **Barnaby** | A villager who strolls around The Oasis by day and sleeps in one of the Oasis huts on the south edge at night. He has nothing to trade. |
-| **Shelly**, **Sheldon**, **Tank**, **Pebble**, **Mossy** and **Squirt** | The six Oasis turtles, who wander all over The Oasis. Look at one up close to see which it is, and right-click to pet it. Pet all six for their [quest](#quests) to earn **$1,000**, the **Turtle Set** (a Turtle Shell helmet and green leather armor) and **2 Turtle Master potions**, once per player; `/turtles` shows which ones you still need. |
+| **Shelly**, **Sheldon**, **Tank**, **Pebble**, **Mossy** and **Squirt** | The six Oasis turtles, who live in the main lake and on its shore. **Squirt** keeps to the deep end on the east side. Look at one up close to see which it is, and right-click to pet it. Pet all six for their [quest](#quests) to earn **$1,000**, the **Turtle Set** (a Turtle Shell helmet and green leather armor) and **2 Turtle Master potions**, once per player; `/turtles` shows which ones you still need. |
 | **Glow squids** | Eight of them in the deep water: four by the lily pad lake and four in the deep end on the east side. Dive down to see them glow. |
 
 #### Practice Area
@@ -440,7 +440,7 @@ Two quests to find at The Oasis. Each one can be finished **once per player**. F
 | Quest | What to do | Reward |
 |---|---|---|
 | **Merlin's Mushrooms** | Find **Merlin** in his cave at The Oasis and talk to him. Bring him **1 red mushroom** and **1 brown mushroom** for his brews. | **32 bottles o' enchanting**, an extended **Fire Resistance** potion and an extended **Night Vision** potion |
-| **Pet the Turtles** | Right-click all six Oasis turtles: **Shelly**, **Sheldon**, **Tank**, **Pebble**, **Mossy** and **Squirt**. They wander all over The Oasis, in and out of the water. Look at one up close to see its name; `/turtles` shows who's left. | **$1,000**, the **Turtle Set** (a Turtle Shell helmet and matching green leather tunic, pants and boots) and **2 Turtle Master potions** |
+| **Pet the Turtles** | Right-click all six Oasis turtles: **Shelly**, **Sheldon**, **Tank**, **Pebble**, **Mossy** and **Squirt**. They stay in the main lake and on its shore, with **Squirt** in the deep end on the east side. Look at one up close to see its name; `/turtles` shows who's left. | **$1,000**, the **Turtle Set** (a Turtle Shell helmet and matching green leather tunic, pants and boots) and **2 Turtle Master potions** |
 
 If your inventory is full, the turtles' gifts drop at your feet.
 
