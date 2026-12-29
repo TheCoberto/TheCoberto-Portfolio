@@ -30,7 +30,7 @@ The kingdom is whole again, but it is far from at peace. Which side will you sta
 - **Bedrock on phone, PC or tablet:** add the server under **Play → Servers** with the same address and port 19132.
 - **Xbox, PlayStation or Switch:** sign into your Microsoft account in Minecraft, go to **Play → Friends → Add Friend** and add **KingdomCrobus**. The server is under **Joinable Friends**.
 
-Java and Bedrock players share the same world, chat and economy. Bedrock players may notice small differences (combat feel, menus), which are crossplay limits rather than bugs. Bedrock has no off-hand button, so use `/offhand` to swap the items in your two hands.
+Java and Bedrock players share the same world, chat and economy. Bedrock players may notice small differences (combat feel, menus), which are crossplay limits rather than bugs. Bedrock has no off-hand button, so use `/offhand` to swap the items in your two hands. Then tap to use the off-hand item (food, torches, pearls, rockets) whenever the item in your main hand does nothing. Bows, crossbows and tridents only work in the main hand.
 
 ### Starter Kit
 The first time you join, you get a free **Starter Kit**:
