@@ -95,7 +95,7 @@ Pick what sounds fun; you don't have to do everything. `/spawn` brings you back 
 - [ ] **Run a parkour course:** each course's prize can be won once an hour, up to $3,000 on Fred. See [Parkour](#parkour).
 - [ ] **Restock your stall:** if you have a [Market District](#market-district) stall, top up your chests; shoppers see your stock on the Market Board.
 
-Want more to do? Use `/bm` to look for [Shady Pete](#black-market) at Minecraft night. Bounties and NPC stock (Merchant, Brann and the Farmer) reset at midnight server time; Jobs quests reset at 4:00 server time.
+Want more to do? Try the two [Oasis quests](#quests), or use `/bm` to look for [Shady Pete](#black-market) at Minecraft night. Bounties and NPC stock (Merchant, Brann and the Farmer) reset at midnight server time; Jobs quests reset at 4:00 server time.
 
 ### Rules
 1. Be respectful to other players.
@@ -158,7 +158,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Azure**, **Verdant**, **Crimson** | The faction leaders. Each greets you with their faction's motto. Click one to see that faction and its members, or to join it. See [Factions](#factions). |
 | **Royal Guards** | Guard The Oasis. One points the way to the Treehouse Clan. |
 | **Judy** | Hangs out by the parkour and heckles your jumps. |
-| **Merlin** | A wizard in a cave at The Oasis, with a cozy hideaway and a small bedroom and kitchen behind him. His one-time quest asks you to give him one red and one brown mushroom for his brews; in return, he shares 32 bottles o' enchanting and extended Fire Resistance and Night Vision potions. |
+| **Merlin** | A wizard in a cave at The Oasis, with a cozy hideaway and a small bedroom and kitchen behind him. His one-time [quest](#quests) asks you to give him one red and one brown mushroom for his brews; in return, he shares 32 bottles o' enchanting and extended Fire Resistance and Night Vision potions. |
 | **Announcer** | At the [Practice Area](#practice-area): explains its keep-inventory rules. |
 | **Bo Billy** | An old friend from Jean's world. |
 | **Mr. Blub** | A swimmer you might spot around spawn. |
@@ -176,7 +176,7 @@ Click an NPC to talk to it. Some open a menu.
 | **Splash** | A dolphin who swims all around the Oasis water and leaps out with a splash now and then. Look at him up close to see his name. |
 | **Bubblegum** and **Blueberry** | Two axolotls, one pink and one blue, in the Oasis water. They swim around at night and sleep on the bottom by day, like real axolotls. Look at them up close to see their names. |
 | **Barnaby** | A villager who strolls around The Oasis by day and sleeps in one of the Oasis huts on the south edge at night. He has nothing to trade. |
-| **Shelly**, **Sheldon**, **Tank**, **Pebble**, **Mossy** and **Squirt** | The six Oasis turtles, in and around the lily pad lake. Look at one up close to see which it is. |
+| **Shelly**, **Sheldon**, **Tank**, **Pebble**, **Mossy** and **Squirt** | The six Oasis turtles, who wander all over The Oasis. Look at one up close to see which it is, and right-click to pet it. Pet all six for their [quest](#quests) to earn **$1,000**, the **Turtle Set** (a Turtle Shell helmet and green leather armor) and **2 Turtle Master potions**, once per player; `/turtles` shows which ones you still need. |
 | **Glow squids** | Eight of them in the deep water: four by the lily pad lake and four in the deep end on the east side. Dive down to see them glow. |
 
 #### Practice Area
@@ -433,6 +433,16 @@ Keep your stall stocked. A stall that sits empty for 2 weeks may be given to som
   - a **reading deck** over the lake next to the sand causeway, with bookshelves and a lectern (the Oasis's chiseled bookshelves are decoration: their books can't be taken)
   - a **hot spring** on the Warped Forest side: soul sand bubbles you up, and soul campfires steam beside it
   - the **Oasis Library** on the warped island north of the plaza: shelves, a loft, reading tables and lecterns
+
+### Quests
+Two quests to find at The Oasis. Each one can be finished **once per player**. For something new every day, see [Daily Bounties](#things-to-do-at-the-oasis) and [Jobs quests](#jobs).
+
+| Quest | What to do | Reward |
+|---|---|---|
+| **Merlin's Mushrooms** | Find **Merlin** in his cave at The Oasis and talk to him. Bring him **1 red mushroom** and **1 brown mushroom** for his brews. | **32 bottles o' enchanting**, an extended **Fire Resistance** potion and an extended **Night Vision** potion |
+| **Pet the Turtles** | Right-click all six Oasis turtles: **Shelly**, **Sheldon**, **Tank**, **Pebble**, **Mossy** and **Squirt**. They wander all over The Oasis, in and out of the water. Look at one up close to see its name; `/turtles` shows who's left. | **$1,000**, the **Turtle Set** (a Turtle Shell helmet and matching green leather tunic, pants and boots) and **2 Turtle Master potions** |
+
+If your inventory is full, the turtles' gifts drop at your feet.
 
 ### XP Trader
 Talk to the XP Trader at [The Oasis](#the-oasis-spawn) (or type `/xptrader`) to sell XP levels for **$10 a level**, up to **50 levels a day**. The menu sells 1, 5 or 10 levels; `/sellxp <levels>` sells any amount from anywhere, and `/sellxp` on its own shows how many you can still sell today. The limit resets at midnight (server time).
@@ -1225,6 +1235,8 @@ It can also show up out of nowhere. If chat says you're being **watched from abo
 ### Live Map
 Use `/map` or `/livemap` to open the BlueMap link. The map selector includes the Overworld, Nether, End, **Minigames**, **VIP Lounge**, **Hall of Fame** and **Winner's Club**.
 
+If it looks blocky or pixelated, open the map's menu, go to **Settings**, and under **Render Distance** raise **Hires layer** and turn on **Load hires while moving**. If the map lags, lower **Hires layer** instead.
+
 ### Discord
 In-game chat and the Discord chat channel are linked, so you can talk to players from your phone. Discord also has the Kingdom Board (factions and clans), the Market (a live market board, one message each for the Wandering Merchant, Brann and the Happy Harvest Farmer showing today's stock, a **Shop Updates** thread for new items and price changes, and a **Transactions** thread with trades, drinks, songs, big slot wins and successful Portal Paws purchases), the Leaderboard, and the live map link. The same rules apply in both places.
 
@@ -1305,6 +1317,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/event results` | The last [Faction War](#faction-war): who got what, by faction (prize money, bonuses, Winner's Club) |
 | `/event records` | The all-time [Faction War](#faction-war) records: wars won by each faction, the players with the most wars won, the best of each category, and your own totals |
 | `/fart` | 💨 Exactly what it sounds like (30-second cooldown) |
+| `/turtles` | Which of the six Oasis turtles you've petted for their [quest](#quests) |
 | `/bounties` | Today's [Daily Bounties](#things-to-do-at-the-oasis) and your progress |
 | `/keys` | The crate keys you hold (Bounty, Champion's, Stolen), where each one opens and how to earn it |
 | `/fortune` | Madame Zora reads your fortune (once a day) |
