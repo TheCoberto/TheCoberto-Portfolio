@@ -30,7 +30,27 @@ The kingdom is whole again, but it is far from at peace. Which side will you sta
 - **Bedrock on phone, PC or tablet:** add the server under **Play → Servers** with the same address and port 19132.
 - **Xbox, PlayStation or Switch:** sign into your Microsoft account in Minecraft, go to **Play → Friends → Add Friend** and add **KingdomCrobus**. The server is under **Joinable Friends**.
 
-Java and Bedrock players share the same world, chat and economy. Bedrock players may notice small differences (combat feel, menus), which are crossplay limits rather than bugs. Bedrock has no off-hand button, so use `/offhand` to swap the items in your two hands. Then tap to use the off-hand item (food, torches, pearls, rockets) whenever the item in your main hand does nothing. Bows, crossbows and tridents only work in the main hand.
+Java and Bedrock players share the same world, chat and economy. Bedrock players may notice small differences (combat feel, menus), which are crossplay limits rather than bugs. Bedrock has no off-hand button, so use `/offhand` to swap the items in your two hands. See [Off-Hand on Bedrock](#off-hand-on-bedrock) for what works there.
+
+### Off-Hand on Bedrock
+Bedrock has no off-hand button, so hold an item and type `/offhand` to move it to your other hand. Whatever was there comes back to your main hand. Then tap as usual to use it.
+
+| In your off-hand | Works? |
+|---|---|
+| Food, golden apples, drinkable potions | Yes. One tap eats or drinks the whole thing; attacking or switching items stops it |
+| Torches and other blocks, seeds | Yes |
+| Water and lava buckets, flint and steel, bone meal | Yes |
+| Ender pearls, snowballs, eggs, wind charges, splash and lingering potions, bottles o' enchanting | Yes |
+| Fishing rod | Yes |
+| Rockets while gliding | Yes |
+| Shield, Totem of Undying | Yes. Sneak to block with a shield; a totem works by itself |
+| Bow, crossbow, trident, spear, goat horn, brush, spyglass | No, main hand only |
+| Anything you use on a mob or player, like feeding or leads | No, main hand only |
+
+- **Your main hand goes first.** The off-hand item is used when the item in your main hand does nothing, so a sword or pickaxe works well.
+- **Keep something in your main hand.** With it empty you can still place blocks, but you can't eat or throw by tapping the air.
+- Tapping a chest or door opens it as normal.
+- `/offhand` works in PvP fights too.
 
 ### Starter Kit
 The first time you join, you get a free **Starter Kit**:
@@ -1288,7 +1308,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/bounties` | Today's [Daily Bounties](#things-to-do-at-the-oasis) and your progress |
 | `/keys` | The crate keys you hold (Bounty, Champion's, Stolen), where each one opens and how to earn it |
 | `/fortune` | Madame Zora reads your fortune (once a day) |
-| `/offhand` | Swaps the items in your main hand and off-hand, like pressing F on Java. Works in PvP fights too |
+| `/offhand` | Swaps the items in your main hand and off-hand, like pressing F on Java. Works in PvP fights too. [What works on Bedrock](#off-hand-on-bedrock) |
 | `/links` | Links to the wiki, the live map and Discord (or `/wiki`, `/map`, `/discord`). Clickable on Java; on Bedrock you get the address to type plus a pop-up |
 
 ### Travel Commands
