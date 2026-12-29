@@ -30,7 +30,7 @@ The kingdom is whole again, but it is far from at peace. Which side will you sta
 - **Bedrock on phone, PC or tablet:** add the server under **Play → Servers** with the same address and port 19132.
 - **Xbox, PlayStation or Switch:** sign into your Microsoft account in Minecraft, go to **Play → Friends → Add Friend** and add **KingdomCrobus**. The server is under **Joinable Friends**.
 
-Java and Bedrock players share the same world, chat and economy. Bedrock players may notice small differences (combat feel, menus, the off-hand), which are crossplay limits rather than bugs.
+Java and Bedrock players share the same world, chat and economy. Bedrock players may notice small differences (combat feel, menus), which are crossplay limits rather than bugs. Bedrock has no off-hand button, so use `/offhand` to swap the items in your two hands.
 
 ### Starter Kit
 The first time you join, you get a free **Starter Kit**:
@@ -1288,6 +1288,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/bounties` | Today's [Daily Bounties](#things-to-do-at-the-oasis) and your progress |
 | `/keys` | The crate keys you hold (Bounty, Champion's, Stolen), where each one opens and how to earn it |
 | `/fortune` | Madame Zora reads your fortune (once a day) |
+| `/offhand` | Swaps the items in your main hand and off-hand, like pressing F on Java. Works in PvP fights too |
 | `/links` | Links to the wiki, the live map and Discord (or `/wiki`, `/map`, `/discord`). Clickable on Java; on Bedrock you get the address to type plus a pop-up |
 
 ### Travel Commands
@@ -1406,7 +1407,7 @@ Use the address with port **19132**. On Xbox, PlayStation or Switch, add **Kingd
 They're Peaceful, still under [Newbie Protection](#newbie-protection), or you're in a [safe zone](#safe-zones) (The Oasis, the Ice Bridge, Nether spawn).
 
 ### Do loot chests get emptied by whoever finds them first?
-No. Every player gets **their own loot** from dungeon and structure chests, so you can still loot a structure someone else already raided.
+No. Every player gets **their own loot** from dungeon and structure chests, so you can still loot a structure someone else already raided. That includes the elytra on End ships.
 
 ### How do I report a cheater?
 In game, pick **Report a Player** in the compass menu (or type `/reportmenu`) and click their head. You can also tell staff on [Discord](#discord), with a screenshot or clip if you can. The server also runs anti-cheat, and **X-ray doesn't work here**: hidden ores show up as stone until you're right next to them.
