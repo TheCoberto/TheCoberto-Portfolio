@@ -26,7 +26,7 @@ The kingdom is whole again, but it is far from at peace. Which side will you sta
 **Season 7.** The Kingdom is the server's sixth and seventh seasons. Season 6 was the founding year: the kingdom was still being built, and it had its share of growing pains. Now, in Season 7, it's thriving: factions, weekly events, minigames and a busy market. The seasons before it (Blocky Playground, The Blockiest SMP, Jean's Bean Burrito and Broken Crown) are kept as [Legacy Worlds](wiki.html?w=legacy) you can still visit. The whole history is on the [Seasons wiki](wiki.html?w=seasons).
 
 ### Joining
-- **Java:** add `crobus.minecraft.best` under **Multiplayer → Add Server**.
+- **Java:** add `crobus.minecraft.best` under **Multiplayer → Add Server**. The server runs 26.3, and you can also join with 26.4 or 26.4.1.
 - **Bedrock on phone, PC or tablet:** add the server under **Play → Servers** with the same address and port 19132.
 - **Xbox, PlayStation or Switch:** sign into your Microsoft account in Minecraft, go to **Play → Friends → Add Friend** and add **KingdomCrobus**. The server is under **Joinable Friends**.
 
