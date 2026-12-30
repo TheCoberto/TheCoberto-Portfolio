@@ -230,7 +230,7 @@ Home of the server's top player.
 #### The World
 - **World Border**: the Overworld and the Nether have a border, scaled 1:8 like Nether travel, so Nether highways still work but can't take you past the edge.
 - **Area Titles**: a title pops up when you walk into a named area.
-- **One Player Sleep**: only one player needs to sleep to skip the night and clear the weather.
+- **One Player Sleep**: only one player needs to sleep to skip the night and clear the weather. The exception: some nights [the moon](#the-moon) won't let you.
 - **Live Map**: the server has a live web map of the world, builds and online players. Type `/map` for the link (it's also in the [Discord](#discord)). Other players can see you on it too. Tilt the camera toward the horizon and look at the sky: someone is watching over the world.
 
 ## Land and Protection
@@ -674,7 +674,7 @@ In game, every big moment shows **on your screen with a sound**: an event coming
 1. **Prep (Saturday to Monday):** the war is announced. Gear up, and **switch factions now if you want**.
 2. **Battle (Monday to Saturday):** **switching, leaving and rejoining factions are locked**, but players who have never had a faction can still make their first choice. Four things count for your faction:
    - ⚔️ **Kills** of players from other factions
-   - 💰 **Money earned** (jobs, selling, shops and Daily Bounties; slots and Blackjack winnings, Parkour prizes, DailyRewards, `/pay` transfers and Essentials `/eco give` or `/eco set` command grants don't count)
+   - 💰 **Money earned** (jobs, selling, shops and Daily Bounties; slots and Blackjack winnings, Parkour prizes, money from [the moon](#the-moon), DailyRewards, `/pay` transfers and Essentials `/eco give` or `/eco set` command grants don't count)
    - 🚩 **Control Point time**: every second your faction holds a [Control Point](#control-points). For your own score, the Fighters who capture a point earn its time for as long as the faction holds it, and standing in a held point's ring counts too
    - 🛠️ **Service**: **10** for each [Daily Bounty](#things-to-do-at-the-oasis) you finish, and **1** for each hostile mob you kill (up to 100 a day; mobs from spawners don't count). **Peaceful players can help here too.**
 3. **Results (Saturday):** each category ranks the factions (3, 2 and 1 points). **The most points wins.** Everyone who helped is paid by their faction's place: **$2,000 / $1,000 / $500**. The top player in each category (top killer, top earner, top point-holder, top servant) gets **$1,500** more. Everyone who helped the **winning faction** also gets into the [Winner's Club](#winners-club) until the next war's winners take over. Then the next war is announced.
@@ -1231,6 +1231,23 @@ It can also show up out of nowhere. If chat says you're being **watched from abo
 - You need the **server resource pack** (accept it when you join).
 - **Bedrock:** if it starts while you're online, rejoin to see it.
 - Shaders can hide it.
+
+**Moon moods:** when the face is up, the moon is in a mood until sunrise. Chat usually gives you a hint.
+
+| Mood | What happens |
+|---|---|
+| **Lucky** | Luck for 20 minutes, and monsters sometimes drop something extra |
+| **Big Brain** | Double XP from mobs and mining |
+| **Payday** | Monsters drop $2-6, up to $150 each a night |
+| **Witching Hour** | Many more witches, with better drops |
+| **All Eyes** | Far more [Eyes in the Dark](#eyes-in-the-dark), and more [Herobrine](#herobrine) |
+| **Something Big** | Much better odds of a [boss](#bosses). Mutant Creepers the moon brings don't break blocks |
+| **Moon Tax** | $5 from everyone online, and one of you gets it all |
+
+- **Sleeping:** you can't sleep through a bad mood. You can sleep through the good ones, but that ends them for everyone (Luck still lasts its 20 minutes).
+- **Safe places:** bad moods don't reach safe zones like The Oasis, or the Minigames world.
+- Moods only happen in the main world, and mobs from spawners don't give the bonuses.
+- Some say the moon has other moods. Nobody believes them.
 
 ## Community and Extras
 
