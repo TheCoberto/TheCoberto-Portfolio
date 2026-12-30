@@ -444,6 +444,8 @@ Two quests to find at The Oasis. Each one can be finished **once per player**. F
 
 If your inventory is full, the turtles' gifts drop at your feet.
 
+`/quests` shows which ones you've done and everyone who has finished them. The newest finishers are also on the **Quests Completed** board in the [Hall of Fame](#hall-of-fame). A finished Merlin quest can take a few minutes to appear.
+
 ### XP Trader
 Talk to the XP Trader at [The Oasis](#the-oasis-spawn) (or type `/xptrader`) to sell XP levels for **$10 a level**, up to **50 levels a day**. The menu sells 1, 5 or 10 levels; `/sellxp <levels>` sells any amount from anywhere, and `/sellxp` on its own shows how many you can still sell today. The limit resets at midnight (server time).
 
@@ -551,7 +553,7 @@ A private lounge in its own world, only for VIPs (and staff). It has a full ench
 ### Hall of Fame
 `/halloffame` · `/hof` (or **Hall of Fame** in the Warps menu)
 
-Open to everyone. A trophy hall in its own world with every event champion on the wall: the newest winners, who has the most wins, the current Faction War champions, a **Legends** wall of past build contests and quests, and how to get into the Winner's Club. It has its own **Music Selector** too. `/halloffame leave` takes you back.
+Open to everyone. A trophy hall in its own world with every event champion on the wall: the newest winners, who has the most wins, the current Faction War champions, a **Legends** wall of past build contests and quests, a **Quests Completed** board for the [Oasis quests](#quests), and how to get into the Winner's Club. It has its own **Music Selector** too. `/halloffame leave` takes you back.
 
 #### Legends
 The winners of past build contests and quests, from before the weekly events:
@@ -1319,6 +1321,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/event results` | The last [Faction War](#faction-war): who got what, by faction (prize money, bonuses, Winner's Club) |
 | `/event records` | The all-time [Faction War](#faction-war) records: wars won by each faction, the players with the most wars won, the best of each category, and your own totals |
 | `/fart` | 💨 Exactly what it sounds like (30-second cooldown) |
+| `/quests` | The Oasis [quests](#quests), which you've done, and who has finished them |
 | `/turtles` | Which of the six Oasis turtles you've petted for their [quest](#quests) |
 | `/bounties` | Today's [Daily Bounties](#things-to-do-at-the-oasis) and your progress |
 | `/keys` | The crate keys you hold (Bounty, Champion's, Stolen), where each one opens and how to earn it |
