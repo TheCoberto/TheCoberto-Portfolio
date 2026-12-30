@@ -1224,30 +1224,41 @@ Very rarely (about 1 in 2,000), a creeper or skeleton spawning in the overworld 
 > Natural Mutant Creepers despawn after 5 minutes without any players within 48 blocks; summoned ones stay until killed. Their blasts still break blocks when `mobGriefing` is on, so fight them away from your base.
 
 #### The Moon
-Some nights the moon looks... different. It's random (most nights it's just the moon) and it's gone by sunrise.
+Some nights the moon looks... different. A face comes up at dusk, chat says **The moon is watching tonight...**, and it's gone by sunrise.
 
-It can also show up out of nowhere. If chat says you're being **watched from above**, look up.
+**When the face comes up**
+- Each night has a **10% chance**, rolled at dusk.
+- After a face night, the next **2 nights** are always plain. On average it's about 1 night in 12.
+- It can also show up out of nowhere. If chat says you're being **watched from above**, look up. That's only the face: it brings no mood, and it can leave before sunrise.
 
+**If you can't see it**
 - You need the **server resource pack** (accept it when you join).
 - **Bedrock:** if it starts while you're online, rejoin to see it.
 - Shaders can hide it.
 
-**Moon moods:** when the face is up, the moon is in a mood until sunrise. Chat usually gives you a hint.
+**Moon moods**
 
-| Mood | What happens |
-|---|---|
-| **Lucky** | Luck for 20 minutes, and monsters sometimes drop something extra |
-| **Big Brain** | Double XP from mobs and mining |
-| **Payday** | Monsters drop $2-6, up to $150 each a night |
-| **Witching Hour** | Many more witches, with better drops |
-| **All Eyes** | Far more [Eyes in the Dark](#eyes-in-the-dark), and more [Herobrine](#herobrine) |
-| **Something Big** | Much better odds of a [boss](#bosses). Mutant Creepers the moon brings don't break blocks |
-| **Moon Tax** | $5 from everyone online, and one of you gets it all |
+Every face night, the moon is in one mood until sunrise. About 40% are good, 30% are bad and 30% are Moon Tax.
 
-- **Sleeping:** you can't sleep through a bad mood. You can sleep through the good ones, but that ends them for everyone (Luck still lasts its 20 minutes).
-- **Safe places:** bad moods don't reach safe zones like The Oasis, or the Minigames world.
-- Moods only happen in the main world, and mobs from spawners don't give the bonuses.
-- Some say the moon has other moods. Nobody believes them.
+| Mood | Chance | What happens |
+|---|---|---|
+| 🍀 **Lucky** | 14% | Luck for 20 minutes, and monsters have a 25% chance to drop one extra item (never gear) |
+| 🧠 **Big Brain** | 13% | Double XP from mobs and mining |
+| 💰 **Payday** | 13% | Monsters drop $2-6 each, up to $150 per player that night |
+| 🧙 **Witching Hour** | 8% | 1 in 4 zombies, skeletons, creepers and spiders that spawn is a witch instead. Witches also drop 2-5 glowstone dust or redstone, with a 20% chance of 1-3 bottles o' enchanting |
+| 👁️ **All Eyes** | 8% | About 40 times as many [Eyes in the Dark](#eyes-in-the-dark), and 10 times as much [Herobrine](#herobrine) |
+| 💥 **Something Big** | 6% | [Bosses](#bosses) are about 40 times as likely, with up to 2 extra that night. Mutant Creepers the moon brings don't break blocks |
+| 💸 **Moon Tax** | 30% | $5 from everyone online, and one of you gets it all. Needs at least 2 players online |
+| ❓ **???** | 8% | Some say the moon has another mood. Nobody believes them |
+
+> The same mood never comes twice in a row, so over time Moon Tax is closer to 1 in 4.
+
+**The rules**
+- **Sleeping:** you can't sleep through a bad mood, in a bed or with `/sleep`. You can sleep through the good ones and Moon Tax, but that ends the mood for everyone (Luck still lasts its 20 minutes).
+- **Where:** moods only happen in the main world. The Nether, the End and the Minigames world are left alone, except that Moon Tax reaches everyone online.
+- **Safe zones:** the bad moods leave you alone in safe zones like The Oasis.
+- **Farms:** mobs from spawners don't give the bonuses.
+- **Faction War:** money from the moon doesn't count as money earned.
 
 ## Community and Extras
 
