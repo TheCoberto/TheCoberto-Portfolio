@@ -1457,6 +1457,9 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 ### I died. Where are my items?
 In your [grave](#graves), right where you died. Only you can open it, and it lasts 3 hours. Bring armor: whatever killed you may still be there. You also lost 1% of your balance to the [Death Tax](#death-tax).
 
+### I got a new Minecraft account. Can I keep my stuff?
+Yes. Join once on the new account, then ask staff to move you over. Your claims, claim blocks, money, Discord link and [VIP](#vip-perks) go to the new account, your homes are copied to it, and your old one stays trusted on your claims so you can play on both. Your [job](#jobs) levels and points can move too if you ask, but your old account then starts those jobs again. Items don't move by themselves: put them in a chest in your claim. Pets and ChestShops stay on the old account.
+
 ### Someone griefed or robbed my base!
 If it was **inside your claim**, tell staff: every block is logged and can be rolled back. If it was **outside a claim**, it's allowed ([rule 4](#rules)), and it can't be undone. [Claim](#land-claims) everything you care about with a golden shovel.
 
