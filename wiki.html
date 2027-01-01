@@ -241,6 +241,12 @@
         .theme-portfolio .search input { font-family: 'Segoe UI', Arial, sans-serif; font-size: 1rem; color: #eee; background: rgba(255,255,255,.03); border: 1px solid rgba(200,146,249,.3); border-radius: 10px; box-shadow: none; }
         .theme-portfolio .search input:focus { box-shadow: 0 0 12px rgba(200,146,249,.35); }
         .theme-portfolio .wiki { font-family: 'Segoe UI', Arial, sans-serif; font-size: 1rem; }
+        /* Pictures: a paragraph of ![alt](url "caption") becomes a gallery. All are 1280x720. */
+        .wiki .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; margin: 16px 0; }
+        .wiki .gallery.one { max-width: 560px; }
+        .wiki .gallery figure { margin: 0; }
+        .wiki .gallery img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; box-sizing: border-box; border: 1px solid rgba(255,255,255,.15); }
+        .wiki .gallery figcaption { margin-top: 6px; text-align: center; font-size: .9em; opacity: .8; }
         .theme-portfolio .wiki section { background: rgba(255,255,255,.02); border: 1px solid rgba(200,146,249,.2); border-radius: 12px; box-shadow: none; }
         .theme-portfolio .wiki h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 1.35rem; font-weight: 700; color: rgb(200,146,249); text-shadow: 0 0 10px rgba(200,146,249,.4); border-image: linear-gradient(90deg, rgba(200,146,249,.6), transparent) 1; border-bottom-width: 1px; }
         .theme-portfolio .wiki h3 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 1.1rem; font-weight: 600; color: #e4c8ff; text-shadow: none; }
@@ -623,6 +629,23 @@
                 wrap.className = 'table-wrap';
                 t.replaceWith(wrap);
                 wrap.appendChild(t);
+            });
+
+            // Pictures on their own in a paragraph become a gallery; click one to see it full size.
+            wiki.querySelectorAll('p').forEach(p => {
+                const imgs = [...p.querySelectorAll('img')];
+                if (!imgs.length || p.textContent.trim()) return;
+                const gallery = document.createElement('div');
+                gallery.className = imgs.length > 1 ? 'gallery' : 'gallery one';
+                imgs.forEach(img => {
+                    const fig = document.createElement('figure'), a = document.createElement('a');
+                    a.href = img.src; a.target = '_blank'; a.rel = 'noopener';
+                    img.loading = 'lazy'; img.width = 1280; img.height = 720;
+                    a.append(img); fig.append(a);
+                    if (img.title) { const c = document.createElement('figcaption'); c.textContent = img.title; fig.append(c); img.removeAttribute('title'); }
+                    gallery.append(fig);
+                });
+                p.replaceWith(gallery);
             });
 
             // Faction names in their Minecraft colors (the Kingdom's factions only).

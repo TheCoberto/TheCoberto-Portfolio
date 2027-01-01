@@ -5,6 +5,9 @@
 ### Welcome to the Kingdom
 Kingdom of Crobus is a community Minecraft survival server for Java and Bedrock. It plays like vanilla, with extras on top: a player-run economy, jobs, shops, land claims, factions and clans, optional PvP, and plenty of quality-of-life features. There's no single goal. Build, trade, fight or explore: play your way.
 
+![Lily pads on the Oasis lake at sunset](https://thecoberto.com/images/wiki/kingdom-oasis-lake.jpg "The Oasis lake at sunset")
+![The Oasis plaza with its campfire, benches and huts](https://thecoberto.com/images/wiki/kingdom-oasis-plaza.jpg "The Oasis plaza")
+
 ### The Story So Far
 
 The old kingdom fell in the war of the [Broken Crown](wiki.html?w=legacy#broken-crown). In the aftermath, the kingdom stood divided.
@@ -119,6 +122,9 @@ For smaller offenses, staff can put you in **jail** instead of banning you. Jail
 `/warp oasis` · `/spawn`
 
 The heart of the server, where everyone starts.
+
+![Wooden garden bridges winding above the Oasis at night](https://thecoberto.com/images/wiki/kingdom-hanging-gardens.jpg "The Hanging Gardens at night")
+
 - **Observatory and Hanging Gardens**: climb the ladder on the obsidian tower by the End portal to explore the observatory and its garden bridges.
 - **End portal**: the main end-stone area around it has a Soul Sand Valley biome, while remaining in the Overworld.
 - **Oasis Kitchen and Pantry**: an open kitchen beside the Oasis Library, with two furnaces, a smoker, a campfire and a crafting table. Bring food and fuel; the two pantry chests are shared, not private, and don't restock automatically.
@@ -199,10 +205,14 @@ Near the server owner's base.
 
 Home of the Treehouse Clan, and the admin's base.
 
+![Lantern-lit treehouses above the jungle under a full moon](https://thecoberto.com/images/wiki/kingdom-treehouses.jpg "The treehouses by moonlight")
+
 #### Ice Bridge
 `/warp ice`
 
 A bridge of ice, and a [safe zone](#safe-zones): no PvP there.
+
+![A blue ice bridge high above the jungle with the sun behind its tower](https://thecoberto.com/images/wiki/kingdom-ice-bridge.jpg "The Ice Bridge at sunrise")
 
 #### DDogg's Base
 Home of the server's top player.
@@ -1030,6 +1040,9 @@ Faction-mates can't hurt each other (see [Who Can Hurt Who](#who-can-hurt-who));
 
 To see who's in a faction, right-click its banner in the faction menu, or type `/factionmembers <azure|verdant|crimson>` (`/fmembers`). Online members show first.
 
+![An arch in faction colors: blue, red and green](https://thecoberto.com/images/wiki/kingdom-faction-arch.jpg "The faction arch at The Oasis")
+![The Azure and Verdant leaders either side of the red Crimson pillar](https://thecoberto.com/images/wiki/kingdom-faction-leaders.jpg "The faction leaders")
+
 #### Faction HQs
 Each faction has its own headquarters: type `/hq` (or pick **Faction HQ** in the Warp Menu or compass menu) to go to yours.
 - 🔵 **Azure Order** on the ocean coast, 🟢 **Verdant Syndicate** in a dark forest, 🔴 **Crimson Dominion** in the badlands.
@@ -1202,6 +1215,8 @@ Either way, it can't hurt you while disguised, but it turns into [the Shifter](#
 - **What you'll see:** a figure 28-48 blocks away, watching. He moves when you look away, and freezes when you catch him. Torches near him go out.
 - **Danger: no.** He never attacks.
 - **What to do:** look back at him if you dare. Walk within 7 blocks or hit him and he's gone.
+
+![A figure with blank white eyes standing in the grass](https://thecoberto.com/images/wiki/kingdom-herobrine.jpg "You were not supposed to get this close")
 
 #### Eyes in the Dark
 - **What you'll see:** pale, blinking eyes in dark places.

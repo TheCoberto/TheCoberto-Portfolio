@@ -111,6 +111,13 @@ There are 57, in a random order, and none repeats until all of them have been sh
 - **Classics:** Crash Bandicoot, Toy Story 2, EarthBound's Giygas, Harry Potter on PS1 and the Sims 2 Grim Reaper
 - **Also:** Minecraft, Grounded, Fallout, Mass Effect 3, Don't Starve, Dive or Die and Deadlock's Mr. Wobble
 
+![The glowing underside of a Reefback in Subnautica](https://thecoberto.com/images/wiki/live-reefback.jpg "Subnautica: the Reefback")
+![A Crabsquid staring at the camera in Subnautica](https://thecoberto.com/images/wiki/live-crabsquid.jpg "Subnautica: the Crabsquid")
+![Spyro in front of a cave shaped like a skull](https://thecoberto.com/images/wiki/live-spyro-skull-cave.jpg "Spyro: the skull cave")
+![A burning Oblivion gate](https://thecoberto.com/images/wiki/live-oblivion-gate.jpg "Oblivion gate")
+![A dragon statue over a village at night in Minecraft](https://thecoberto.com/images/wiki/live-dragon.jpg "Minecraft: the dragon")
+![A dark house with glowing green windows in Minecraft](https://thecoberto.com/images/wiki/live-haunted-house.jpg "Minecraft: the haunted house")
+
 ### Hidden faces
 
 Some backgrounds are inside jokes.
@@ -122,6 +129,9 @@ Some backgrounds are inside jokes.
 | DJ Waldo | Crobus, behind the decks, as Waldo |
 | The Andylizer | Andy as a music visualizer |
 
+![Hengis the Browless in a pointy hat, hands on hips](https://thecoberto.com/images/wiki/live-hengis.jpg "Hengis the Browless")
+![Peprika at a supermarket checkout](https://thecoberto.com/images/wiki/live-peprika.jpg "Peprika")
+
 ## The Cast
 
 ### The dinosaurs
@@ -130,9 +140,13 @@ The blue dinosaur on the big screens walks along the letters, sniffs around, nap
 
 In other scenes a Crobusaurus roams the picture. That's a [desktop pet](https://github.com/TheCoberto/Crobusaurus) Crobus made, with four species: Crobusaurus, Bigjaw, Swiftclaw and Longneck.
 
+![Four cartoon dinosaurs: green, red, blue and tan](https://thecoberto.com/images/wiki/live-crobusaurus.jpg "Crobusaurus, Bigjaw, Swiftclaw and Longneck")
+
 ### Andy and Cobert Jackson
 
 Andy is Andrew Jackson, and he likes to peek in from the edge of the screen. Cobert Jackson is what you get when Andy and Crobus are merged into one person. They take turns, and they both headbang.
+
+![Portraits of Andy, Cobert Jackson and Eerie Andy in the style of a banknote](https://thecoberto.com/images/wiki/live-andy-and-cobert.jpg "Andy, Cobert Jackson and Eerie Andy")
 
 ### Eerie Andy
 
@@ -140,16 +154,21 @@ Every few visits, it isn't Andy. It's Eerie Andy. He also has his own screen tra
 
 ### The coffee mug
 
-A horned monster mug that lives in the corner of nearly every scene.
+A classic diner mug that lives in the corner of nearly every scene.
 
 - It drains over about 30 minutes.
 - **Every chat message tops it up by 4%**, so a quiet chat means a thirsty mug.
-- Its eyes turn red when it's nearly empty. When it's empty, it falls asleep.
+- You can see the coffee sink. When it runs out, all that's left is a coffee ring.
 - Subs and cheers turn it gold and bottomless for 5 minutes.
+
+![The mug full, running low, empty and gold](https://thecoberto.com/images/wiki/live-coffee-mug.jpg "The mug, from full to empty to gold")
 
 ### Gidget and Pippy
 
 The two cats on the game scenes. Gidget is the tabby holding out both paws. Pippy is the dark tabby in the orange Halloween spider collar.
+
+![A tabby cat holding out both front paws](https://thecoberto.com/images/wiki/live-gidget.jpg "Gidget")
+![A dark tabby cat in an orange Halloween collar](https://thecoberto.com/images/wiki/live-pippy.jpg "Pippy")
 
 ## Music
 
