@@ -185,6 +185,8 @@ Crobus' two cats. Type `!cat` and one of them pops up to dance, taking turns. Gi
 
 Type `!dance` or `!party` and everyone comes out for 20 seconds: Gidget, Pippy, Andy, Cobert Jackson and two dinosaurs, under a disco ball with lights and confetti. They dance to the beat of whatever is playing. There are no dance parties on the game scenes, so nobody misses the action.
 
+![Gidget, Pippy, Andy, Cobert Jackson and two dinosaurs dancing under a disco ball](https://thecoberto.com/images/wiki/live-dance-party.jpg "Dance party")
+
 ## Music
 
 ### Now playing
