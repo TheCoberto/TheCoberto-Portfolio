@@ -203,7 +203,7 @@ A pixel-art card with a cassette tape shows the title and artist of the current 
 | Minecraft server | A smaller card at the bottom |
 | Other games and desktop scenes | The small card, for 10 seconds when a new song starts |
 
-When the music stops, so do the reels, and the card fades away after about half a minute.
+When the music stops, so do the reels, and the card fades away after about 10 seconds.
 
 When the song is one of Crobus' own, the card turns pink and says "Music by CASTAFRAY".
 
