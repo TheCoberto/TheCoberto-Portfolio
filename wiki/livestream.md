@@ -195,7 +195,7 @@ A row of bars along the bottom of the big screens, DJ Cam and DinoDance that bou
 
 ### CASTAFRAY
 
-[CASTAFRAY](https://soundcloud.com/castafraymusic) is Crobus' own music. When one of those songs starts, a spinning CASTAFRAY logo appears at the top of the screen. It stays for the whole song on the big screens, and for a few seconds in nearly every other scene.
+[CASTAFRAY](https://soundcloud.com/castafraymusic) is Crobus' own music. When one of those songs starts, a spinning CASTAFRAY logo appears at the top of the screen for a few seconds, in nearly every scene.
 
 There's also a DJ scene with a camera on the decks, a spinning logo, two dancing dinosaurs and the visualizer.
 
