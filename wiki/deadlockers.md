@@ -4,6 +4,10 @@
 
 **Deadlockers** is TheCoberto's Discord for people who play Deadlock. Find a team, share builds and check your stats.
 
+![The Deadlockers server icon: Dynamo with a glowing face in a dark helmet](https://thecoberto.com/images/wiki/deadlock-server-icon.jpg "The server icon")
+![Paige standing in a circle of green candles in front of a cauldron](https://thecoberto.com/images/wiki/deadlock-ritual.jpg "Ready to play?")
+
+
 - **Invite:** [discord.gg/WSMSJWWPq7](https://discord.gg/WSMSJWWPq7)
 
 ### Onboarding Questions
@@ -33,6 +37,12 @@ Everything except the admin channels is open as soon as you join. No role unlock
 | #off-topic | Everything else, and welcome messages | Everyone |
 | Sanctuary, Rankaroo | Voice channels | Everyone |
 | #admin-chat, #logs | The team's chat and logs | Admin and Moderator |
+
+![Paige dodging a laser beam in the street](https://thecoberto.com/images/wiki/deadlock-paige-fight.jpg "Paige, mid-fight")
+![Dynamo standing in a wave of purple light](https://thecoberto.com/images/wiki/deadlock-dynamo-training.jpg "Dynamo in training")
+![Dynamo crouching by a city street at night](https://thecoberto.com/images/wiki/deadlock-city.jpg "Out in the city")
+
+Got a better one? Post it in #showcase.
 
 ### Past Channels
 
@@ -67,6 +77,10 @@ Your rank role comes from your real rank, so nobody can fake it.
 | Chat Revive | Pick *Chat Revive* in Channels & Roles |
 | Admin, Moderator | Given by TheCoberto |
 | Clanker | Bots only |
+
+![Dynamo on the match results screen](https://thecoberto.com/images/wiki/deadlock-dynamo.jpg "Dynamo")
+![Ivy on the match results screen](https://thecoberto.com/images/wiki/deadlock-ivy.jpg "Ivy")
+![Paige by a park in the city](https://thecoberto.com/images/wiki/deadlock-paige.jpg "Paige")
 
 ## Bots
 

@@ -122,9 +122,6 @@ For smaller offenses, staff can put you in **jail** instead of banning you. Jail
 `/warp oasis` · `/spawn`
 
 The heart of the server, where everyone starts.
-
-![Wooden garden bridges winding above the Oasis at night](https://thecoberto.com/images/wiki/kingdom-hanging-gardens.jpg "The Hanging Gardens at night")
-
 - **Observatory and Hanging Gardens**: climb the ladder on the obsidian tower by the End portal to explore the observatory and its garden bridges.
 - **End portal**: the main end-stone area around it has a Soul Sand Valley biome, while remaining in the Overworld.
 - **Oasis Kitchen and Pantry**: an open kitchen beside the Oasis Library, with two furnaces, a smoker, a campfire and a crafting table. Bring food and fuel; the two pantry chests are shared, not private, and don't restock automatically.
@@ -213,6 +210,7 @@ Home of the Treehouse Clan, and the admin's base.
 A bridge of ice, and a [safe zone](#safe-zones): no PvP there.
 
 ![A blue ice bridge high above the jungle with the sun behind its tower](https://thecoberto.com/images/wiki/kingdom-ice-bridge.jpg "The Ice Bridge at sunrise")
+![A lantern-lit wooden bridge winding through the night towards the Ice Bridge](https://thecoberto.com/images/wiki/kingdom-bridge-to-ice-bridge.jpg "The wooden bridge that leads to it")
 
 #### DDogg's Base
 Home of the server's top player.
