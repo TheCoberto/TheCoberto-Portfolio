@@ -78,7 +78,9 @@ You earn Channel Points on Twitch just by watching. Prices can change, so check 
 
 Redeem **Open Swear Jar** and a jar appears on screen for the rest of the stream. While it's open, every swear drops in a coin, and **one swear is one pushup**. At the end, it shows how many pushups Crobus owes.
 
-It only needs to be opened once per stream, so check for the jar before you redeem it.
+Between swears it shrinks to a small jar with the pushup count. On the game scenes it hides instead, and pops up for 10 seconds whenever the count changes.
+
+It only needs to be opened once per stream. If you can't see the jar during a game, ask in chat whether it's already open before you redeem it.
 
 ### Bits
 
