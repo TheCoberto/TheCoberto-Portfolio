@@ -1,0 +1,221 @@
+# Livestream Wiki
+
+## Where to Watch
+
+Crobus goes live on four sites at once. It's the same show on all of them, so pick your favorite.
+
+| Site | Channel |
+| --- | --- |
+| Twitch (main) | [crobuslive](https://www.twitch.tv/crobuslive) |
+| YouTube | [TheCrobus](https://www.youtube.com/@TheCrobus) |
+| Kick | [thecrobus](https://kick.com/thecrobus) |
+| Rumble | [Cobert0](https://rumble.com/user/Cobert0) |
+
+Every chat is combined on screen, so a message from any site shows up for everyone watching.
+
+### When is the next stream
+
+Streams are usually on a Saturday, but the time changes from week to week. For a heads-up, join the [House of Horrors](https://discord.gg/XttGMkj) Discord or follow on Twitch.
+
+### What gets played
+
+Games change with the mood. Regulars and past picks include Dead by Daylight, Deadlock, Grounded, Hogwarts Legacy, Minecraft, Phasmophobia, Spyro, Subnautica, Supermarket Together and Virtual Villagers. Minecraft streams are often on the [Crobus SMP](wiki.html?w=crobus), and anyone can join at `crobus.minecraft.best`.
+
+## Chat Commands
+
+### Overlay commands
+
+Type these in chat on any site.
+
+| Command | What happens | Works on |
+| --- | --- | --- |
+| `!dino` | The dinosaur jumps and roars | The three big screens |
+| `!andy` | Andy pops in from the edge | The three big screens |
+| `!cobert` | Cobert Jackson pops in | The three big screens |
+| `!eerie` | Eerie Andy pops in, if you dare | The three big screens |
+| `!coffee` or `!refill` | Fills the coffee mug | Any scene with the mug |
+
+The [three big screens](#the-big-screens) are Starting Soon, Be Right Back and Thanks for Watching. The dino, Andy, Cobert and Eerie Andy can each be called once every 30 seconds, and the mug can be refilled once a minute.
+
+### Info commands
+
+The chat bot answers these on Twitch.
+
+| Command | What you get |
+| --- | --- |
+| `!discord` | The Discord invite |
+| `!bitrewards` | What you can get with Bits |
+| `!coberto` | TheCoberto, Crobus' creepy other channel |
+
+## Rewards
+
+### Channel Points
+
+You earn Channel Points on Twitch just by watching. Prices can change, so check the rewards menu in chat.
+
+| Reward | Points |
+| --- | ---: |
+| Chuggerz | 100 |
+| Posture Check | 100 |
+| Streetchhhhh | 250 |
+| Emote-only chat | 700 |
+| Ambient Noise | 750 |
+| Suggest a Poll | 1,000 |
+| Ban an in-game action for 5 minutes | 1,500 |
+| Meme Break | 2,000 |
+| Play some music | 2,250 |
+| Timeout Somebody Else | 2,500 |
+| Open Swear Jar | 2,750 |
+| Education | 3,000 |
+| Choose the loadout/build | 3,500 |
+| Pick some music | 4,500 |
+| Surf the Abyss | 5,000 |
+
+### Bits
+
+| Reward | Bits | Game |
+| --- | ---: | --- |
+| Pick my loadout/build | 100 | Dead by Daylight |
+| No Touching Dirt for 5 Min | 100 | Grounded |
+| Switch Games | 1,000 | Any |
+
+### Subs and cheers
+
+- **On the big screens:** the dino jumps and roars, and Andy or Cobert pops in.
+- **Anywhere with the mug:** the coffee turns gold and bottomless for 5 minutes.
+- **On Discord:** Twitch subs get a special role in the [House of Horrors](wiki.html?w=discord).
+
+Have Amazon Prime? It includes one free Twitch sub a month.
+
+### Chat milestones
+
+Chat gets a shout-out at 50, 100, 200, 500 and 1,000 messages. The count covers all four sites and starts over every stream.
+
+## The Big Screens
+
+Starting Soon, Be Right Back and Thanks for Watching are little shows of their own.
+
+- **The lettering** is a playground for a blue dinosaur.
+- **The background** changes every 45 seconds.
+- **The music** moves everything: bars, fog and glow follow the beat, the dino dances, and Andy and Cobert headbang.
+- **The countdown** on Starting Soon ends in "LET'S GO!" and one very excited dinosaur.
+
+### Backgrounds
+
+There are 57, in a random order, and none repeats until all of them have been shown. See how many you can name:
+
+- **Subnautica:** the Reefback, Sea Treader, Crabsquid, Sea Emperor and its babies, and more things you don't want behind you
+- **Spyro:** sunsets, storms, a skull cave and the PS1 original
+- **Skyrim and Oblivion:** a dragon, the aurora and an Oblivion gate
+- **Horror:** Dead by Daylight, Phasmophobia, Dark Deception, Left 4 Dead 2, The Forest and 7 Days to Die
+- **Classics:** Crash Bandicoot, Toy Story 2, EarthBound's Giygas, Harry Potter on PS1 and the Sims 2 Grim Reaper
+- **Also:** Minecraft, Grounded, Fallout, Mass Effect 3, Don't Starve, Dive or Die and Deadlock's Mr. Wobble
+
+### Hidden faces
+
+Some backgrounds are inside jokes.
+
+| Look for | Who it is |
+| --- | --- |
+| Hengis the Browless | Crobus' own Hogwarts Legacy character |
+| Peprika | A character made in Supermarket Together |
+| DJ Waldo | Crobus, behind the decks, as Waldo |
+| The Andylizer | Andy as a music visualizer |
+
+## The Cast
+
+### The dinosaurs
+
+The blue dinosaur on the big screens walks along the letters, sniffs around, naps and roars. When music plays he dances, and he jumps when the beat drops.
+
+In other scenes a Crobusaurus roams the picture. That's a [desktop pet](https://github.com/TheCoberto/Crobusaurus) Crobus made, with four species: Crobusaurus, Bigjaw, Swiftclaw and Longneck.
+
+### Andy and Cobert Jackson
+
+Andy is Andrew Jackson, and he likes to peek in from the edge of the screen. Cobert Jackson is what you get when Andy and Crobus are merged into one person. They take turns, and they both headbang.
+
+### Eerie Andy
+
+Every few visits, it isn't Andy. It's Eerie Andy. He also has his own screen transition.
+
+### The coffee mug
+
+A horned monster mug that lives in the corner of nearly every scene.
+
+- It drains over about 30 minutes.
+- **Every chat message tops it up by 4%**, so a quiet chat means a thirsty mug.
+- Its eyes turn red when it's nearly empty. When it's empty, it falls asleep.
+- Subs and cheers turn it gold and bottomless for 5 minutes.
+
+### Gidget and Pippy
+
+The two cats on the game scenes. Gidget is the tabby holding out both paws. Pippy is the dark tabby in the orange Halloween spider collar.
+
+## Music
+
+### Now playing
+
+The big screens and Minecraft streams show the name of the current song.
+
+### CASTAFRAY
+
+[CASTAFRAY](https://soundcloud.com/castafraymusic) is Crobus' own music. When one of those songs plays on a big screen, CASTAFRAY takes over the show.
+
+There's also a DJ scene with a camera on the decks, a spinning logo and two dancing dinosaurs.
+
+## Behind the Scenes
+
+### Scenes
+
+The show runs in OBS.
+
+| Type | Scenes |
+| --- | --- |
+| Big screens | Starting Soon, Be Right Back, Thanks for Watching |
+| Cameras | Webcam, Double Cam, Couch Cam |
+| Games | PC games, PS2 emulator, Minecraft server, couch games, desk and couch split screen |
+| Desktop | Main screen, high screen, dual screen, footage only |
+| Dinosaurs | OnlyDino, DinoDance |
+| Music | CASTAFRAY DJ Cam |
+
+### Transitions
+
+Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bumper, the Ferris outro and Andy's Home.
+
+### What it's made with
+
+- **Made for the show:** the dinosaurs, Andy Peek, the coffee mug, the backgrounds and the helper that listens to the music and passes the beat to all of them
+- **Chat from every site:** Social Stream Ninja
+- **Alerts and viewer stats:** StreamElements
+- **Music player:** foobar2000
+- **No green screen:** the webcam background is removed by software
+
+## Timeline
+
+| When | What changed |
+| --- | --- |
+| May 2025 | Streaming to Twitch, YouTube and Rumble at the same time |
+| August 2025 | On-screen alerts, webcam with no background, and the cats |
+| October 2025 | Channel Points, Bit rewards, the Swear Jar and the first chat commands |
+| November 2025 | The dino and Andy come to Starting Soon, plus new emotes |
+| March 2026 | Kick joins, and every chat is combined on screen |
+| August 2026 | Custom transitions |
+| December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
+
+## FAQ
+
+### My command didn't do anything
+
+Somebody may have just used it, so wait 30 seconds (a minute for coffee) and try again. The dino and Andy commands only work on the three big screens.
+
+### Do I have to be on Twitch
+
+No. Chat and the overlay commands work from every site. Channel Points and Bits are only on Twitch.
+
+### Can I suggest a game or an idea
+
+Yes, in chat or in the [House of Horrors](https://discord.gg/XttGMkj) Discord.
+
+### Can I play too
+
+On Minecraft streams, yes. Join at `crobus.minecraft.best`, and see the [Kingdom wiki](wiki.html?w=kingdom) to get started.
