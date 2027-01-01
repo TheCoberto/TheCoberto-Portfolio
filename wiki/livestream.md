@@ -174,13 +174,28 @@ The two cats on the game scenes. Gidget is the tabby holding out both paws. Pipp
 
 ### Now playing
 
-The big screens and Minecraft streams show the name of the current song.
+A pixel-art card with a cassette tape shows the title and artist of the current song. It slides in when the song changes, the reels spin, and the tape hops on the beat.
+
+| Where | What you'll see |
+| --- | --- |
+| Big screens, DJ Cam and DinoDance | The full card |
+| Minecraft server | A smaller card at the bottom |
+| PC games | The small card, for 10 seconds when a new song starts |
+
+When the song is one of Crobus' own, the card turns pink and says "Music by CASTAFRAY".
+
+![The song card, the music bars and the coffee mug on a stream screen](https://thecoberto.com/images/wiki/live-song-card.jpg "The song card and the visualizer")
+![A pink song card reading Music by CASTAFRAY, Crabsquid](https://thecoberto.com/images/wiki/live-song-card-castafray.jpg "The CASTAFRAY version")
+
+### The visualizer
+
+A row of bars along the bottom of the big screens, DJ Cam and DinoDance that bounces to whatever is playing. Low notes are in the middle, and high notes are out at the edges.
 
 ### CASTAFRAY
 
 [CASTAFRAY](https://soundcloud.com/castafraymusic) is Crobus' own music. When one of those songs plays on a big screen, CASTAFRAY takes over the show.
 
-There's also a DJ scene with a camera on the decks, a spinning logo and two dancing dinosaurs.
+There's also a DJ scene with a camera on the decks, a spinning logo, two dancing dinosaurs and the visualizer.
 
 ## Behind the Scenes
 
@@ -203,10 +218,10 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 
 ### What it's made with
 
-- **Made for the show:** the dinosaurs, Andy Peek, the coffee mug, the backgrounds and the helper that listens to the music and passes the beat to all of them
+- **Made for the show:** the dinosaurs, Andy Peek, the coffee mug, the song card, the visualizer, the backgrounds and the helper that listens to the music and passes the beat to all of them
 - **Chat from every site:** Social Stream Ninja
 - **Alerts and viewer stats:** StreamElements
-- **Music player:** foobar2000
+- **Music player:** foobar2000, and Serato DJ Pro for DJ sets
 - **No green screen:** the webcam background is removed by software
 
 ## Timeline
@@ -220,6 +235,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
+| January 2027 | The song card, and the visualizer on DJ Cam and DinoDance |
 
 ## FAQ
 
