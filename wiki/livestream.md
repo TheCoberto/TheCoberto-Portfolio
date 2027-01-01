@@ -34,8 +34,10 @@ Type these in chat on any site.
 | `!cobert` | Cobert Jackson pops in | The three big screens |
 | `!eerie` | Eerie Andy pops in, if you dare | The three big screens |
 | `!coffee` or `!refill` | Fills the coffee mug | Any scene with the mug |
+| `!cat` | Gidget or Pippy pops up and dances | Nearly every scene |
+| `!dance` or `!party` | Starts a [dance party](#dance-party) | Nearly every scene |
 
-The [three big screens](#the-big-screens) are Starting Soon, Be Right Back and Thanks for Watching. The dino, Andy, Cobert and Eerie Andy can each be called once every 30 seconds, and the mug can be refilled once a minute.
+The [three big screens](#the-big-screens) are Starting Soon, Be Right Back and Thanks for Watching. The dino, Andy, Cobert, Eerie Andy and the cats can each be called once every 30 seconds. The mug can be refilled once a minute, and there can be a dance party every 2 minutes.
 
 ### Info commands
 
@@ -43,6 +45,7 @@ The chat bot answers these on Twitch.
 
 | Command | What you get |
 | --- | --- |
+| `!song` | The song that's playing right now |
 | `!discord` | The Discord invite |
 | `!bitrewards` | What you can get with Bits |
 | `!coberto` | TheCoberto, Crobus' creepy other channel |
@@ -70,6 +73,12 @@ You earn Channel Points on Twitch just by watching. Prices can change, so check 
 | Choose the loadout/build | 3,500 |
 | Pick some music | 4,500 |
 | Surf the Abyss | 5,000 |
+
+### The Swear Jar
+
+Redeem **Open Swear Jar** and a jar appears on screen for 10 minutes. While it's open, every swear drops in a coin, and **one swear is one pushup**. When it closes, it shows how many pushups Crobus owes.
+
+Redeem it again while it's open to add 10 more minutes.
 
 ### Bits
 
@@ -165,10 +174,14 @@ A pixel-art diner mug with the site mascot on the front. It lives in the corner 
 
 ### Gidget and Pippy
 
-The two cats on the game scenes. Gidget is the tabby holding out both paws. Pippy is the dark tabby in the orange Halloween spider collar.
+Crobus' two cats. Type `!cat` and one of them pops up to dance, taking turns. Gidget is the tabby holding out both paws. Pippy is the dark tabby in the orange Halloween spider collar.
 
 ![A tabby cat holding out both front paws](https://thecoberto.com/images/wiki/live-gidget.jpg "Gidget")
 ![A dark tabby cat in an orange Halloween collar](https://thecoberto.com/images/wiki/live-pippy.jpg "Pippy")
+
+### Dance party
+
+Type `!dance` or `!party` and everyone comes out for 20 seconds: Gidget, Pippy, Andy, Cobert Jackson and two dinosaurs, under a disco ball with lights and confetti. They dance to the beat of whatever is playing.
 
 ## Music
 
@@ -237,13 +250,13 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
-| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, and the visualizer on DJ Cam and DinoDance |
+| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song` and pushups for the Swear Jar |
 
 ## FAQ
 
 ### My command didn't do anything
 
-Somebody may have just used it, so wait 30 seconds (a minute for coffee) and try again. The dino and Andy commands only work on the three big screens.
+Somebody may have just used it, so wait 30 seconds (a minute for coffee, 2 minutes for a dance party) and try again. The dino and Andy commands only work on the three big screens.
 
 ### Do I have to be on Twitch
 
