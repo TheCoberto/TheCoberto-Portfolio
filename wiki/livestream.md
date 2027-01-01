@@ -35,7 +35,7 @@ Type these in chat on any site.
 | `!eerie` | Eerie Andy pops in, if you dare | The three big screens |
 | `!coffee` or `!refill` | Fills the coffee mug | Any scene with the mug |
 | `!cat` | Gidget or Pippy pops up and dances | Nearly every scene |
-| `!dance` or `!party` | Starts a [dance party](#dance-party) | Nearly every scene |
+| `!dance` or `!party` | Starts a [dance party](#dance-party) | Any scene except games |
 
 The [three big screens](#the-big-screens) are Starting Soon, Be Right Back and Thanks for Watching. The dino, Andy, Cobert, Eerie Andy and the cats can each be called once every 30 seconds. The mug can be refilled once a minute, and there can be a dance party every 2 minutes.
 
@@ -181,7 +181,7 @@ Crobus' two cats. Type `!cat` and one of them pops up to dance, taking turns. Gi
 
 ### Dance party
 
-Type `!dance` or `!party` and everyone comes out for 20 seconds: Gidget, Pippy, Andy, Cobert Jackson and two dinosaurs, under a disco ball with lights and confetti. They dance to the beat of whatever is playing.
+Type `!dance` or `!party` and everyone comes out for 20 seconds: Gidget, Pippy, Andy, Cobert Jackson and two dinosaurs, under a disco ball with lights and confetti. They dance to the beat of whatever is playing. There are no dance parties on the game scenes, so nobody misses the action.
 
 ## Music
 
@@ -256,7 +256,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 
 ### My command didn't do anything
 
-Somebody may have just used it, so wait 30 seconds (a minute for coffee, 2 minutes for a dance party) and try again. The dino and Andy commands only work on the three big screens.
+Somebody may have just used it, so wait 30 seconds (a minute for coffee, 2 minutes for a dance party) and try again. The dino and Andy commands only work on the three big screens, and dance parties don't happen during games.
 
 ### Do I have to be on Twitch
 
