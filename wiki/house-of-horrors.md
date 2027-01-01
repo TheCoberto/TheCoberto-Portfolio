@@ -4,6 +4,10 @@
 
 **The House of Horrors** is a Discord community for gaming, chatting and making things together.
 
+![The House of Horrors mascot: a hooded figure with big dark eyes](https://thecoberto.com/images/wiki/hoh-mascot.jpg "The mascot")
+![Glowing vine-covered treehouses at night in Minecraft](https://thecoberto.com/images/wiki/hoh-banner.jpg "The server banner")
+
+
 - **Invite:** [discord.gg/XttGMkj](https://discord.gg/XttGMkj)
 - When you join, Discord asks a few [onboarding questions](#onboarding-questions). Your answers give you roles that show what you're into and what you want to be pinged for.
 
@@ -130,6 +134,13 @@ Most channels are open to everyone as soon as you join. #this-just-in unlocks wh
 | #games | A forum with one post per game. Moderators add the posts, anyone can reply | Open |
 
 **Games with a post:** Age of Empires, Bethesda Games, Bloons, Call of Duty, Dead by Daylight, Deadlock, Fortnite, Grounded, Left 4 Dead, Magic: The Gathering, Minecraft, Overwatch, Palworld, Phasmophobia, Pokémon, Spyro, Subnautica and The Sims. Reply in any of them. Don't see your game? Ask a moderator to add it.
+
+![A foggy graveyard in Dead by Daylight](https://thecoberto.com/images/wiki/hoh-dead-by-daylight.jpg "Dead by Daylight")
+![A dark hallway in Phasmophobia](https://thecoberto.com/images/wiki/hoh-phasmophobia.jpg "Phasmophobia")
+![A bug in the tall grass in Grounded](https://thecoberto.com/images/wiki/hoh-grounded.jpg "Grounded")
+![A dark scene in Left 4 Dead 2](https://thecoberto.com/images/wiki/hoh-left-4-dead.jpg "Left 4 Dead")
+![The glowing underside of a Reefback in Subnautica](https://thecoberto.com/images/wiki/live-reefback.jpg "Subnautica")
+![Spyro in front of a cave shaped like a skull](https://thecoberto.com/images/wiki/live-spyro-skull-cave.jpg "Spyro")
 
 **Voice**
 
@@ -292,12 +303,16 @@ Every update to TheCoberto's public GitHub projects is posted to a commits chann
 
 Some of the server's own emojis: `:merrrr:`, `:weirdweird:`, `:deeznuts:`, `:throwinitback:`, `:WOOOOOOOOOOOOOOO:`, `:shooketh:`, `:carlbotjolynekujobyarcnae:`.
 
+![Twelve of the server emojis, including the mascot, Andrew Jackson, Cobert Jackson and a lot of cats](https://thecoberto.com/images/wiki/hoh-emojis.jpg "A few favorites")
+
 ## Sister Communities
 
 - **[Kingdom of Crobus](wiki.html?w=kingdom)**: the Minecraft server (Java & Bedrock), with its own Discord: [discord.gg/sKKPrWjpAs](https://discord.gg/sKKPrWjpAs).
 - **[Deadlockers](wiki.html?w=deadlockers)**: the Discord for Deadlock players.
 - **[Legacy Worlds](wiki.html?w=legacy)**: the classic modded Bedrock worlds.
 - **[My Mods](wiki.html?w=mods)**: TheCoberto's Minecraft add-ons.
+
+![The Oasis plaza in the Kingdom of Crobus](https://thecoberto.com/images/wiki/kingdom-oasis-plaza.jpg "The Oasis, in the Kingdom of Crobus")
 
 ## FAQ
 
