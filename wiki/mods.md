@@ -12,6 +12,8 @@ All of these are add-ons for **Minecraft: Bedrock Edition**. Downloads are on th
 
 Brewable and craftable drinks with useful effects. [Download on MCPEDL](https://mcpedl.com/beverages/).
 
+![The Beverages banner, showing all eight drinks](https://thecoberto.com/images/wiki/mods-beverages.jpg "8 drinks, a vending machine and a fountain")
+
 ### Drinks
 
 | Drink | How to make | Effect |
@@ -43,11 +45,15 @@ Craft these drinks with an extra ingredient: Haste Potion, Soda, Apple Cider, Ic
 | Soda Vending Machine | `III / GSG / IRI` (Iron Ingot, Glass Pane, Soda, Redstone) | Sells Soda, Strong Soda and Extended Soda. Default price: 1 Diamond. |
 | Beverage Fountain | `QMQ / ICI / QQQ` (Quartz Block, Mug, Iron Ingot, Cauldron) | Pours any drink. Free by default, but each drink needs an empty Mug. |
 
+![The Soda Vending Machine, the Mug and the Beverage Fountain](https://thecoberto.com/images/wiki/mods-beverage-machines.jpg "The machines, and the Mug the fountain needs")
+
 Operators see a **Settings** button in each machine's menu to set what it costs (any item, the `Money` scoreboard, or free), how much, and whether the fountain needs a Mug.
 
 ## Skeleton Variants
 
 Nine new skeletons that spawn alongside the normal ones, each with its own weapon, stats and loot. About one in three skeletons you meet will be a variant. [Download on MCPEDL](https://mcpedl.com/skeleton-variants/). Needs Minecraft 1.21.20 or newer.
+
+![The Skeleton Variants banner, showing all nine skeletons](https://thecoberto.com/images/wiki/mods-skeleton-variants.jpg "All nine skeletons")
 
 ### The Skeletons
 
@@ -65,6 +71,8 @@ All variants can spawn in random armor and drop far more XP than a normal skelet
 | Nether King | 40 | Has a Flame bow | Up to 2 ender pearls and a blaze powder |
 | Funky | 30 | Only spawns under a full moon. Dances when idle | 35% chance of a music disc, 1–3 bones, arrows |
 
+![A glowing purple Enchanted Skeleton walking through grass at night](https://thecoberto.com/images/wiki/mods-enchanted-skeleton.jpg "An Enchanted Skeleton at night")
+
 ### Items
 
 | Item | What it does | Recipe |
@@ -76,6 +84,8 @@ All variants can spawn in random armor and drop far more XP than a normal skelet
 | Creeper Bomb | A throwable explosive | Dropped by Enchanted Creeper Archers |
 | Candy Booties | Candyman's pink boots | Worn by Candymen |
 
+![The bows, arrows, Creeper Bomb and Candy Booties](https://thecoberto.com/images/wiki/mods-skeleton-items.jpg "The items")
+
 ### Compatibility
 
 Don't use it in the same world as Bow Variants or Coberto's Arsenal; they share the same bows.
@@ -83,6 +93,8 @@ Don't use it in the same world as Bow Variants or Coberto's Arsenal; they share 
 ## World Cleanup
 
 Cut lag in your world or realm: clear mobs, dropped items and other clutter by hand or on a timer. [Download on MCPEDL](https://mcpedl.com/cleanup-function/). Needs Minecraft 1.21.100 or newer.
+
+![The World Cleanup banner with a lava bucket](https://thecoberto.com/images/wiki/mods-world-cleanup.jpg "Less lag, fewer stray entities")
 
 ### The Menu
 
@@ -92,6 +104,11 @@ Operators run **`/thecoberto:cleanup`** to open it:
 - **Automatic cleanup:** clean up every so many minutes or hours, with an optional chat warning first. Open it again to change or stop the timer.
 - **View last cleanup:** everything the last cleanup removed (chat only names the top 5).
 - **What gets cleaned up:** on/off switches for hostile mobs, animals, villagers and golems, dropped items and projectiles, and boats and minecarts. **Mobs from other add-ons** takes a list of entity IDs.
+
+![The main cleanup menu](https://thecoberto.com/images/wiki/mods-cleanup-menu.jpg "The menu")
+![The list of things to clean up](https://thecoberto.com/images/wiki/mods-cleanup-categories.jpg "What gets cleaned up")
+![On and off switches for each hostile mob](https://thecoberto.com/images/wiki/mods-cleanup-hostile-mobs.jpg "A switch for every mob")
+![A list of what the last cleanup removed](https://thecoberto.com/images/wiki/mods-cleanup-last-cleanup.jpg "The last cleanup")
 
 ### What's Safe
 
