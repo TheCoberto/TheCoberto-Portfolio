@@ -154,7 +154,7 @@ Every few visits, it isn't Andy. It's Eerie Andy. He also has his own screen tra
 
 ### The coffee mug
 
-A classic diner mug that lives in the corner of nearly every scene.
+A pixel-art diner mug that lives in the corner of nearly every scene.
 
 - It drains over about 30 minutes.
 - **Every chat message tops it up by 4%**, so a quiet chat means a thirsty mug.
