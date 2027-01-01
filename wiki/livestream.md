@@ -195,7 +195,7 @@ A row of bars along the bottom of the big screens, DJ Cam and DinoDance that bou
 
 ### CASTAFRAY
 
-[CASTAFRAY](https://soundcloud.com/castafraymusic) is Crobus' own music. When one of those songs plays on a big screen, CASTAFRAY takes over the show.
+[CASTAFRAY](https://soundcloud.com/castafraymusic) is Crobus' own music. When one of those songs starts, a spinning CASTAFRAY logo appears at the top of the screen. It stays for the whole song on the big screens, and for a few seconds in nearly every other scene.
 
 There's also a DJ scene with a camera on the decks, a spinning logo, two dancing dinosaurs and the visualizer.
 
@@ -237,7 +237,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
-| January 2027 | The song card on nearly every scene, and the visualizer on DJ Cam and DinoDance |
+| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, and the visualizer on DJ Cam and DinoDance |
 
 ## FAQ
 
