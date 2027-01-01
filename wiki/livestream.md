@@ -109,7 +109,11 @@ Starting Soon, Be Right Back and Thanks for Watching are little shows of their o
 - **The lettering** is a playground for a blue dinosaur.
 - **The background** changes every 45 seconds.
 - **The music** moves everything: bars, fog and glow follow the beat, the dino dances, and Andy and Cobert headbang.
-- **The countdown** on Starting Soon ends in "LET'S GO!" and one very excited dinosaur.
+- **The countdown** on Starting Soon leads straight into the intro.
+
+### The intro
+
+When the countdown hits zero, the waiting music fades, the screen switches to the dinosaur, and it's time to grab your coffee. After the intro clip comes one of three songs: *Wake Up* or *A New Day* by Stijn van Wakeren (from the Heartbound soundtrack), or *Absoblume* by Pogo. Then Crobus says hello.
 
 ### Backgrounds
 
@@ -199,7 +203,7 @@ A pixel-art card with a cassette tape shows the title and artist of the current 
 | Minecraft server | A smaller card at the bottom |
 | Other games and desktop scenes | The small card, for 10 seconds when a new song starts |
 
-When the music stops, so do the reels, and the card fades away after 30 seconds.
+When the music stops, so do the reels, and the card fades away after about half a minute.
 
 When the song is one of Crobus' own, the card turns pink and says "Music by CASTAFRAY".
 
@@ -254,7 +258,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
-| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song` and pushups for the Swear Jar |
+| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar and an automatic intro |
 
 ## FAQ
 
