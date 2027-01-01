@@ -178,9 +178,11 @@ A pixel-art card with a cassette tape shows the title and artist of the current 
 
 | Where | What you'll see |
 | --- | --- |
-| Big screens, DJ Cam and DinoDance | The full card |
+| Big screens, cameras and dinosaur scenes | The full card |
 | Minecraft server | A smaller card at the bottom |
-| PC games | The small card, for 10 seconds when a new song starts |
+| Other games and desktop scenes | The small card, for 10 seconds when a new song starts |
+
+When the music stops, so do the reels, and the card fades away after 30 seconds.
 
 When the song is one of Crobus' own, the card turns pink and says "Music by CASTAFRAY".
 
@@ -235,7 +237,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
-| January 2027 | The song card, and the visualizer on DJ Cam and DinoDance |
+| January 2027 | The song card on nearly every scene, and the visualizer on DJ Cam and DinoDance |
 
 ## FAQ
 
