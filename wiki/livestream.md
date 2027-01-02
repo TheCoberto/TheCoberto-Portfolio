@@ -137,7 +137,7 @@ There are 75, in a random order, and none repeats until all of them have been sh
 
 ### Stream stats
 
-Be Right Back and Thanks for Watching have a small card in the top right corner with a pixel-art toilet. It shows how long the stream has been running and how many potty breaks Crobus has taken. Both start from zero every stream.
+Be Right Back has a small card in the top right corner with a pixel-art toilet. It shows how long the stream has been running and how many potty breaks Crobus has taken. Both start from zero every stream.
 
 ### Hidden faces
 
@@ -230,7 +230,7 @@ There's also a DJ scene with a camera on the decks, a spinning logo, two dancing
 
 ### The social bar
 
-A small bar on the right side of the camera, game, desktop and DJ scenes takes turns showing where to find Crobus: Twitch, YouTube, Kick, Rumble and [thecoberto.com](https://thecoberto.com). During the stream it also shows how long the show has been live and the potty break count. When there's a new potty break, it shows up there right away.
+A small bar on the right side of the camera, game, desktop and DJ scenes takes turns showing where to find Crobus: Twitch, YouTube, Kick, Rumble and [thecoberto.com](https://thecoberto.com).
 
 ### Scenes
 
@@ -241,7 +241,7 @@ The show runs in OBS.
 | Big screens | Starting Soon, Be Right Back, Thanks for Watching |
 | Cameras | Webcam, Double Cam, Couch Cam |
 | Games | PC games, PS2 emulator, Minecraft server, couch games, desk and couch split screen |
-| Desktop | Main screen, high screen, dual screen, footage only |
+| Desktop | Main screen, high screen, dual screen, video only |
 | Dinosaurs | OnlyDino, DinoDance |
 | Music | CASTAFRAY DJ Cam |
 
