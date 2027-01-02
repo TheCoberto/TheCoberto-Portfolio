@@ -563,6 +563,11 @@ A private lounge in its own world, only for VIPs (and staff). It has a full ench
 
 Open to everyone. A trophy hall in its own world with every event champion on the wall: the newest winners, who has the most wins, the current Faction War champions, a **Legends** wall of past build contests and quests, a **Quests Completed** board for the [Oasis quests](#quests), and how to get into the Winner's Club. It has its own **Music Selector** too. `/halloffame leave` takes you back.
 
+#### Hall of Shame
+`/shame` · `/hallofshame`
+
+The board by the door, behind you when you arrive: players kicked by Vulcan, our anti-cheat, with how many times and a title each. Staff check every kick before it goes up, because lag can set Vulcan off too. The full list of kicks is on [Discord](#discord), in the hall-of-shame thread under #leaderboard.
+
 #### Legends
 The winners of past build contests and quests, from before the weekly events:
 
@@ -1383,6 +1388,7 @@ Right-click a **compass** to open a menu of the most-used commands (Java and Bed
 | `/petrevive`, `/petrevive <number>` | List your dead [pets](#pets), or bring one back for $2,500 |
 | `/givepet <player>`, `/givepet cancel` | Give a [pet](#pets) away: type it, then right-click the pet |
 | `/halloffame` | The [Hall of Fame](#hall-of-fame) (everyone) |
+| `/shame` | The [Hall of Shame](#hall-of-shame) in chat (everyone) |
 | `/winnersclub` | The [Winner's Club](#winners-club) (event winners only) |
 | `/stall` | Your [Market District](#market-district) stall: `claim`, `tp`, `leave` |
 | `/warpmenu` | Open the Warp Menu |
