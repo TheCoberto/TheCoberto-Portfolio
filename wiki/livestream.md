@@ -135,6 +135,10 @@ There are 75, in a random order, and none repeats until all of them have been sh
 ![A dragon statue over a village at night in Minecraft](https://thecoberto.com/images/wiki/live-dragon.jpg "Minecraft: the dragon")
 ![A dark house with glowing green windows in Minecraft](https://thecoberto.com/images/wiki/live-haunted-house.jpg "Minecraft: the haunted house")
 
+### Stream stats
+
+Be Right Back and Thanks for Watching have a small card in the top right corner with a pixel-art toilet. It shows how long the stream has been running and how many potty breaks Crobus has taken. Both start from zero every stream.
+
 ### Hidden faces
 
 Some backgrounds are inside jokes.
@@ -224,6 +228,10 @@ There's also a DJ scene with a camera on the decks, a spinning logo, two dancing
 
 ## Behind the Scenes
 
+### The social bar
+
+A small bar on the right side of the camera, game, desktop and DJ scenes takes turns showing where to find Crobus: Twitch, YouTube, Kick, Rumble and [thecoberto.com](https://thecoberto.com). During the stream it also shows how long the show has been live and the potty break count. When there's a new potty break, it shows up there right away.
+
 ### Scenes
 
 The show runs in OBS.
@@ -243,7 +251,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 
 ### What it's made with
 
-- **Made for the show:** the dinosaurs, Andy Peek, the coffee mug, the song card, the visualizer, the backgrounds and the helper that listens to the music and passes the beat to all of them
+- **Made for the show:** the dinosaurs, Andy Peek, the coffee mug, the song card, the visualizer, the backgrounds, the social bar, the stream stats and the helper that listens to the music and passes the beat to all of them
 - **Chat from every site:** Social Stream Ninja
 - **Alerts and viewer stats:** StreamElements
 - **Music player:** foobar2000, and Serato DJ Pro for DJ sets
@@ -260,7 +268,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
-| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro and 18 more backgrounds |
+| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro, a new social bar, the potty break counter and 18 more backgrounds |
 
 ## FAQ
 
