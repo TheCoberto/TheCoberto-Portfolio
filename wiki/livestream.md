@@ -33,11 +33,12 @@ Type these in chat on any site.
 | `!andy` | Andy pops in from the edge | The three big screens |
 | `!cobert` | Cobert Jackson pops in | The three big screens |
 | `!eerie` | Eerie Andy pops in, if you dare | The three big screens |
+| `!villager` | The cursed villager creeps in | The three big screens |
 | `!coffee` or `!refill` | Fills the coffee mug | Any scene with the mug |
 | `!cat` | Gidget or Pippy pops up and dances | Any scene except games |
 | `!dance` or `!party` | Starts a [dance party](#dance-party) | Any scene except games |
 
-The [three big screens](#the-big-screens) are Starting Soon, Be Right Back and Thanks for Watching. The dino, Andy, Cobert, Eerie Andy and the cats can each be called once every 30 seconds. The mug can be refilled once a minute, and there can be a dance party every 2 minutes.
+The [three big screens](#the-big-screens) are Starting Soon, Be Right Back and Thanks for Watching. The dino, Andy, Cobert, Eerie Andy, the villager and the cats can each be called once every 30 seconds. The mug can be refilled once a minute, and there can be a dance party every 2 minutes.
 
 ### Info commands
 
@@ -173,6 +174,10 @@ Andy is Andrew Jackson, and he likes to peek in from the edge of the screen. Cob
 
 Every few visits, it isn't Andy. It's Eerie Andy. He also has his own screen transition.
 
+### The cursed villager
+
+A Minecraft villager in a straw hat, with Crobus' face and a very long nose. He creeps in from the side, stares, and flickers away. He and Eerie Andy take turns showing up uninvited, or you can call him with `!villager`.
+
 ### The coffee mug
 
 A pixel-art diner mug with the site mascot on the front. It lives in the corner of nearly every scene.
@@ -268,13 +273,13 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
-| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro, a new social bar, the potty break counter and 17 more backgrounds |
+| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro, a new social bar, the potty break counter, the cursed villager and 17 more backgrounds |
 
 ## FAQ
 
 ### My command didn't do anything
 
-Somebody may have just used it, so wait 30 seconds (a minute for coffee, 2 minutes for a dance party) and try again. The dino and Andy commands only work on the three big screens, and cats and dance parties don't happen during games.
+Somebody may have just used it, so wait 30 seconds (a minute for coffee, 2 minutes for a dance party) and try again. The dino, Andy, Cobert and villager commands only work on the three big screens, and cats and dance parties don't happen during games.
 
 ### Do I have to be on Twitch
 
