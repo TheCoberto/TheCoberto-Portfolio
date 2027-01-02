@@ -117,7 +117,7 @@ When the countdown hits zero, the waiting music fades, the screen switches to th
 
 ### Backgrounds
 
-There are 75, in a random order, and none repeats until all of them have been shown. See how many you can name:
+There are 74, in a random order, and none repeats until all of them have been shown. See how many you can name:
 
 - **Subnautica:** the Reefback, Sea Treader, Crabsquid, Sea Emperor and its babies, a kelp forest, a coral tree, and more things you don't want behind you
 - **Spyro:** sunsets, storms, a skull cave, the PS1 original, and robot sharks circling in the deep at Aquaria Towers
@@ -125,7 +125,7 @@ There are 75, in a random order, and none repeats until all of them have been sh
 - **Horror:** Dead by Daylight, Phasmophobia, Dark Deception, Left 4 Dead 2, The Forest and 7 Days to Die
 - **Harry Potter on PS1:** the Great Hall during the race for the House Cup, a cursed Ginny and a cursed Ron
 - **Classics:** Crash Bandicoot, Toy Story 2, EarthBound's Giygas and the Sims 2 Grim Reaper
-- **Also:** Minecraft, Grounded, Fallout, Mass Effect 3, Don't Starve, Dive or Die, Photomaly's backrooms, the Great Hall and its floating candles in Hogwarts Legacy, and five of Deadlock's Mr. Wobble: one as regular Dynamo and four in the orange tracksuit from Crobus' own mod
+- **Also:** Minecraft, Grounded, Fallout, Mass Effect 3, Don't Starve, Dive or Die, Photomaly's backrooms, and five of Deadlock's Mr. Wobble: one as regular Dynamo and four in the orange tracksuit from Crobus' own mod
 - **Real photos by Crobus:** an old barn covered in vines, an empty chair, and a washing machine that nature is taking back
 
 ![The glowing underside of a Reefback in Subnautica](https://thecoberto.com/images/wiki/live-reefback.jpg "Subnautica: the Reefback")
@@ -268,7 +268,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
-| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro, a new social bar, the potty break counter and 18 more backgrounds |
+| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro, a new social bar, the potty break counter and 17 more backgrounds |
 
 ## FAQ
 
