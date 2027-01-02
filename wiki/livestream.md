@@ -83,6 +83,12 @@ Between swears it shrinks to a small jar with the pushup count. On the game scen
 
 It only needs to be opened once per stream. If you can't see the jar during a game, ask in chat whether it's already open before you redeem it.
 
+### Challenges
+
+When Crobus takes on a challenge, such as no jumping for 5 minutes, a card in the top right of the game and webcam scenes shows what it is and how long is left. The last 10 seconds flash red. A win sets off confetti, and a fail shakes the card.
+
+The card also keeps score: **W** is wins and **L** is losses. It starts from zero every stream.
+
 ### Bits
 
 | Reward | Bits | Game |
@@ -256,7 +262,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 
 ### What it's made with
 
-- **Made for the show:** the dinosaurs, Andy Peek, the coffee mug, the song card, the visualizer, the backgrounds, the social bar, the stream stats and the helper that listens to the music and passes the beat to all of them
+- **Made for the show:** the dinosaurs, Andy Peek, the coffee mug, the song card, the visualizer, the backgrounds, the social bar, the stream stats, the challenge card and the helper that listens to the music and passes the beat to all of them
 - **Chat from every site:** Social Stream Ninja
 - **Alerts and viewer stats:** StreamElements
 - **Music player:** foobar2000, and Serato DJ Pro for DJ sets
@@ -273,7 +279,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
-| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro, a new social bar, the potty break counter, the cursed villager and 17 more backgrounds |
+| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro, a new social bar, the potty break counter, the challenge card, the cursed villager and 17 more backgrounds |
 
 ## FAQ
 
