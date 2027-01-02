@@ -117,10 +117,10 @@ When the countdown hits zero, the waiting music fades, the screen switches to th
 
 ### Backgrounds
 
-There are 70, in a random order, and none repeats until all of them have been shown. See how many you can name:
+There are 71, in a random order, and none repeats until all of them have been shown. See how many you can name:
 
 - **Subnautica:** the Reefback, Sea Treader, Crabsquid, Sea Emperor and its babies, a kelp forest, a coral tree, and more things you don't want behind you
-- **Spyro:** sunsets, storms, a skull cave and the PS1 original
+- **Spyro:** sunsets, storms, a skull cave, the PS1 original, and robot sharks circling in the deep at Aquaria Towers
 - **Skyrim and Oblivion:** a dragon, the aurora, an Oblivion gate and, for some reason, Tifa Lockhart
 - **Horror:** Dead by Daylight, Phasmophobia, Dark Deception, Left 4 Dead 2, The Forest and 7 Days to Die
 - **Harry Potter on PS1:** the Great Hall during the race for the House Cup, a cursed Ginny and a cursed Ron
@@ -260,7 +260,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
-| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro and 13 more backgrounds |
+| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro and 14 more backgrounds |
 
 ## FAQ
 
