@@ -112,10 +112,8 @@ Crobus has his own emotes on Twitch, made for the stream. These are the newest:
 | Emote | How to get it |
 | --- | --- |
 | Half mug, full mug and gold mug | Use Bits in the channel. Each tier you reach unlocks the next mug |
-| Retro Dino | Subscribe at Tier 1 |
-| Dino Dance (animated) | Subscribe at Tier 1 |
 
-![The half, full and gold mug emotes, a grinning pixel-art dinosaur and the same dinosaur dancing](https://thecoberto.com/images/wiki/live-emotes.jpg "The newest emotes")
+![The half, full and gold mug emotes](https://thecoberto.com/images/wiki/live-emote-mugs.jpg "The newest emotes")
 
 ### Chat milestones
 
@@ -291,7 +289,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
-| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro, a new social bar, the potty break counter, the challenge card, the cursed villager, five new emotes and 17 more backgrounds |
+| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro, a new social bar, the potty break counter, the challenge card, the cursed villager, three new emotes and 17 more backgrounds |
 
 ## FAQ
 
