@@ -124,7 +124,7 @@ When the countdown hits zero, the waiting music fades, the screen switches to th
 
 ### Backgrounds
 
-There are 74, in a random order, and none repeats until all of them have been shown. See how many you can name:
+There are 73, in a random order, and none repeats until all of them have been shown. See how many you can name:
 
 - **Subnautica:** the Reefback, Sea Treader, Crabsquid, Sea Emperor and its babies, a kelp forest, a coral tree, and more things you don't want behind you
 - **Spyro:** sunsets, storms, a skull cave, the PS1 original, and robot sharks circling in the deep at Aquaria Towers
