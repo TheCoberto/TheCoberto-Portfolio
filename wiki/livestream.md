@@ -34,7 +34,7 @@ Type these in chat on any site.
 | `!cobert` | Cobert Jackson pops in | The three big screens |
 | `!eerie` | Eerie Andy pops in, if you dare | The three big screens |
 | `!coffee` or `!refill` | Fills the coffee mug | Any scene with the mug |
-| `!cat` | Gidget or Pippy pops up and dances | Nearly every scene |
+| `!cat` | Gidget or Pippy pops up and dances | Any scene except games |
 | `!dance` or `!party` | Starts a [dance party](#dance-party) | Any scene except games |
 
 The [three big screens](#the-big-screens) are Starting Soon, Be Right Back and Thanks for Watching. The dino, Andy, Cobert, Eerie Andy and the cats can each be called once every 30 seconds. The mug can be refilled once a minute, and there can be a dance party every 2 minutes.
@@ -186,7 +186,7 @@ A pixel-art diner mug with the site mascot on the front. It lives in the corner 
 
 ### Gidget and Pippy
 
-Crobus' two cats. Type `!cat` and one of them pops up to dance, taking turns. Gidget is the tabby holding out both paws. Pippy is the dark tabby in the orange Halloween spider collar.
+Crobus' two cats. Type `!cat` and one of them pops up to dance, taking turns. They stay off the game scenes. Gidget is the tabby holding out both paws. Pippy is the dark tabby in the orange Halloween spider collar.
 
 ![A tabby cat holding out both front paws](https://thecoberto.com/images/wiki/live-gidget.jpg "Gidget")
 ![A dark tabby cat in an orange Halloween collar](https://thecoberto.com/images/wiki/live-pippy.jpg "Pippy")
@@ -274,7 +274,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 
 ### My command didn't do anything
 
-Somebody may have just used it, so wait 30 seconds (a minute for coffee, 2 minutes for a dance party) and try again. The dino and Andy commands only work on the three big screens, and dance parties don't happen during games.
+Somebody may have just used it, so wait 30 seconds (a minute for coffee, 2 minutes for a dance party) and try again. The dino and Andy commands only work on the three big screens, and cats and dance parties don't happen during games.
 
 ### Do I have to be on Twitch
 
