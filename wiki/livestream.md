@@ -117,14 +117,14 @@ When the countdown hits zero, the waiting music fades, the screen switches to th
 
 ### Backgrounds
 
-There are 65, in a random order, and none repeats until all of them have been shown. See how many you can name:
+There are 66, in a random order, and none repeats until all of them have been shown. See how many you can name:
 
 - **Subnautica:** the Reefback, Sea Treader, Crabsquid, Sea Emperor and its babies, a kelp forest, a coral tree, and more things you don't want behind you
 - **Spyro:** sunsets, storms, a skull cave and the PS1 original
 - **Skyrim and Oblivion:** a dragon, the aurora and an Oblivion gate
 - **Horror:** Dead by Daylight, Phasmophobia, Dark Deception, Left 4 Dead 2, The Forest and 7 Days to Die
 - **Classics:** Crash Bandicoot, Toy Story 2, EarthBound's Giygas, Harry Potter on PS1 and the Sims 2 Grim Reaper
-- **Also:** Minecraft, Grounded, Fallout, Mass Effect 3, Don't Starve, Dive or Die, Photomaly's backrooms and Deadlock's Mr. Wobble
+- **Also:** Minecraft, Grounded, Fallout, Mass Effect 3, Don't Starve, Dive or Die, Photomaly's backrooms, the Great Hall and its floating candles in Hogwarts Legacy, and Deadlock's Mr. Wobble
 - **Real photos by Crobus:** an old barn covered in vines, an empty chair, and a washing machine that nature is taking back
 
 ![The glowing underside of a Reefback in Subnautica](https://thecoberto.com/images/wiki/live-reefback.jpg "Subnautica: the Reefback")
@@ -259,7 +259,7 @@ Custom clips play between scenes, including the Stinker Dance, the Eerie Andy bu
 | March 2026 | Kick joins, and every chat is combined on screen |
 | August 2026 | Custom transitions |
 | December 2026 | Coffee mug, chat milestones, the word-walking dino, Cobert Jackson, 57 backgrounds and everything dancing to the music |
-| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro and eight more backgrounds |
+| January 2027 | The song card and the CASTAFRAY logo on nearly every scene, the visualizer on DJ Cam and DinoDance, dancing cats, dance parties, `!song`, pushups for the Swear Jar, an automatic intro and nine more backgrounds |
 
 ## FAQ
 
